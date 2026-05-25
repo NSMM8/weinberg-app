@@ -569,5 +569,2869 @@
     "explanation": "This is your master framework for Ch 3. Most real-world cases combine multiple mechanisms (e.g., HBV uses 1, 2, and 3). When you encounter a new tumor-virus association in the literature, ask: which of these four mechanisms? You'll find this lens carries you through most of viral oncology.",
     "tags": ["chapter:3", "topic:viral-mechanism", "difficulty:3"],
     "source": "Weinberg Ch 3 synthesis"
+  },
+  {
+    "id": "ch2-001",
+    "type": "mcq",
+    "front": "Which classification of tumor arises from epithelial tissues?",
+    "options": [
+      "Sarcoma",
+      "Carcinoma",
+      "Leukemia",
+      "Lymphoma"
+    ],
+    "correct": 1,
+    "back": "Carcinoma.",
+    "explanation": "Carcinomas arise from epithelia (~80–90% of human cancers). Sarcomas from mesenchymal tissues (bone, muscle, fat, connective). Leukemias from hematopoietic cells in bone marrow. Lymphomas from lymphocytes (solid masses). These four categories cover most of cancer taxonomy.",
+    "tags": [
+      "chapter:2",
+      "topic:tumor-classification",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2, p. 31-33"
+  },
+  {
+    "id": "ch2-002",
+    "type": "mcq",
+    "front": "Which is NOT one of the four major histogenetic categories of human tumors?",
+    "options": [
+      "Carcinoma",
+      "Sarcoma",
+      "Adenoma",
+      "Hematopoietic malignancy (leukemia/lymphoma)"
+    ],
+    "correct": 2,
+    "back": "Adenoma is not a category — it's a benign glandular tumor.",
+    "explanation": "The four big categories: carcinoma (epithelial), sarcoma (mesenchymal), hematopoietic (leukemia/lymphoma), and neuroectodermal (gliomas, neuroblastomas, melanomas). 'Adenoma' = benign glandular epithelial tumor; 'adenocarcinoma' = its malignant counterpart. Suffix matters: -oma usually benign, -carcinoma/-sarcoma usually malignant.",
+    "tags": [
+      "chapter:2",
+      "topic:tumor-classification",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2, p. 31-35"
+  },
+  {
+    "id": "ch2-003",
+    "type": "flashcard",
+    "front": "Distinguish squamous cell carcinoma from adenocarcinoma.",
+    "back": "Squamous cell carcinoma arises from stratified squamous epithelia (skin, esophagus, cervix, oropharynx, lung bronchi after squamous metaplasia). Adenocarcinoma arises from glandular epithelia that produce secretions (colon, lung peripheral, breast ducts, prostate, pancreas).",
+    "explanation": "These two together account for the bulk of solid tumors. The histology mirrors the tissue of origin — squamous tumors retain layered keratinizing morphology, adenocarcinomas form glandular structures with lumens. Different etiologies too: SCC often linked to chemical/physical insults (smoke, UV, HPV); adenocarcinomas more often to chronic inflammation/genetics.",
+    "tags": [
+      "chapter:2",
+      "topic:tumor-classification",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2, p. 33-36"
+  },
+  {
+    "id": "ch2-004",
+    "type": "mcq",
+    "front": "A tumor described as 'well-differentiated' typically:",
+    "options": [
+      "Has a worse prognosis and grows faster than poorly-differentiated tumors",
+      "Closely resembles its tissue of origin morphologically and usually has a better prognosis",
+      "Has lost all features of its tissue of origin",
+      "Is always benign"
+    ],
+    "correct": 1,
+    "back": "Well-differentiated = looks like tissue of origin = generally better prognosis.",
+    "explanation": "Differentiation grade correlates inversely with aggressiveness. Well-differentiated tumors maintain tissue architecture (glands, keratinization) and are usually slower-growing. Poorly-differentiated/anaplastic tumors lose recognizable architecture, proliferate fast, and metastasize earlier. This is captured in 'grade' (G1 well — G4 anaplastic) — distinct from 'stage' (TNM, how far spread).",
+    "tags": [
+      "chapter:2",
+      "topic:grading-staging",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2, p. 39-41"
+  },
+  {
+    "id": "ch2-005",
+    "type": "mcq",
+    "front": "In the TNM staging system, what does 'N' refer to?",
+    "options": [
+      "Nucleotide changes (mutational burden)",
+      "Nodal involvement (spread to regional lymph nodes)",
+      "Necrosis fraction within the tumor",
+      "Number of distinct tumor clones"
+    ],
+    "correct": 1,
+    "back": "N = regional lymph nodes.",
+    "explanation": "TNM = Tumor size (T), Node involvement (N), Metastasis (M). Each gets a number (e.g., T2N1M0). Lymph node spread is the first step in many metastatic cascades — sentinel node biopsy was a major advance in surgical oncology. TNM is *staging*, distinct from *grade* (differentiation).",
+    "tags": [
+      "chapter:2",
+      "topic:grading-staging",
+      "difficulty:1"
+    ],
+    "source": "Weinberg Ch 2, p. 41-43"
+  },
+  {
+    "id": "ch2-006",
+    "type": "flashcard",
+    "front": "What is 'metaplasia' and why is it relevant to cancer?",
+    "back": "Metaplasia = reversible replacement of one differentiated cell type by another (e.g., normal columnar epithelium → squamous in Barrett's esophagus, or bronchial epithelium → squamous in smokers). It's an adaptive response to chronic stress but is a precursor to dysplasia and carcinoma.",
+    "explanation": "Sequence: normal → metaplasia → dysplasia → carcinoma in situ → invasive carcinoma. Barrett's esophagus increases adenocarcinoma risk. Squamous metaplasia in bronchi predisposes to lung SCC. Metaplasia isn't cancer but is a histologic warning sign — and the cells have begun their slide.",
+    "tags": [
+      "chapter:2",
+      "topic:precursor-lesions",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2, p. 37-39"
+  },
+  {
+    "id": "ch2-007",
+    "type": "mcq",
+    "front": "What distinguishes 'dysplasia' from 'carcinoma in situ' (CIS)?",
+    "options": [
+      "Dysplasia involves invasion through the basement membrane; CIS does not",
+      "Dysplasia shows architectural and cytologic abnormalities but is reversible; CIS is the full-thickness disturbance just short of invasion",
+      "CIS has already metastasized; dysplasia has not",
+      "They are synonyms"
+    ],
+    "correct": 1,
+    "back": "Dysplasia = partial/reversible; CIS = full-thickness, pre-invasive.",
+    "explanation": "Both are confined above the basement membrane (no invasion). Dysplasia shows graded abnormalities (mild/moderate/severe) and can regress. CIS = severe dysplasia spanning the full epithelial thickness, behavior essentially malignant but trapped by basement membrane. Breach of basement membrane = invasive carcinoma. This sequence is central to cancer screening (cervical Pap smears, colonic polyps).",
+    "tags": [
+      "chapter:2",
+      "topic:precursor-lesions",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 2, p. 37-39"
+  },
+  {
+    "id": "ch2-008",
+    "type": "mcq",
+    "front": "Which is the defining feature that separates 'invasive' from 'in situ' carcinoma?",
+    "options": [
+      "Presence of mitotic figures",
+      "Nuclear pleomorphism",
+      "Breach of the basement membrane by tumor cells",
+      "Loss of E-cadherin expression"
+    ],
+    "correct": 2,
+    "back": "Breach of the basement membrane.",
+    "explanation": "Basement membrane = the bouncer between epithelium and underlying stroma. While tumor cells stay above it (CIS), they cannot access vasculature or lymphatics for spread. Breach = access to vessels = potential metastasis. Histopathology reports almost always specify 'in situ' vs 'invasive' because clinical management diverges dramatically.",
+    "tags": [
+      "chapter:2",
+      "topic:precursor-lesions",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2, p. 39-41"
+  },
+  {
+    "id": "ch2-009",
+    "type": "flashcard",
+    "front": "What is the 'clonal origin' hypothesis of cancer (Nowell, 1976)?",
+    "back": "Every tumor originates from a single ancestral cell that acquired mutations conferring growth advantages. Its descendants undergo further Darwinian evolution — successive mutations + selection within the tumor — producing the genetic heterogeneity seen in mature tumors.",
+    "explanation": "Foundational framework. Evidence: X-chromosome inactivation patterns in female tumors show clonality (Lyonization); BCR-ABL fusion identical across CML cells; identical immunoglobulin rearrangements in B-cell lymphomas. Modern caveat: while origin is clonal, mature tumors contain multiple subclones competing in parallel (clonal evolution + branching). This shapes resistance — kill the dominant clone, a minor subclone takes over.",
+    "tags": [
+      "chapter:2",
+      "topic:clonal-origin",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 2, p. 51-54; Nowell, Science 1976"
+  },
+  {
+    "id": "ch2-010",
+    "type": "mcq",
+    "front": "Which observation is the strongest direct evidence for clonal origin of human tumors?",
+    "options": [
+      "All cells in a tumor have identical morphology",
+      "Female tumors show the same X-chromosome inactivation pattern across all tumor cells",
+      "Tumors arise more often in older people",
+      "All tumor cells respond to chemotherapy equally"
+    ],
+    "correct": 1,
+    "back": "Female X-inactivation (Lyonization) patterns — identical across tumor cells.",
+    "explanation": "In normal female tissue, the two X chromosomes are inactivated randomly, producing a mosaic. In a tumor derived from a single ancestor, all cells share the same inactivated X — direct evidence of single-cell origin. Combined with shared chromosomal abnormalities (e.g., Philadelphia chromosome in CML), this established clonality as a near-universal feature of cancer.",
+    "tags": [
+      "chapter:2",
+      "topic:clonal-origin",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 2, p. 51-54"
+  },
+  {
+    "id": "ch2-011",
+    "type": "flashcard",
+    "front": "What is contact inhibition, and why do cancer cells lose it?",
+    "back": "Contact inhibition = normal cells stop dividing when they touch neighbors, forming a monolayer in culture. Cancer cells ignore this signal and pile up into multilayered foci. Loss is driven by defects in cell-cell signaling (cadherins, NF2/Merlin pathway) and intrinsic proliferative drive.",
+    "explanation": "One of the classic in vitro markers of transformation, used since the 1960s. Discovery of NF2 (Merlin) showed contact inhibition has a real molecular basis — loss of NF2 in mesothelioma and schwannoma drives unrestricted growth. The Hippo-YAP/TAZ pathway is downstream and now a major drug target.",
+    "tags": [
+      "chapter:2",
+      "topic:cancer-cell-phenotype",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2, p. 44-47"
+  },
+  {
+    "id": "ch2-012",
+    "type": "mcq",
+    "front": "Which is the standard in vitro assay for 'anchorage-independent growth'?",
+    "options": [
+      "Trypan blue exclusion assay",
+      "Soft agar colony formation",
+      "MTT viability assay",
+      "Annexin V staining"
+    ],
+    "correct": 1,
+    "back": "Soft agar colony formation.",
+    "explanation": "Normal cells require attachment to extracellular matrix to grow (anoikis — apoptosis upon detachment). In soft agar, cells are suspended without solid substrate; only transformed cells form colonies. This is one of the most specific in vitro markers of malignant transformation. The molecular basis: integrin signaling failure normally triggers BIM-mediated apoptosis; cancer cells bypass this (e.g., via PI3K/AKT).",
+    "tags": [
+      "chapter:2",
+      "topic:cancer-cell-phenotype",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 2, p. 47-49"
+  },
+  {
+    "id": "ch2-013",
+    "type": "flashcard",
+    "front": "What is 'anoikis', and why does it matter in metastasis?",
+    "back": "Anoikis = a form of apoptosis triggered when cells lose attachment to extracellular matrix. It's a defense mechanism preventing cells from surviving in inappropriate locations. Cancer cells bypass anoikis (via constitutive PI3K/AKT, BCL-2 family changes), enabling them to survive in circulation and seed metastases.",
+    "explanation": "Greek 'homelessness'. One of the gatekeeper barriers cancer cells must overcome to metastasize. The leap from in situ to invasive carcinoma requires not just basement membrane breach but anoikis resistance — otherwise circulating tumor cells die in the bloodstream. Anti-metastatic drug discovery sometimes targets anoikis pathways.",
+    "tags": [
+      "chapter:2",
+      "topic:cancer-cell-phenotype",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 2, p. 48-49"
+  },
+  {
+    "id": "ch2-014",
+    "type": "mcq",
+    "front": "Which mechanism allows cancer cells to achieve replicative immortality?",
+    "options": [
+      "Activation of the SOS DNA repair response",
+      "Reactivation of telomerase (TERT) — or, less commonly, the ALT pathway",
+      "Permanent activation of p53",
+      "Loss of mitochondrial DNA"
+    ],
+    "correct": 1,
+    "back": "Telomerase (TERT) reactivation — or ALT (Alternative Lengthening of Telomeres).",
+    "explanation": "Normal somatic cells lose telomere length each division → Hayflick limit (~50 divisions) → replicative senescence. Most cancers (~85–90%) reactivate telomerase to maintain telomeres. The rest use ALT (recombination-based, common in sarcomas and some glioblastomas). TERT promoter mutations are among the most frequent mutations in human cancers — top of the list in melanoma and glioblastoma.",
+    "tags": [
+      "chapter:2",
+      "topic:cancer-cell-phenotype",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 2, p. 49-51; expanded Ch 10"
+  },
+  {
+    "id": "ch2-015",
+    "type": "flashcard",
+    "front": "What is the Hayflick limit?",
+    "back": "The finite number of times a normal human somatic cell can divide before entering replicative senescence — typically ~50 doublings for fibroblasts. Driven by telomere shortening with each S phase.",
+    "explanation": "Discovered by Leonard Hayflick in 1961, overturning the dogma that cells were intrinsically immortal in culture. The Hayflick limit is a tumor-suppressive mechanism — cancer cells must overcome it (telomerase reactivation or ALT) to become immortal. Stem cells partially overcome it physiologically with telomerase expression.",
+    "tags": [
+      "chapter:2",
+      "topic:cancer-cell-phenotype",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2, p. 49-51"
+  },
+  {
+    "id": "ch2-016",
+    "type": "mcq",
+    "front": "Which feature is the strongest in vivo demonstration of tumorigenicity for transformed cells?",
+    "options": [
+      "Soft agar colony formation",
+      "Tumor formation upon injection into immunodeficient mice (e.g., nude or NSG mice)",
+      "Loss of contact inhibition in vitro",
+      "Increased glucose uptake"
+    ],
+    "correct": 1,
+    "back": "Tumor formation in immunodeficient mice (xenograft).",
+    "explanation": "In vitro tests (soft agar, focus formation) are correlative — they detect cells with cancer-like properties but don't prove tumorigenicity. The definitive in vivo assay is injection into immunocompromised mice (nude, SCID, NSG) — if the cells form a tumor, they are tumorigenic. This is the gold standard for testing patient-derived xenografts (PDX) and engineered transformation systems.",
+    "tags": [
+      "chapter:2",
+      "topic:cancer-cell-phenotype",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2, p. 47-49"
+  },
+  {
+    "id": "ch2-017",
+    "type": "flashcard",
+    "front": "Distinguish benign from malignant tumors using three features.",
+    "back": "(1) Local growth — benign stays encapsulated and pushes; malignant invades surrounding tissue. (2) Differentiation — benign typically well-differentiated; malignant ranges from well-differentiated to anaplastic. (3) Metastatic potential — benign tumors do not metastasize; malignant tumors can.",
+    "explanation": "Note 'can' for metastasis: not all malignant tumors do (e.g., basal cell carcinoma almost never metastasizes, but is still classified malignant due to local invasion). Other features: growth rate (benign slower), mitotic figures (more in malignant), capsule (present in benign, absent in malignant). Clinical decisions hinge on this distinction — benign tumors often managed with watchful waiting; malignant always treated.",
+    "tags": [
+      "chapter:2",
+      "topic:benign-vs-malignant",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2, p. 41-44"
+  },
+  {
+    "id": "ch2-018",
+    "type": "mcq",
+    "front": "Which tumor is histologically benign but can be clinically dangerous due to location?",
+    "options": [
+      "Lipoma in subcutaneous tissue",
+      "Meningioma compressing brain structures",
+      "Uterine fibroid (leiomyoma)",
+      "Skin tag (acrochordon)"
+    ],
+    "correct": 1,
+    "back": "Meningioma — benign histology, dangerous if compressing brain.",
+    "explanation": "'Benign' is a histological term, not a clinical one. Meningiomas don't metastasize and grow slowly, but in a fixed skull cavity, they can cause raised intracranial pressure, seizures, neurological deficits, and death if untreated. Other examples: pituitary adenomas pressing on optic chiasm; benign cardiac myxomas embolizing. Lesson: tumor biology + anatomy together determine clinical danger.",
+    "tags": [
+      "chapter:2",
+      "topic:benign-vs-malignant",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2, p. 41-44"
+  },
+  {
+    "id": "ch2-019",
+    "type": "cloze",
+    "front": "The hallmark of malignancy that distinguishes it from benign disease — apart from local invasion — is the capacity for ____.",
+    "options": [
+      "metastasis",
+      "rapid proliferation",
+      "loss of differentiation",
+      "immune evasion"
+    ],
+    "correct": 0,
+    "back": "metastasis",
+    "explanation": "Metastasis = spread to distant sites via blood, lymph, or body cavities. It's the cause of ~90% of cancer deaths — primary tumors are often resectable; metastatic disease usually is not. Some carcinomas (basal cell, papillary thyroid) rarely metastasize despite being 'malignant'. The metastatic cascade requires multiple traits: invasion, intravasation, anoikis resistance, extravasation, organ-specific colonization.",
+    "tags": [
+      "chapter:2",
+      "topic:metastasis",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2, p. 42-44; deep dive Ch 14"
+  },
+  {
+    "id": "ch2-020",
+    "type": "mcq",
+    "front": "Roughly what percentage of cancer deaths are caused by metastasis (rather than the primary tumor itself)?",
+    "options": [
+      "~10%",
+      "~30%",
+      "~50%",
+      "~90%"
+    ],
+    "correct": 3,
+    "back": "~90%.",
+    "explanation": "Most primary tumors can be surgically removed or treated locally with radiation. The reason cancer is lethal is metastatic spread — to liver, lung, bone, brain — where tumors disrupt vital function or grow beyond control. This is why anti-metastatic therapy is the holy grail and why early detection (before metastasis) so dramatically improves survival.",
+    "tags": [
+      "chapter:2",
+      "topic:metastasis",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2, p. 44"
+  },
+  {
+    "id": "ch2-021",
+    "type": "flashcard",
+    "front": "What are the typical steps of the metastatic cascade?",
+    "back": "(1) Local invasion through basement membrane and stroma. (2) Intravasation into blood/lymph vessels. (3) Survival in circulation (resist anoikis, evade immune cells). (4) Arrest at a distant capillary bed. (5) Extravasation through the vessel wall. (6) Colonization — survival and proliferation in the foreign organ microenvironment.",
+    "explanation": "Each step is independently selective — most circulating tumor cells die. Colonization is the rate-limiting bottleneck: cells can survive everything else but fail to proliferate in the foreign 'soil'. Stephen Paget's 1889 'seed and soil' hypothesis: organ-specific metastasis isn't random; tumor cells (seeds) thrive only where the microenvironment (soil) is permissive. Modern molecular biology has validated this — different tumors have characteristic metastasis patterns (breast→bone, colon→liver, prostate→bone).",
+    "tags": [
+      "chapter:2",
+      "topic:metastasis",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 2, p. 44-47; deep dive Ch 14"
+  },
+  {
+    "id": "ch2-022",
+    "type": "mcq",
+    "front": "Stephen Paget's 1889 'seed and soil' hypothesis proposed that:",
+    "options": [
+      "Cancer cells (seeds) can grow anywhere they land — metastasis is random",
+      "Metastatic colonization depends on compatibility between the tumor cell (seed) and the target organ microenvironment (soil)",
+      "Cancer cells need viral seeds to form tumors",
+      "Tumor cells germinate from non-cancerous stromal soil"
+    ],
+    "correct": 1,
+    "back": "Metastasis = tumor cell × target organ microenvironment compatibility.",
+    "explanation": "Paget analyzed autopsy data from women with breast cancer and noticed liver/bone metastases far exceeded what blood flow alone would predict. Concluded the target microenvironment matters. The competing hypothesis (Ewing, mechanical/anatomical) emphasized vascular routes. Modern view: both contribute, but Paget's framework dominates — explained by organ-specific homing factors (chemokines, ECM signals).",
+    "tags": [
+      "chapter:2",
+      "topic:metastasis",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2, p. 45-47"
+  },
+  {
+    "id": "ch2-023",
+    "type": "mcq",
+    "front": "Which is the most common pattern of breast cancer metastasis?",
+    "options": [
+      "Bone, lung, liver, brain",
+      "Brain, kidney, spleen",
+      "Spleen, thyroid, pancreas",
+      "Stomach, esophagus, oral cavity"
+    ],
+    "correct": 0,
+    "back": "Bone (most common), lung, liver, brain.",
+    "explanation": "Organ-specific patterns reflect Paget's seed-and-soil logic. Breast cancer favors bone (osteolytic and osteoblastic lesions depending on subtype), lung (vascular drainage), liver, then brain (especially in HER2+ and triple-negative subtypes). These patterns guide surveillance imaging in patients after primary treatment.",
+    "tags": [
+      "chapter:2",
+      "topic:metastasis",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2, p. 45-47"
+  },
+  {
+    "id": "ch2-024",
+    "type": "flashcard",
+    "front": "Why is colorectal cancer particularly prone to liver metastasis?",
+    "back": "Anatomically, venous drainage from the gut flows through the portal vein directly to the liver — the first capillary bed circulating tumor cells encounter. Combined with the liver's permissive sinusoidal architecture (fenestrated endothelium, low shear), colorectal cells frequently arrest and colonize there.",
+    "explanation": "Best example of Ewing's mechanical/anatomical hypothesis. About half of colorectal cancer patients develop liver metastases over their disease course. Clinically: liver mets often dictate prognosis and are sometimes resectable, unlike most other metastatic disease — making colorectal liver metastases a relatively uniquely surgical scenario.",
+    "tags": [
+      "chapter:2",
+      "topic:metastasis",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2, p. 46-47"
+  },
+  {
+    "id": "ch2-025",
+    "type": "mcq",
+    "front": "Approximately how many cell divisions are required to grow from a single transformed cell to a 1 cm clinically detectable tumor (~10^9 cells)?",
+    "options": [
+      "~10 divisions",
+      "~30 divisions",
+      "~100 divisions",
+      "~1000 divisions"
+    ],
+    "correct": 1,
+    "back": "~30 doublings (2^30 ≈ 10^9 cells).",
+    "explanation": "Each division doubles the population: 2^30 ≈ 1 billion cells ≈ 1 g tissue ≈ 1 cm tumor (the rough clinical detection threshold). The remaining doublings to lethality (~10^12 cells) take only ~10 more divisions. This means most of a tumor's growth happens *before* detection — explaining why micrometastases are usually present at diagnosis even when primary tumors are small.",
+    "tags": [
+      "chapter:2",
+      "topic:tumor-growth",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 2, p. 49-51"
+  },
+  {
+    "id": "ch2-026",
+    "type": "flashcard",
+    "front": "What does 'Gompertzian growth' describe in tumor biology?",
+    "back": "Tumors grow exponentially when small, but as they enlarge, growth slows due to nutrient limitations, hypoxia, and necrosis at the core. The result is a sigmoidal (S-shaped) growth curve — fast initial expansion, then plateau. Named after Benjamin Gompertz (19th-century mathematician of mortality curves).",
+    "explanation": "Clinical implications: small early tumors are doubling fastest — that's why early detection matters; large advanced tumors may seem to 'stabilize' but contain massive heterogeneity. Drugs targeting actively dividing cells (most chemotherapy) preferentially kill cells in the exponential phase, missing the slowly-cycling core — one reason chemotherapy alone often fails for bulky disease.",
+    "tags": [
+      "chapter:2",
+      "topic:tumor-growth",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 2, p. 49-51"
+  },
+  {
+    "id": "ch2-027",
+    "type": "mcq",
+    "front": "Which of these tumor types is hematopoietic in origin?",
+    "options": [
+      "Glioblastoma",
+      "Osteosarcoma",
+      "Acute myeloid leukemia",
+      "Hepatocellular carcinoma"
+    ],
+    "correct": 2,
+    "back": "Acute myeloid leukemia (AML).",
+    "explanation": "Hematopoietic cancers arise from blood-forming cells in bone marrow. Leukemias = circulating malignancies (AML, ALL, CML, CLL). Lymphomas = solid masses from lymphocytes (Hodgkin, non-Hodgkin). Myelomas = malignant plasma cells. Glioblastoma is neuroectodermal; osteosarcoma is sarcoma; HCC is carcinoma.",
+    "tags": [
+      "chapter:2",
+      "topic:tumor-classification",
+      "difficulty:1"
+    ],
+    "source": "Weinberg Ch 2, p. 33-36"
+  },
+  {
+    "id": "ch2-028",
+    "type": "mcq",
+    "front": "Which suffix typically indicates a malignant mesenchymal tumor?",
+    "options": [
+      "-oma",
+      "-carcinoma",
+      "-sarcoma",
+      "-blastoma"
+    ],
+    "correct": 2,
+    "back": "-sarcoma.",
+    "explanation": "Osteosarcoma (bone), liposarcoma (fat), leiomyosarcoma (smooth muscle), angiosarcoma (vessels). '-blastoma' suggests embryonic origin (neuroblastoma, glioblastoma, retinoblastoma). '-oma' alone is ambiguous — usually benign (lipoma, fibroma, adenoma) but with exceptions (lymphoma, melanoma, glioma — all malignant despite the -oma suffix). Nomenclature evolved historically and isn't fully consistent.",
+    "tags": [
+      "chapter:2",
+      "topic:tumor-classification",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2, p. 33-36"
+  },
+  {
+    "id": "ch2-029",
+    "type": "flashcard",
+    "front": "What is 'cancer of unknown primary' (CUP), and why is it clinically problematic?",
+    "back": "A metastatic cancer where the primary tumor cannot be identified despite full workup (~3–5% of all cancers). Problematic because optimal therapy depends on tissue of origin — without that information, oncologists default to broad empirical regimens with poorer outcomes.",
+    "explanation": "Diagnostic tools: immunohistochemistry (CK7/CK20 pattern, TTF1, PSA, etc.), molecular profiling (gene-expression classifiers like CancerType ID). Newer: methylation-based classifiers can identify origin from circulating tumor DNA. Even so, ~20% remain truly unknown. Modern molecular-targeted therapy ('treat the mutation, not the organ') is shifting management here — pembrolizumab approved for MSI-high CUP regardless of origin.",
+    "tags": [
+      "chapter:2",
+      "topic:diagnosis",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 2, p. 39-41"
+  },
+  {
+    "id": "ch2-030",
+    "type": "mcq",
+    "front": "Why is histopathology (H&E + IHC) still central to cancer diagnosis despite advances in molecular profiling?",
+    "options": [
+      "Molecular profiling cannot reliably classify tumors",
+      "Histology + IHC remains the fastest, cheapest, most universally available diagnostic method — and is essential to confirm malignancy, identify tissue of origin, assess grade and margins",
+      "Molecular tests are too inaccurate for clinical use",
+      "Insurance refuses to pay for molecular tests"
+    ],
+    "correct": 1,
+    "back": "Speed, cost, universality, plus essential roles molecular alone can't fill.",
+    "explanation": "Molecular profiling complements but doesn't replace histology. Pathologists need to first confirm malignancy and basic classification (carcinoma vs sarcoma vs lymphoma) before sending for advanced sequencing. Margins assessment, mitotic counts, necrosis, lymphovascular invasion — all visual. Modern oncology workflow: H&E → IHC panel → targeted molecular tests (e.g., HER2, EGFR, BRAF) based on histology.",
+    "tags": [
+      "chapter:2",
+      "topic:diagnosis",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2, p. 35-39"
+  },
+  {
+    "id": "ch2-031",
+    "type": "cloze",
+    "front": "The two largest 'umbrella' histogenetic categories of human cancers by frequency are ____ (epithelial origin) and ____ (mesenchymal origin).",
+    "options": [
+      "carcinomas; sarcomas",
+      "sarcomas; lymphomas",
+      "adenomas; teratomas",
+      "leukemias; gliomas"
+    ],
+    "correct": 0,
+    "back": "carcinomas; sarcomas",
+    "explanation": "Carcinomas vastly outnumber sarcomas (~80–90% vs ~1% of adult human cancers). Sarcomas are more common relatively in pediatric oncology. The asymmetry reflects the much greater cell turnover (and thus mutation accumulation) in epithelia vs mesenchymal tissues over a human lifespan.",
+    "tags": [
+      "chapter:2",
+      "topic:tumor-classification",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2, p. 33-36"
+  },
+  {
+    "id": "ch2-032",
+    "type": "mcq",
+    "front": "Which feature is more closely tied to 'grade' rather than 'stage'?",
+    "options": [
+      "Whether lymph nodes are involved",
+      "Distant metastases present or absent",
+      "Tumor size",
+      "Degree of cellular differentiation and mitotic activity"
+    ],
+    "correct": 3,
+    "back": "Differentiation and mitotic activity = grade.",
+    "explanation": "Grade = how the cells look (cellular). Stage = how far the disease has spread (anatomical). Both inform prognosis: a high-grade T1N0M0 (small, no spread, but aggressive cells) can have worse prognosis than a low-grade T2N0M0. Common error: conflating them. Modern systems (like the Nottingham grading for breast cancer) standardize the grade quantification.",
+    "tags": [
+      "chapter:2",
+      "topic:grading-staging",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2, p. 39-43"
+  },
+  {
+    "id": "ch2-033",
+    "type": "flashcard",
+    "front": "What is intratumoral heterogeneity, and why is it a major clinical challenge?",
+    "back": "Intratumoral heterogeneity = different regions/clones of the same tumor harbor different mutations and phenotypes. It arises from ongoing clonal evolution within the tumor. Clinically problematic because biopsies sample one region (missing resistant clones), and therapies kill dominant clones while minor subclones survive and expand.",
+    "explanation": "Documented elegantly by multi-region sequencing of single tumors (e.g., Gerlinger 2012 renal cell paper). Drives resistance to nearly all targeted therapies — EGFR-mutant lung cancer treated with erlotinib eventually develops T790M resistance from pre-existing subclones. Implications: liquid biopsy (ctDNA) captures broader genetic landscape; combination therapies hit multiple clones; surveillance for emerging resistance is now standard.",
+    "tags": [
+      "chapter:2",
+      "topic:clonal-origin",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 2, p. 53-54; modern updates"
+  },
+  {
+    "id": "ch2-034",
+    "type": "mcq",
+    "front": "What does 'in situ' literally mean, and why is the terminology medically important?",
+    "options": [
+      "'Spread widely' — meaning the cancer has already metastasized",
+      "'In place' — meaning the cancer remains confined above the basement membrane",
+      "'Inflamed' — meaning active immune reaction",
+      "'Inverted' — meaning unusual cell polarity"
+    ],
+    "correct": 1,
+    "back": "'In place' — cancer confined above basement membrane, pre-invasive.",
+    "explanation": "Latin in situ. Cervical CIS (Pap smear), DCIS (ductal carcinoma in situ of breast), melanoma in situ — all the same concept: malignant cytology, no invasion yet. Detection at this stage usually allows curative local excision. The clinical implication is profound: an in situ lesion is essentially 100% curable; the same biology one millimeter deeper is potentially metastatic.",
+    "tags": [
+      "chapter:2",
+      "topic:precursor-lesions",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2, p. 39-41"
+  },
+  {
+    "id": "ch2-035",
+    "type": "flashcard",
+    "front": "What is desmoplasia, and what does it indicate clinically?",
+    "back": "Desmoplasia = the dense fibrous stromal reaction surrounding many invasive carcinomas, particularly pancreatic, breast, and gastric adenocarcinomas. It's produced by tumor-activated fibroblasts (cancer-associated fibroblasts, CAFs) depositing excessive collagen and ECM.",
+    "explanation": "Clinically: causes the rock-hard ('scirrhous') texture of certain tumors at palpation. Functionally: the dense matrix creates physical barriers to drug penetration and immune cell infiltration — one explanation for why pancreatic ductal adenocarcinoma resists chemotherapy and immunotherapy. Active research area: stromal-targeted therapies (e.g., hyaluronidase, anti-FAP) try to disrupt the matrix to let drugs/T cells through.",
+    "tags": [
+      "chapter:2",
+      "topic:tumor-microenvironment",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 2, p. 47-49"
+  },
+  {
+    "id": "ch2-036",
+    "type": "mcq",
+    "front": "Which is the most common cancer worldwide by incidence (new diagnoses per year)?",
+    "options": [
+      "Stomach cancer",
+      "Lung cancer (closely followed by breast)",
+      "Liver cancer",
+      "Pancreatic cancer"
+    ],
+    "correct": 1,
+    "back": "Lung cancer — closely followed by breast cancer.",
+    "explanation": "Per WHO/IARC GLOBOCAN data, lung and breast trade the top spot depending on year. Lung remains the leading cause of cancer death globally (smoking-driven). Breast is the most common cancer in women but with much better survival. Other top-incidence cancers: colorectal, prostate, stomach. Incidence patterns vary strongly by region — gastric and liver cancers dominate in parts of Asia and Africa due to H. pylori and HBV.",
+    "tags": [
+      "chapter:2",
+      "topic:epidemiology",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2 (data updated to GLOBOCAN); IARC"
+  },
+  {
+    "id": "ch2-037",
+    "type": "flashcard",
+    "front": "What is 'paraneoplastic syndrome'?",
+    "back": "Systemic symptoms caused by a tumor's distant effects — not from tumor mass or direct invasion — usually mediated by hormones, cytokines, or autoimmune cross-reactivity. Examples: hypercalcemia from PTHrP-secreting squamous lung tumors; SIADH from small cell lung cancer; Lambert-Eaton myasthenic syndrome.",
+    "explanation": "Sometimes the first clue to an occult cancer — a 60-year-old smoker with new hypercalcemia warrants lung imaging. Mechanisms: ectopic hormone production (PTHrP, ACTH, ADH), tumor-derived cytokines (IL-6 driving cachexia), or anti-tumor antibodies cross-reacting with normal tissues (paraneoplastic neurological syndromes). Often resolves with tumor treatment but can be the dominant cause of morbidity.",
+    "tags": [
+      "chapter:2",
+      "topic:clinical-manifestation",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 2 (clinical sections); standard oncology"
+  },
+  {
+    "id": "ch2-038",
+    "type": "mcq",
+    "front": "Which biomarker test classically uses serum measurements to follow tumor burden in colorectal cancer?",
+    "options": [
+      "PSA (prostate-specific antigen)",
+      "CA-125",
+      "CEA (carcinoembryonic antigen)",
+      "AFP (alpha-fetoprotein)"
+    ],
+    "correct": 2,
+    "back": "CEA.",
+    "explanation": "CEA elevated in many colorectal cancers; serial monitoring tracks treatment response and detects recurrence. PSA = prostate. CA-125 = ovarian (and others). AFP = hepatocellular carcinoma and germ cell tumors. Caveat: tumor markers are imperfect — they can be elevated in benign conditions (smoking elevates CEA modestly) and miss tumors that don't produce them. They're decision-aids, not stand-alone diagnostics.",
+    "tags": [
+      "chapter:2",
+      "topic:diagnosis",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 2 + clinical references"
+  },
+  {
+    "id": "ch2-039",
+    "type": "mcq",
+    "front": "Which of these is NOT typically considered a hallmark of a malignant tumor cell in vitro?",
+    "options": [
+      "Loss of contact inhibition (focus formation)",
+      "Anchorage-independent growth (soft agar colonies)",
+      "Replicative immortality (telomerase activity)",
+      "Strict dependence on growth factors in serum-free medium"
+    ],
+    "correct": 3,
+    "back": "Strict growth factor dependence = a NORMAL cell property, not malignant.",
+    "explanation": "Normal cells need serum/growth factors to proliferate; cancer cells often grow with less or none (because they make their own growth factors — autocrine loops — or constitutively activate downstream signaling). Reduced serum dependence is itself a transformation marker. The other three options are textbook in vitro hallmarks of transformation.",
+    "tags": [
+      "chapter:2",
+      "topic:cancer-cell-phenotype",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 2, p. 44-49"
+  },
+  {
+    "id": "ch2-040",
+    "type": "flashcard",
+    "front": "Summarize the conceptual progression from normal tissue to invasive cancer in epithelia.",
+    "back": "Normal epithelium → (chronic stress) → metaplasia (one cell type replaces another) → dysplasia (graded cytologic + architectural abnormality, still above basement membrane) → carcinoma in situ (full-thickness severe dysplasia, still confined) → invasive carcinoma (basement membrane breached) → metastatic carcinoma (distant spread).",
+    "explanation": "This sequence — first described histologically a century ago — is now understood molecularly: progressive accumulation of driver mutations (typically beginning with tumor suppressor loss or oncogene activation, then loss of p53, then telomerase reactivation, then invasive/metastatic traits). Cancer screening (cervical Pap, colonoscopy with polyp removal) interrupts this sequence at pre-invasive stages, which is why it works so well.",
+    "tags": [
+      "chapter:2",
+      "topic:carcinogenesis-progression",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 2 synthesis"
+  },
+  {
+    "id": "ch4-001",
+    "type": "mcq",
+    "front": "What is the key conceptual difference between an oncogene and a proto-oncogene?",
+    "options": [
+      "Proto-oncogenes are viral; oncogenes are cellular",
+      "A proto-oncogene is the normal cellular version with regulated activity; an oncogene is its mutated, dysregulated, cancer-driving form",
+      "Oncogenes are tumor suppressors; proto-oncogenes are not",
+      "Proto-oncogenes exist only in embryos"
+    ],
+    "correct": 1,
+    "back": "Proto-oncogene = normal regulated version. Oncogene = mutated/dysregulated cancer-driving form.",
+    "explanation": "Foundational distinction from Bishop & Varmus (Nobel 1989, via the v-src/c-src work in Ch 3). Activation can occur via point mutation (RAS G12), gene amplification (HER2, MYC), chromosomal translocation (BCR-ABL, MYC-IgH), or insertional mutagenesis (retroviral). The proto-oncogene's normal job is usually pro-proliferative signaling — making it dangerous when stuck 'on'.",
+    "tags": [
+      "chapter:4",
+      "topic:oncogene-concept",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 4, p. 119-122"
+  },
+  {
+    "id": "ch4-002",
+    "type": "mcq",
+    "front": "Mutations in oncogenes that drive cancer are typically:",
+    "options": [
+      "Loss-of-function, requiring both alleles to be inactivated",
+      "Gain-of-function, requiring only one allele to be mutated (dominant)",
+      "Silent mutations in non-coding regions",
+      "Only deletions of large genomic segments"
+    ],
+    "correct": 1,
+    "back": "Gain-of-function, dominant — one mutated allele is enough.",
+    "explanation": "Oncogene activation = gain-of-function = dominant. One hit suffices. Contrast with tumor suppressors (recessive at cellular level, both alleles must be lost — Knudson two-hit). This asymmetry matters for inherited cancer syndromes: most inherited cancer predispositions involve tumor suppressors (BRCA1, TP53 Li-Fraumeni, RB, APC); oncogene germline mutations are rare because they'd be developmentally lethal or strongly selected against.",
+    "tags": [
+      "chapter:4",
+      "topic:oncogene-concept",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 4, p. 119-122"
+  },
+  {
+    "id": "ch4-003",
+    "type": "flashcard",
+    "front": "Name the four classical mechanisms by which proto-oncogenes become activated to oncogenes.",
+    "back": "(1) Point mutation — e.g., RAS G12D constitutively active. (2) Gene amplification — extra copies producing excess protein (HER2 in breast, MYC in neuroblastoma). (3) Chromosomal translocation — placing under a strong promoter (MYC-IgH in Burkitt) or creating a fusion protein (BCR-ABL in CML). (4) Insertional mutagenesis — retroviral LTR activates a nearby proto-oncogene.",
+    "explanation": "These are the four legs of oncogene activation that you'll see across every cancer type. Point mutation is dominant in RAS/PIK3CA/BRAF. Amplification dominates HER2/MYC/MDM2. Translocation creates fusion oncogenes (BCR-ABL, EML4-ALK, PML-RARA). Insertional is the retroviral mechanism (Ch 3 link). Modern: a fifth — epigenetic silencing of negative regulators — sometimes added.",
+    "tags": [
+      "chapter:4",
+      "topic:oncogene-activation",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 4, p. 122-128"
+  },
+  {
+    "id": "ch4-004",
+    "type": "mcq",
+    "front": "The classical RAS hotspot mutations (e.g., KRAS G12D, G12V, G13D) act by:",
+    "options": [
+      "Reducing RAS protein expression",
+      "Locking RAS in its active GTP-bound state by impairing GTP hydrolysis",
+      "Preventing RAS from binding nucleotides altogether",
+      "Targeting RAS for ubiquitin-mediated degradation"
+    ],
+    "correct": 1,
+    "back": "Locks RAS in GTP-bound 'on' state by blocking intrinsic and GAP-stimulated GTPase activity.",
+    "explanation": "Normal RAS cycles between active (GTP-bound) and inactive (GDP-bound) states. Codon 12, 13, and 61 mutations impair GTP hydrolysis — RAS can't switch itself off. Constitutive downstream signaling (RAF-MEK-ERK, PI3K-AKT) drives proliferation. KRAS is mutated in ~95% of pancreatic, ~45% of colorectal, ~30% of lung adenocarcinomas. The 'undruggable' label of KRAS was broken in 2021 with sotorasib (KRAS G12C inhibitor).",
+    "tags": [
+      "chapter:4",
+      "topic:RAS",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4, p. 122-126"
+  },
+  {
+    "id": "ch4-005",
+    "type": "mcq",
+    "front": "Which RAS family member is most frequently mutated across human cancers?",
+    "options": [
+      "HRAS",
+      "KRAS",
+      "NRAS",
+      "MRAS"
+    ],
+    "correct": 1,
+    "back": "KRAS.",
+    "explanation": "KRAS = the dominant RAS in human cancer (pancreatic ~95%, colorectal ~45%, lung adeno ~30%). NRAS is most common in melanoma and some hematopoietic cancers. HRAS in some bladder and head/neck cancers but much less common. Why KRAS? Likely due to its broader tissue expression and specific roles in epithelial signaling — but the answer is still partially debated.",
+    "tags": [
+      "chapter:4",
+      "topic:RAS",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 4, p. 122-126"
+  },
+  {
+    "id": "ch4-006",
+    "type": "mcq",
+    "front": "Why is the discovery of KRAS G12C inhibitors (sotorasib, adagrasib in 2021–22) considered a milestone?",
+    "options": [
+      "They were the first oncogene inhibitors ever developed",
+      "They broke the long-standing reputation of KRAS as 'undruggable' by exploiting a unique cysteine residue in the G12C mutant for covalent inhibition",
+      "They work against all KRAS mutations equally",
+      "They eliminated the need for chemotherapy in pancreatic cancer"
+    ],
+    "correct": 1,
+    "back": "First successful direct KRAS inhibitors — exploit G12C-specific cysteine for covalent attack.",
+    "explanation": "For ~40 years KRAS resisted drug development (smooth surface, no pocket, picomolar GTP affinity). The breakthrough: the G12C mutation creates a reactive cysteine that allows covalent drug binding in a previously hidden pocket (P2/switch-II). G12C is most common in lung adenocarcinoma (~13%) and some colorectal. Other KRAS mutations (G12D, G12V) lack the cysteine — separate efforts underway. Pancreatic cancer, dominated by G12D, doesn't benefit (yet).",
+    "tags": [
+      "chapter:4",
+      "topic:RAS",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4 + modern literature (2021-2022)"
+  },
+  {
+    "id": "ch4-007",
+    "type": "flashcard",
+    "front": "What does it mean to call MYC a 'master regulator'?",
+    "back": "MYC is a transcription factor that, when activated, regulates 10–15% of all genes — driving proliferation, ribosome biogenesis, glycolysis, glutaminolysis, and anabolic metabolism. Its broad reach means MYC dysregulation simultaneously alters dozens of cellular processes, making it a central oncogenic hub.",
+    "explanation": "MYC is dysregulated in ~70% of human cancers via amplification (neuroblastoma, small cell lung), translocation (Burkitt — MYC-IgH t(8;14)), or upstream pathway activation (WNT, NOTCH). Like KRAS, historically considered undruggable (small, intrinsically disordered) — but BET inhibitors, indirect MYC inhibitors, and direct OMOMYC peptides are advancing through clinical trials. Many of the cancer 'hallmark' pathways converge on MYC activation.",
+    "tags": [
+      "chapter:4",
+      "topic:MYC",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4, p. 132-138"
+  },
+  {
+    "id": "ch4-008",
+    "type": "cloze",
+    "front": "In Burkitt lymphoma, the hallmark t(8;14) translocation places ____ under control of the constitutively active ____ enhancer.",
+    "options": [
+      "MYC; immunoglobulin heavy chain (IgH)",
+      "BCL2; T-cell receptor",
+      "MYC; BCR",
+      "BCR; ABL"
+    ],
+    "correct": 0,
+    "back": "MYC under IgH (immunoglobulin heavy chain) enhancer control.",
+    "explanation": "MYC on chromosome 8 ends up under permanent transcriptional drive from the IgH locus on chromosome 14 — which is naturally highly active in B cells. Result: unrestricted MYC expression → unrestricted proliferation. Variant translocations exist with kappa or lambda light chain loci, t(2;8) and t(8;22). EBV is thought to expand the pool of B cells in which this translocation can occur (malaria endemic in African Burkitt also drives B-cell expansion). Connects directly back to Ch 3.",
+    "tags": [
+      "chapter:4",
+      "topic:MYC",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4, p. 132-138; cross-ref Ch 3"
+  },
+  {
+    "id": "ch4-009",
+    "type": "mcq",
+    "front": "HER2 (ERBB2) amplification is a key driver in which cancer?",
+    "options": [
+      "Pancreatic adenocarcinoma",
+      "Breast adenocarcinoma (~15–20% HER2+)",
+      "Burkitt lymphoma",
+      "Chronic myeloid leukemia"
+    ],
+    "correct": 1,
+    "back": "Breast cancer (~15–20% HER2-amplified).",
+    "explanation": "HER2 amplification → 10-100× normal protein → constitutive RTK dimerization and signaling. HER2+ breast cancer used to be among the worst-prognosis subtypes; trastuzumab (Herceptin, anti-HER2 antibody) in the late 1990s transformed it into one of the more treatable. Also relevant in gastric (~15%) and esophageal cancers. The HER2 story is the prototype for 'genomic biomarker → targeted therapy' clinical translation.",
+    "tags": [
+      "chapter:4",
+      "topic:gene-amplification",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 4, p. 128-130"
+  },
+  {
+    "id": "ch4-010",
+    "type": "mcq",
+    "front": "Gene amplification typically appears in tumor karyotypes as:",
+    "options": [
+      "Ring chromosomes",
+      "Homogeneously staining regions (HSRs) or double minutes (DMs)",
+      "Robertsonian translocations",
+      "Pericentric inversions"
+    ],
+    "correct": 1,
+    "back": "HSRs (intra-chromosomal) or DMs (extrachromosomal).",
+    "explanation": "Two cytogenetic forms of the same phenomenon. HSRs = amplified region inserted in tandem within a chromosome — homogeneous staining because the unique banding pattern is repeated and averaged out. DMs = small extrachromosomal circles containing amplified DNA, replicating independently. DMs can be lost during mitosis (asymmetric segregation), contributing to subclonal heterogeneity. MYC and HER2 amplification often present as either form.",
+    "tags": [
+      "chapter:4",
+      "topic:gene-amplification",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4, p. 128-132"
+  },
+  {
+    "id": "ch4-011",
+    "type": "flashcard",
+    "front": "What are extrachromosomal DNA (ecDNA) circles, and why has interest in them exploded recently?",
+    "back": "ecDNA = circular DNA elements outside chromosomes carrying amplified oncogenes (the modern term for what cytogenetics called 'double minutes'). They replicate and segregate unequally during mitosis, generating rapid copy-number heterogeneity. Recently shown to be far more common (~25–50% of cancers, especially aggressive ones) and to drive evolutionary plasticity.",
+    "explanation": "Modern resurgence driven by Howard Chang, Paul Mischel, and others (~2017 onward). Key insight: ecDNA accelerates tumor evolution because oncogene copy number can change every cell division. Many of the most aggressive cancers (glioblastoma, sarcomas) are ecDNA-rich. Drug-resistance mechanisms often involve gain/loss of ecDNA. ecDNA-targeted therapies are an active research direction.",
+    "tags": [
+      "chapter:4",
+      "topic:gene-amplification",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4 + recent literature (Mischel, Chang 2017+)"
+  },
+  {
+    "id": "ch4-012",
+    "type": "mcq",
+    "front": "Which fusion oncogene defines chronic myeloid leukemia (CML) and was the prototype for targeted therapy?",
+    "options": [
+      "EML4-ALK",
+      "BCR-ABL (Philadelphia chromosome, t(9;22))",
+      "PML-RARA",
+      "EWS-FLI1"
+    ],
+    "correct": 1,
+    "back": "BCR-ABL fusion (Philadelphia chromosome, t(9;22)).",
+    "explanation": "First chromosomal abnormality consistently linked to a human cancer (Nowell & Hungerford, 1960). The translocation creates BCR-ABL fusion — a constitutively active tyrosine kinase. Imatinib (Gleevec, FDA 2001) inhibits BCR-ABL kinase and transformed CML from rapidly fatal to chronic manageable disease. Survival went from ~5 years to 30+ years. The prototype 'targeted therapy' that opened the door to all subsequent molecular oncology.",
+    "tags": [
+      "chapter:4",
+      "topic:fusion-oncogenes",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 4, p. 130-132"
+  },
+  {
+    "id": "ch4-013",
+    "type": "mcq",
+    "front": "EML4-ALK fusion drives a specific subset of which cancer?",
+    "options": [
+      "Acute promyelocytic leukemia",
+      "Lung adenocarcinoma (~3–7%)",
+      "Burkitt lymphoma",
+      "Hepatocellular carcinoma"
+    ],
+    "correct": 1,
+    "back": "Lung adenocarcinoma (~3–7%).",
+    "explanation": "Inversion on chr 2 fuses EML4 to ALK, creating a constitutively active tyrosine kinase. ALK inhibitors (crizotinib, alectinib, lorlatinib) produce dramatic responses. Patients are typically younger, never/light smokers, and adenocarcinoma histology — these clinical features prompt molecular testing. Together with EGFR-mutant, ROS1-fusion, and KRAS-mutant subsets, defines modern molecularly-stratified lung cancer treatment.",
+    "tags": [
+      "chapter:4",
+      "topic:fusion-oncogenes",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4 + modern lung cancer literature"
+  },
+  {
+    "id": "ch4-014",
+    "type": "mcq",
+    "front": "Which fusion is the molecular basis of acute promyelocytic leukemia (APL) and is targetable with retinoic acid (ATRA)?",
+    "options": [
+      "BCR-ABL",
+      "PML-RARA (t(15;17))",
+      "EML4-ALK",
+      "MLL-AF4"
+    ],
+    "correct": 1,
+    "back": "PML-RARA (t(15;17)).",
+    "explanation": "PML-RARA fusion produces a dominant-negative retinoic acid receptor — blocks granulocytic differentiation, traps cells as promyelocytes. ATRA (all-trans retinoic acid) at pharmacological doses overcomes the block, inducing differentiation. APL went from one of the most rapidly fatal leukemias (acute coagulopathy + bleeding) to ~90% cure rate with ATRA + arsenic trioxide. A rare example of differentiation therapy (rather than killing) winning in oncology.",
+    "tags": [
+      "chapter:4",
+      "topic:fusion-oncogenes",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4 + classical APL literature"
+  },
+  {
+    "id": "ch4-015",
+    "type": "flashcard",
+    "front": "What is the concept of 'oncogene addiction'?",
+    "back": "Some cancer cells become dependent on continued signaling from the very oncogene that initiated their transformation — to such a degree that acute inhibition of that oncogene causes apoptosis or growth arrest, even though many other oncogenic mutations are present. Coined by I. Bernard Weinstein (2002).",
+    "explanation": "Why targeted therapy can work despite massive genetic heterogeneity. BCR-ABL+ CML cells die when imatinib hits, despite carrying other mutations. HER2+ breast cancer cells need HER2 signaling. EGFR-mutant lung cancer cells need EGFR. The mechanism likely involves rewiring of survival circuits around the driver — pulling the keystone collapses the network. Resistance often emerges as the tumor breaks its addiction (e.g., bypass through MET activation).",
+    "tags": [
+      "chapter:4",
+      "topic:oncogene-addiction",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4, p. 138-141; Weinstein 2002"
+  },
+  {
+    "id": "ch4-016",
+    "type": "mcq",
+    "front": "Why does oncogene-addicted cancer often respond dramatically to targeted therapy initially, but then develop resistance?",
+    "options": [
+      "Targeted drugs lose potency over time",
+      "The immune system clears the drug",
+      "Pre-existing or newly emerged subclones with bypass mutations (e.g., EGFR T790M, KRAS amplification) expand under selective pressure",
+      "Tumors stop expressing the oncogene voluntarily"
+    ],
+    "correct": 2,
+    "back": "Subclonal evolution selects bypass-mutation clones under drug pressure.",
+    "explanation": "Classical resistance mechanisms: (1) target mutation reducing drug binding (EGFR T790M, BCR-ABL T315I, ALK G1202R), (2) bypass via parallel pathway (MET amplification in EGFR-treated lung cancer), (3) histological transformation (EGFR-mutant adenocarcinoma → small cell), (4) drug efflux. Intratumoral heterogeneity ensures these clones often pre-exist — drug just selects them. Strategy: combine drugs that hit multiple nodes; serial liquid biopsy to detect emerging resistance early.",
+    "tags": [
+      "chapter:4",
+      "topic:oncogene-addiction",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4 + modern targeted-therapy literature"
+  },
+  {
+    "id": "ch4-017",
+    "type": "flashcard",
+    "front": "Compare the 3T3 transfection assay and the soft agar assay in cancer biology history.",
+    "back": "3T3 transfection assay (Weinberg, Wigler, Cooper ~1979–1982): introducing tumor DNA into normal NIH 3T3 mouse fibroblasts and screening for transformed foci — the assay that first identified human RAS as an oncogene. Soft agar assay: testing whether cells form colonies suspended in semi-solid medium — a marker of anchorage-independent growth, an in vitro hallmark of transformation.",
+    "explanation": "3T3 transfection = identifying which DNA fragments are transforming (functional discovery of oncogenes). Soft agar = phenotypic confirmation that cells are transformed. Both critical in the foundational era of cancer genetics. 3T3 + soft agar together = how the field went from 'there must be cellular oncogenes' to 'here's HRAS, with a G12V mutation, from a bladder cancer' (Weinberg lab, 1982).",
+    "tags": [
+      "chapter:4",
+      "topic:history",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4, p. 119-122"
+  },
+  {
+    "id": "ch4-018",
+    "type": "mcq",
+    "front": "The cellular oncogene corresponding to v-erbB in the avian erythroblastosis virus turned out to be:",
+    "options": [
+      "RAS",
+      "MYC",
+      "EGFR (HER1)",
+      "BCL2"
+    ],
+    "correct": 2,
+    "back": "EGFR (HER1).",
+    "explanation": "Discovery: v-erbB encodes a truncated EGFR lacking the ligand-binding domain — constitutively active. This was the first oncogene identified as a mutant receptor tyrosine kinase (RTK). EGFR/HER1 mutations and amplifications drive a major subset of lung adenocarcinoma (~15% of Western, ~50% of Asian — different mutation spectrum), glioblastoma, head and neck SCC. Targetable with TKIs (erlotinib, osimertinib) and antibodies (cetuximab).",
+    "tags": [
+      "chapter:4",
+      "topic:oncogene-discovery",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4, p. 126-128"
+  },
+  {
+    "id": "ch4-019",
+    "type": "mcq",
+    "front": "Which of these is a classical example of an oncogene activated by overexpression alone (not point mutation)?",
+    "options": [
+      "RAS in pancreatic cancer",
+      "HER2 in breast cancer",
+      "BRAF in melanoma",
+      "PIK3CA in breast cancer"
+    ],
+    "correct": 1,
+    "back": "HER2 — activated by amplification → overexpression.",
+    "explanation": "HER2 protein itself is wild-type sequence in breast cancer; the oncogenic driver is amplification (10–100 copies) leading to overexpression and constitutive dimerization. Other classical overexpression-driven oncogenes: MYC (amplification or translocation), MDM2 (amplification, suppressing p53), CCND1/CyclinD1 (amplification). Contrast: RAS, BRAF, PIK3CA are point-mutation-activated.",
+    "tags": [
+      "chapter:4",
+      "topic:gene-amplification",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 4, p. 126-130"
+  },
+  {
+    "id": "ch4-020",
+    "type": "flashcard",
+    "front": "What is the BRAF V600E mutation and why is it pharmacologically important?",
+    "back": "A point mutation in BRAF (the RAF kinase downstream of RAS) substituting valine for glutamic acid at position 600 — constitutively activating BRAF kinase activity. Found in ~50% of cutaneous melanomas, ~10% of colorectal cancers, ~40% of papillary thyroid cancers, and most hairy cell leukemias.",
+    "explanation": "Inhibitors (vemurafenib, dabrafenib + trametinib MEK combo) produce dramatic responses in BRAF V600E melanoma. Paradoxical effect in colorectal: BRAF inhibition alone fails because EGFR feedback reactivates the pathway — combination with EGFR inhibitor is needed (encorafenib + cetuximab). Same mutation, different tumor context, different drug strategy — exemplifies why molecular targets must be interpreted in tissue context.",
+    "tags": [
+      "chapter:4",
+      "topic:BRAF",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4, p. 126; modern melanoma + colorectal literature"
+  },
+  {
+    "id": "ch4-021",
+    "type": "mcq",
+    "front": "PIK3CA mutations (encoding the p110α subunit of PI3K) are particularly common in which cancer?",
+    "options": [
+      "Acute myeloid leukemia",
+      "Breast cancer (~30–40%) and endometrial cancer (~50%)",
+      "Burkitt lymphoma",
+      "Hairy cell leukemia"
+    ],
+    "correct": 1,
+    "back": "Breast (~30–40%) and endometrial (~50%).",
+    "explanation": "Hotspots: H1047R (helical domain), E545K/E542K (catalytic domain). Each activates PI3K → AKT → mTOR signaling — proliferation + survival. Alpelisib (PIK3CA H1047R/E545K selective inhibitor) approved for ER+/HER2- PIK3CA-mutant breast cancer (2019). PIK3CA mutations are also a resistance mechanism to anti-HER2 therapy in breast cancer. Concept: oncogene activation in a 'downstream' kinase node bypasses upstream blockade.",
+    "tags": [
+      "chapter:4",
+      "topic:PI3K",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4 + modern breast/endometrial literature"
+  },
+  {
+    "id": "ch4-022",
+    "type": "flashcard",
+    "front": "Why are kinases (especially tyrosine kinases) overrepresented among targetable oncogenes?",
+    "back": "Kinases have a deep, well-defined ATP-binding pocket — a pharmacologically friendly target. Active-site inhibitors can be designed to fit it, and many compounds can be optimized for selectivity, potency, and oral bioavailability. Roughly half of all currently approved targeted cancer drugs are kinase inhibitors.",
+    "explanation": "Compared to transcription factors (flat surfaces, intrinsically disordered regions, hard to drug) or RAS (smooth, no pocket, picomolar GTP affinity), kinases are druggable 'in the textbook way'. The flip side: kinase inhibitors usually face resistance via gatekeeper-residue mutations (T790M in EGFR, T315I in BCR-ABL, G1202R in ALK) — same druggable pocket means same escape route.",
+    "tags": [
+      "chapter:4",
+      "topic:kinase-drugs",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 4 + cancer drug discovery literature"
+  },
+  {
+    "id": "ch4-023",
+    "type": "mcq",
+    "front": "The N-MYC amplification status is the single most important prognostic biomarker in which pediatric cancer?",
+    "options": [
+      "Wilms tumor",
+      "Neuroblastoma",
+      "Retinoblastoma",
+      "Hepatoblastoma"
+    ],
+    "correct": 1,
+    "back": "Neuroblastoma.",
+    "explanation": "MYCN (the N-MYC gene) amplification is present in ~20–25% of neuroblastomas and confers high-risk classification, often regardless of stage. Drives aggressive disease, poor differentiation, and chemotherapy resistance. Modern neuroblastoma treatment is stratified almost entirely on MYCN status + stage + age. Indirect MYCN targeting via BET inhibitors and aurora kinase A inhibitors is in active clinical development.",
+    "tags": [
+      "chapter:4",
+      "topic:MYC",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4 + pediatric oncology literature"
+  },
+  {
+    "id": "ch4-024",
+    "type": "mcq",
+    "front": "Which downstream pathways are activated by RAS in its GTP-bound state?",
+    "options": [
+      "Only the RAF-MEK-ERK pathway",
+      "Only the PI3K-AKT pathway",
+      "RAF-MEK-ERK, PI3K-AKT, and RalGDS pathways (among others)",
+      "Hedgehog signaling only"
+    ],
+    "correct": 2,
+    "back": "Multiple — RAF-MEK-ERK, PI3K-AKT, RalGDS, and others.",
+    "explanation": "RAS is a signaling hub. RAS-GTP binds RAF (→MEK→ERK proliferation), PI3K (→AKT survival/metabolism), and RalGDS (→Ral pathway, vesicle trafficking and transformation). This multi-output design explains why RAS mutation drives such diverse phenotypes — it's not one pathway, it's a network. Also why downstream inhibition (MEK inhibitor alone) is rarely sufficient: blocking one output reroutes signal through the others.",
+    "tags": [
+      "chapter:4",
+      "topic:RAS",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4, p. 122-126; cross-ref Ch 6"
+  },
+  {
+    "id": "ch4-025",
+    "type": "flashcard",
+    "front": "How does MYC contribute to the Warburg effect (aerobic glycolysis) and tumor metabolism?",
+    "back": "MYC transactivates glycolytic enzymes (LDHA, HK2, ENO1), glutamine transporters (SLC1A5/ASCT2), and glutaminase (GLS) — coupling proliferative signaling with metabolic reprogramming. Cancer cells become 'glutamine-addicted' as well as glycolytic.",
+    "explanation": "MYC's metabolic program isn't just side-effect — it's essential. Proliferating cells need carbon (for nucleotides, amino acids, lipids) and ATP. MYC ensures the supply lines match the demand. Glutamine addiction is being exploited therapeutically with GLS inhibitors (telaglenastat / CB-839) in clinical trials. The Warburg effect (aerobic glycolysis) is partially driven by MYC + HIF1α + AKT/mTOR.",
+    "tags": [
+      "chapter:4",
+      "topic:MYC",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4 + cancer metabolism literature"
+  },
+  {
+    "id": "ch4-026",
+    "type": "mcq",
+    "front": "RAS proteins must be post-translationally modified to function. What's the key modification?",
+    "options": [
+      "N-terminal acetylation",
+      "C-terminal prenylation (farnesylation) — attachment of a lipid moiety to anchor RAS to the inner plasma membrane",
+      "Phosphorylation by AKT",
+      "O-glycosylation of serines"
+    ],
+    "correct": 1,
+    "back": "C-terminal farnesylation — anchors RAS to plasma membrane.",
+    "explanation": "RAS needs membrane localization to signal. Farnesyltransferase (FTase) adds a 15-carbon farnesyl group to the CAAX motif at RAS's C-terminus. This led to a major drug class — farnesyltransferase inhibitors (FTIs) — which mostly failed in trials because KRAS and NRAS can be alternatively geranylgeranylated when FTase is blocked (HRAS cannot — so FTIs work in HRAS-driven cancers like some thyroid tumors and tipifarnib for HRAS-mutant head & neck SCC).",
+    "tags": [
+      "chapter:4",
+      "topic:RAS",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4, p. 124-126"
+  },
+  {
+    "id": "ch4-027",
+    "type": "mcq",
+    "front": "Which mechanism explains the action of imatinib (Gleevec) on BCR-ABL?",
+    "options": [
+      "Imatinib degrades the BCR-ABL fusion protein",
+      "Imatinib competitively occupies the ATP-binding pocket of ABL, blocking its kinase activity",
+      "Imatinib reverses the t(9;22) translocation",
+      "Imatinib blocks BCR-ABL nuclear localization"
+    ],
+    "correct": 1,
+    "back": "Competes with ATP at ABL's kinase active site.",
+    "explanation": "Imatinib binds the inactive conformation of ABL kinase, locking it. Originally developed for PDGFR-α inhibition, found to also potently inhibit ABL. Approval (2001) was the prototype of rational, structure-guided cancer drug development. Resistance arises mostly via 'gatekeeper' T315I mutation — blocks imatinib binding. Newer-generation inhibitors (dasatinib, nilotinib, bosutinib) overcome some resistance; ponatinib is the third-gen drug that hits T315I (with toxicity tradeoffs).",
+    "tags": [
+      "chapter:4",
+      "topic:kinase-drugs",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4 + classical Gleevec literature"
+  },
+  {
+    "id": "ch4-028",
+    "type": "mcq",
+    "front": "Which observation suggests that a single oncogene is generally NOT sufficient to fully transform a normal primary human cell?",
+    "options": [
+      "RAS alone induces immortalization but not full transformation in primary human cells; full transformation requires combinations (RAS + TERT + SV40 large T, etc.)",
+      "All oncogenes individually cause cancer immediately upon expression in any cell",
+      "Oncogenes only work in cancer cells, never in normal cells",
+      "Normal cells reject all foreign DNA"
+    ],
+    "correct": 0,
+    "back": "Primary cells need multiple cooperating hits (RAS alone is insufficient).",
+    "explanation": "Classic Hahn & Weinberg 1999 experiment: HRAS + hTERT + SV40 LT (inactivates p53 and Rb) was the minimum combo to fully transform primary human cells in vitro. RAS alone induces oncogene-induced senescence (a p53/p16-driven tumor-suppressor response). The 'multi-hit' nature of cancer is built into the biology — single oncogenes activate tumor-suppressor brakes; cancer arises when brakes are also released.",
+    "tags": [
+      "chapter:4",
+      "topic:multi-hit",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4 + Hahn et al. Nature 1999"
+  },
+  {
+    "id": "ch4-029",
+    "type": "flashcard",
+    "front": "What is oncogene-induced senescence (OIS), and how does it act as a tumor-suppressor mechanism?",
+    "back": "Strong oncogenic signaling (e.g., HRAS G12V in primary cells) triggers replication stress and DNA damage responses, activating p53 and p16-Rb pathways → permanent cell cycle arrest (senescence). Senescent cells stop dividing and secrete inflammatory factors (SASP — senescence-associated secretory phenotype). Acts as a brake against cancer initiation.",
+    "explanation": "Discovered by Manuel Serrano (1997) with HRAS in primary cells. Explains why oncogene mutations alone often don't cause cancer — senescence kicks in. To progress, cells must additionally lose p53 or p16/INK4a (Knudson-style hits). Senescence can be paradoxically tumor-promoting too (SASP creates inflammatory microenvironment in old tissues). Senolytics — drugs that selectively kill senescent cells — are an emerging therapeutic class.",
+    "tags": [
+      "chapter:4",
+      "topic:OIS-senescence",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4 + Serrano 1997, modern senescence literature"
+  },
+  {
+    "id": "ch4-030",
+    "type": "mcq",
+    "front": "Which finding made HER2 the iconic biomarker for targeted cancer therapy in solid tumors?",
+    "options": [
+      "Discovery that HER2 overexpression correlates with poor prognosis AND predicts response to anti-HER2 antibody (trastuzumab)",
+      "Discovery that HER2 is mutated in 95% of breast cancers",
+      "Discovery that HER2 expression is identical across all breast tumors",
+      "Discovery that HER2 is a tumor suppressor"
+    ],
+    "correct": 0,
+    "back": "Prognostic biomarker + predictive of trastuzumab benefit.",
+    "explanation": "Slamon's 1987 paper linked HER2 amplification to worse breast cancer prognosis. Trastuzumab (Genentech, FDA 1998) targeted the very molecule responsible. Combined: HER2 testing became the first companion-diagnostic-plus-targeted-therapy combo for a solid tumor. Modern extensions: T-DM1 (antibody-drug conjugate), pertuzumab (dual-binding), tucatinib (oral TKI), T-DXd (deruxtecan) — entire pharmacopeia built around HER2.",
+    "tags": [
+      "chapter:4",
+      "topic:HER2",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 4, p. 128-130 + Slamon Science 1987"
+  },
+  {
+    "id": "ch4-031",
+    "type": "mcq",
+    "front": "ALK rearrangements in pediatric anaplastic large-cell lymphoma typically take the form of:",
+    "options": [
+      "Point mutations in the kinase domain",
+      "NPM-ALK fusion (t(2;5)) — fusing nucleophosmin to ALK kinase",
+      "Gene amplification only",
+      "Deletion of the ALK gene"
+    ],
+    "correct": 1,
+    "back": "NPM-ALK fusion via t(2;5).",
+    "explanation": "ALK rearrangements appear across different cancers with different fusion partners: NPM-ALK in anaplastic large-cell lymphoma, EML4-ALK in lung adenocarcinoma, KIF5B-ALK and others. The common theme: the partner provides dimerization (oligomerization) → constitutive ALK kinase activation. ALK inhibitors (crizotinib, ceritinib, alectinib, lorlatinib) work across these tumors despite different partners — target is the ALK kinase, not the fusion structure.",
+    "tags": [
+      "chapter:4",
+      "topic:fusion-oncogenes",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4 + ALK literature"
+  },
+  {
+    "id": "ch4-032",
+    "type": "cloze",
+    "front": "The Philadelphia chromosome is the product of a reciprocal translocation between chromosomes ____ and ____, fusing the ____ and ____ genes.",
+    "options": [
+      "9 and 22; BCR and ABL",
+      "8 and 14; MYC and IgH",
+      "15 and 17; PML and RARA",
+      "2 and 5; NPM and ALK"
+    ],
+    "correct": 0,
+    "back": "Chromosomes 9 and 22; BCR and ABL genes.",
+    "explanation": "Classic reciprocal t(9;22)(q34;q11) — ABL from chr 9 fuses to BCR on chr 22 → derivative chr 22 = Philadelphia chromosome. The other options describe different important translocations: t(8;14) Burkitt; t(15;17) APL; t(2;5) NPM-ALK. Memorize this set — it's high-yield for exams and clinically central.",
+    "tags": [
+      "chapter:4",
+      "topic:fusion-oncogenes",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 4, p. 130-132"
+  },
+  {
+    "id": "ch4-033",
+    "type": "mcq",
+    "front": "Why is c-MYC considered exceptionally difficult to drug directly?",
+    "options": [
+      "c-MYC is located inside mitochondria",
+      "c-MYC is a transcription factor with a long intrinsically disordered region, no enzymatic active site, and limited druggable pockets",
+      "c-MYC is rapidly degraded in any cell",
+      "c-MYC has no homologs in human cells"
+    ],
+    "correct": 1,
+    "back": "Transcription factor — disordered, no enzymatic pocket, flat protein-protein interfaces.",
+    "explanation": "Direct small-molecule inhibition of c-MYC has eluded the field for decades. Indirect strategies dominate: BET inhibitors (block MYC transcription via BRD4 displacement at super-enhancers), CDK7/9 inhibitors (transcriptional kinases), and OMOMYC (a peptide dominant-negative MYC). Some recent direct binders are in early trials. The challenge isn't unique to MYC — most transcription factors share the same druggability issue.",
+    "tags": [
+      "chapter:4",
+      "topic:MYC",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4 + MYC drug discovery literature"
+  },
+  {
+    "id": "ch4-034",
+    "type": "flashcard",
+    "front": "What does it mean that a tumor is 'KRAS G12C addicted', and how does the drug exploit this?",
+    "back": "KRAS G12C-mutant cells depend on KRAS G12C signaling to survive (oncogene addiction). Sotorasib/adagrasib selectively bind a cysteine at position 12 in the GDP-bound (off) state of KRAS — trapping KRAS in the inactive state and shutting down downstream signaling. Wild-type KRAS lacks the cysteine, so the drugs are selective for the mutant.",
+    "explanation": "Smart molecular design: the drugs exploit the very mutation that creates the cancer. Sotorasib (FDA 2021) for KRAS G12C lung adeno; adagrasib (FDA 2022) similar. Response rates ~30–40%, durability limited by resistance (KRAS Y96 mutations, RAS amplification, bypass via RTK reactivation). Combo strategies (KRAS G12C + SHP2i, EGFRi, MEKi) in trials.",
+    "tags": [
+      "chapter:4",
+      "topic:RAS",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4 + 2021-2024 KRAS inhibitor literature"
+  },
+  {
+    "id": "ch4-035",
+    "type": "mcq",
+    "front": "Which feature of MYC translocations explains why MYC overexpression is so transforming?",
+    "options": [
+      "The translocation always mutates MYC's coding sequence",
+      "The translocation removes MYC's normal upstream regulatory elements and places it under a constitutively active enhancer, releasing it from feedback control",
+      "The translocation always amplifies MYC 100-fold",
+      "The translocation creates a new MYC isoform with different function"
+    ],
+    "correct": 1,
+    "back": "Bypasses normal regulation by placing MYC under a strong constitutive enhancer.",
+    "explanation": "MYC mRNA and protein are normally tightly autoregulated — short half-lives, multiple negative feedback loops. The translocation severs MYC from these regulatory inputs and tethers it to an unrelated active locus (IgH in Burkitt). The coding sequence may be unchanged — the lesion is regulatory. Same principle for other oncogenes: BCL2 in follicular lymphoma t(14;18) → IgH enhancer drives BCL2 → blocks apoptosis. Regulatory hijacking is a major oncogenic mechanism.",
+    "tags": [
+      "chapter:4",
+      "topic:MYC",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4, p. 132-138"
+  },
+  {
+    "id": "ch4-036",
+    "type": "mcq",
+    "front": "BCL2 translocation in follicular lymphoma t(14;18) is oncogenic primarily because BCL2:",
+    "options": [
+      "Activates the cell cycle directly",
+      "Inhibits apoptosis by blocking BAX/BAK at the mitochondrial outer membrane",
+      "Drives glycolysis like MYC",
+      "Encodes a tyrosine kinase"
+    ],
+    "correct": 1,
+    "back": "Anti-apoptotic — blocks mitochondrial outer membrane permeabilization.",
+    "explanation": "BCL2 is the founding member of the anti-apoptotic BCL2 family. Overexpression prevents cells from dying when they should. Importantly: BCL2 doesn't make cells proliferate faster — it makes them not die. This is why follicular lymphoma grows slowly but is incurable (cells accumulate rather than expand fast). Venetoclax (BH3-mimetic, BCL2 inhibitor) is approved for CLL and AML — a triumph of structure-based drug design against an intrinsically disordered protein-protein interaction.",
+    "tags": [
+      "chapter:4",
+      "topic:BCL2",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4 + apoptosis/BCL2 literature"
+  },
+  {
+    "id": "ch4-037",
+    "type": "flashcard",
+    "front": "What is 'synthetic lethality' in cancer drug discovery, and give one approved example.",
+    "back": "Synthetic lethality = when two genetic perturbations together are lethal, but each alone is tolerated. In cancer: target gene B is essential only in cells that have lost gene A. Approved example: PARP inhibitors (olaparib, talazoparib) in BRCA1/2-mutant tumors — BRCA loss + PARP inhibition together cause replication-fork collapse and cell death.",
+    "explanation": "Coined by genetics in the 1940s, applied to cancer by Hartwell/Friend/Kaelin and others in the 1990s-2000s. Power: lets you target a tumor-suppressor-deficient cancer indirectly. PARP inhibition in BRCA-mutant breast/ovarian/prostate/pancreatic = first clinical realization. New examples emerging: ATR inhibitors in ATM-deficient, WRN inhibitors in MSI-high, PRMT5 in MTAP-deleted. Major paradigm of modern oncology drug discovery.",
+    "tags": [
+      "chapter:4",
+      "topic:synthetic-lethality",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4 + Bryant 2005, Farmer 2005, modern PARPi literature"
+  },
+  {
+    "id": "ch4-038",
+    "type": "mcq",
+    "front": "Which is the most likely explanation for why oncogene mutations cluster at specific 'hotspot' residues (e.g., KRAS codon 12, BRAF V600, IDH1 R132)?",
+    "options": [
+      "These residues are mutational hotspots due to underlying sequence context only",
+      "These specific changes produce gain-of-function activation; other changes either don't activate or are loss-of-function and selected against in cancer",
+      "Random mutational chance",
+      "These are the only positions that can mutate in those genes"
+    ],
+    "correct": 1,
+    "back": "Positive selection — only specific gain-of-function changes are preserved.",
+    "explanation": "Hotspot mutations reveal Darwinian selection acting on tumor cells. Most mutations are passengers; the ones that recur in independent tumors do so because they confer specific functional consequences. KRAS codon 12 is structurally where GTP hydrolysis machinery resides — only certain substitutions impair it without breaking the protein. BRAF V600E uniquely mimics activation-loop phosphorylation. IDH1 R132H creates the neomorphic activity (2-HG production). Hotspot = functionally privileged position.",
+    "tags": [
+      "chapter:4",
+      "topic:hotspot-mutations",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4 + cancer genomics literature"
+  },
+  {
+    "id": "ch4-039",
+    "type": "mcq",
+    "front": "IDH1 R132H mutations in glioma and AML are unusual because they:",
+    "options": [
+      "Reduce IDH1 enzymatic activity entirely (loss-of-function)",
+      "Are 'neomorphic' — they don't just inactivate IDH1 but give it a new enzymatic function: producing the oncometabolite 2-hydroxyglutarate (2-HG)",
+      "Affect protein stability without altering activity",
+      "Reduce IDH1 expression"
+    ],
+    "correct": 1,
+    "back": "Neomorphic — produce the oncometabolite 2-hydroxyglutarate.",
+    "explanation": "IDH1 normally converts isocitrate → α-ketoglutarate. R132H mutant converts α-ketoglutarate → 2-HG. 2-HG inhibits α-KG-dependent dioxygenases (TET enzymes for DNA demethylation, Jumonji histone demethylases) — globally altering epigenome. Result: differentiation block + hypermethylated DNA. Targetable: ivosidenib (IDH1) and enasidenib (IDH2) approved for AML; vorasidenib for IDH-mutant glioma (2024). Neomorphism is rare but mechanistically rich.",
+    "tags": [
+      "chapter:4",
+      "topic:IDH-neomorphic",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 4 + IDH-mutant cancer literature"
+  },
+  {
+    "id": "ch4-040",
+    "type": "flashcard",
+    "front": "Summarize: what's the big-picture conceptual progression of Ch 4 in one paragraph.",
+    "back": "Proto-oncogenes are normal cellular genes that drive proliferation under regulation. They become oncogenes via four classical activation mechanisms (point mutation, amplification, translocation, insertional). Activation is dominant — one allele is enough. Most known oncogenes encode signaling proteins (RTKs like EGFR/HER2), GTPases (RAS family), kinases (RAF, BRAF, ABL), or transcription factors (MYC). Cells can become 'addicted' to ongoing oncogene signaling, opening therapeutic windows for targeted drugs. Resistance arises via clonal selection. Single oncogene activation alone usually triggers tumor-suppressor responses (senescence, apoptosis) — full transformation requires loss of tumor suppressors (Ch 7+) too.",
+    "explanation": "This is the master frame for Ch 4. The next chapters (5 = growth factors + receptors in detail, 6 = cytoplasmic signaling cascades) zoom into specific layers of the picture sketched here. Together Chs 4-6 build the 'pro-growth' half of the cancer story; Chs 7-9 build the 'lost brakes' half (tumor suppressors).",
+    "tags": [
+      "chapter:4",
+      "topic:synthesis",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 4 synthesis"
+  },
+  {
+    "id": "ch5-001",
+    "type": "mcq",
+    "front": "What is the basic structural architecture of a receptor tyrosine kinase (RTK)?",
+    "options": [
+      "Extracellular ligand-binding domain, single transmembrane helix, intracellular kinase domain",
+      "Seven transmembrane helices connected by extracellular loops",
+      "Soluble cytoplasmic kinase only",
+      "Extracellular kinase + intracellular ligand-binding domain"
+    ],
+    "correct": 0,
+    "back": "Extracellular ligand-binding + single TM helix + intracellular kinase.",
+    "explanation": "The universal RTK blueprint. Examples: EGFR, HER2/3/4, FGFR1-4, VEGFR1-3, PDGFR-α/β, IGF1R, MET, RET, ALK, ROS1, TRK family, AXL, KIT, FLT3. 58 RTKs in the human genome, organized into ~20 subfamilies. The 7-transmembrane architecture (option B) is GPCRs — totally different class. RTK design lends itself to extracellular antibody targeting AND intracellular small-molecule kinase inhibition — both major drug classes.",
+    "tags": [
+      "chapter:5",
+      "topic:RTK-architecture",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 5, p. 151-156"
+  },
+  {
+    "id": "ch5-002",
+    "type": "mcq",
+    "front": "What is the typical mechanism of RTK activation by a ligand?",
+    "options": [
+      "Direct allosteric change in a single receptor monomer",
+      "Ligand binding induces receptor dimerization (or stabilizes pre-formed dimers), bringing two kinase domains together for trans-autophosphorylation",
+      "Ligand cleaves the receptor proteolytically",
+      "Ligand binds inside the cytoplasm and triggers receptor internalization"
+    ],
+    "correct": 1,
+    "back": "Ligand → dimerization → trans-autophosphorylation of kinase domains.",
+    "explanation": "Trans-autophosphorylation: kinase A phosphorylates kinase B and vice versa. Phosphorylated tyrosines in the cytoplasmic tail become docking sites for SH2/PTB-domain-containing adaptors (GRB2, SHC, PI3K p85, PLC-γ, etc.). Cancer-driving exception: HER2 has no known ligand but spontaneously dimerizes when overexpressed. Many cancer mutations bypass the ligand requirement entirely — e.g., EGFR Exon 19 deletions favor active dimer conformation without ligand.",
+    "tags": [
+      "chapter:5",
+      "topic:RTK-activation",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5, p. 153-158"
+  },
+  {
+    "id": "ch5-003",
+    "type": "flashcard",
+    "front": "Name three major mechanisms by which RTKs become oncogenic.",
+    "back": "(1) Gene amplification → overexpression → ligand-independent dimerization (HER2 in breast). (2) Activating point mutations → ligand-independent kinase activity (EGFR L858R, exon 19 del in lung adeno). (3) Gene fusions / chromosomal rearrangements → constitutive dimerization via partner-driven oligomerization (EML4-ALK, BCR-ABL — though ABL is non-receptor, same logic).",
+    "explanation": "A fourth: autocrine ligand loops — tumor cells produce both the receptor and its ligand (TGFα + EGFR in many epithelial tumors). A fifth, indirect: downstream pathway hyperactivation phenocopies upstream RTK activation. The diversity of activation mechanisms is why RTKs are the single largest druggable target class in oncology — ~half of approved targeted cancer drugs hit RTKs or their downstream kinases.",
+    "tags": [
+      "chapter:5",
+      "topic:RTK-oncogenic",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 5, p. 162-170"
+  },
+  {
+    "id": "ch5-004",
+    "type": "mcq",
+    "front": "EGFR (ERBB1/HER1) activating mutations in lung adenocarcinoma cluster in which region of the protein?",
+    "options": [
+      "Extracellular ligand-binding domain (subdomain L1)",
+      "Transmembrane domain",
+      "Kinase domain — especially exon 19 in-frame deletions and exon 21 L858R",
+      "C-terminal autophosphorylation tail"
+    ],
+    "correct": 2,
+    "back": "Kinase domain — exon 19 deletions (~45%) and L858R (~40%) dominate.",
+    "explanation": "These mutations destabilize the inactive kinase conformation, favoring the active state and ligand-independent signaling. Strongly enriched in lung adenocarcinoma of never/light smokers, women, and East Asian populations (~50% prevalence in Asian non-smokers vs ~15% in Western non-smokers). First-line TKIs: osimertinib (third-gen, also covers T790M resistance mutation). Highly responsive but resistance is universal — T790M was the dominant first-gen resistance mechanism; now C797S after osimertinib.",
+    "tags": [
+      "chapter:5",
+      "topic:EGFR",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + EGFR-mutant lung cancer literature"
+  },
+  {
+    "id": "ch5-005",
+    "type": "mcq",
+    "front": "Why does HER2 amplification cause oncogenic signaling even though HER2 has no known ligand?",
+    "options": [
+      "HER2 spontaneously binds EGF",
+      "HER2 is the preferred dimerization partner for other ERBB members (HER1, HER3, HER4) AND, when massively overexpressed, forms HER2-HER2 homodimers spontaneously — both producing constitutive signaling",
+      "HER2 has intrinsic ligand-independent kinase activity at any expression level",
+      "HER2 only signals when bound to insulin"
+    ],
+    "correct": 1,
+    "back": "HER2 has a constitutively dimerization-ready conformation + becomes self-dimerizing when overexpressed.",
+    "explanation": "Structurally, HER2's extracellular domain is fixed in a 'ready-to-dimerize' conformation, while HER1/3/4 require ligand binding to expose their dimerization arm. HER2 is therefore the preferred heterodimer partner — boosting signaling from any HER2-containing pair. With amplification, HER2-HER2 homodimers form by mass action. Pertuzumab specifically blocks HER2 heterodimerization (binds different epitope from trastuzumab) — complementary mechanism explaining their additive clinical benefit.",
+    "tags": [
+      "chapter:5",
+      "topic:HER2",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + HER family literature"
+  },
+  {
+    "id": "ch5-006",
+    "type": "flashcard",
+    "front": "What is an autocrine signaling loop in cancer, and give a classical example.",
+    "back": "A cell produces both a growth factor and its receptor — stimulating itself continuously without needing external signals. Classical example: many epithelial cancers co-express TGF-α and EGFR, driving constitutive EGFR pathway activation. Glioblastomas co-express PDGF and PDGFR; some sarcomas do IGF and IGF1R.",
+    "explanation": "Autocrine loops were among the earliest mechanisms recognized in cancer (Sporn & Todaro, 1980 — coined 'autocrine secretion'). They explain how cells can become independent of microenvironmental growth signals — Hallmark of Cancer #1 ('sustaining proliferative signaling'). Therapeutic implications: targeting either the ligand or the receptor breaks the loop. Cetuximab (anti-EGFR Ab) works partly by blocking ligand access.",
+    "tags": [
+      "chapter:5",
+      "topic:autocrine",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 5, p. 158-162"
+  },
+  {
+    "id": "ch5-007",
+    "type": "mcq",
+    "front": "Which of these growth factor / receptor pairs is most associated with chronic lymphocytic leukemia and gastrointestinal stromal tumors (GIST)?",
+    "options": [
+      "EGF / EGFR",
+      "PDGF / PDGFR",
+      "SCF (Stem Cell Factor) / KIT — and KIT mutations in GIST",
+      "VEGF / VEGFR"
+    ],
+    "correct": 2,
+    "back": "SCF / KIT — KIT activating mutations drive ~80% of GIST.",
+    "explanation": "KIT is the RTK for Stem Cell Factor. ~80% of GISTs harbor KIT activating mutations (exon 11 most common); another ~5–10% have PDGFRA mutations. GIST was historically treated as a smooth muscle sarcoma until KIT was identified — then imatinib (a multi-kinase inhibitor including KIT) revolutionized treatment. The discovery cascade: GIST → KIT mutations → imatinib repurposing → dramatic responses → entire disease redefined.",
+    "tags": [
+      "chapter:5",
+      "topic:KIT-GIST",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + GIST literature"
+  },
+  {
+    "id": "ch5-008",
+    "type": "mcq",
+    "front": "Why was the discovery that PDGF and v-sis (the simian sarcoma virus oncogene) are nearly identical so important historically?",
+    "options": [
+      "It showed that viruses produce growth factors during infection",
+      "It revealed that a viral oncogene could be a captured cellular growth factor gene — establishing growth factors themselves as oncogenes",
+      "It identified the first tumor suppressor",
+      "It showed PDGF is non-functional"
+    ],
+    "correct": 1,
+    "back": "Established that growth factors themselves can be oncogenes — when expressed inappropriately.",
+    "explanation": "Doolittle et al. 1983: comparing the v-sis sequence to existing databases revealed near-identity to PDGF B chain. This was the first oncogene identified as a growth factor (rather than a receptor or signaling protein). Concept: aberrant expression of normal growth factors in cells that also express their receptors creates autocrine loops → cancer. Same paradigm later: HST/FGF4 and other FGF family members as oncogenes in NIH 3T3 transfection screens.",
+    "tags": [
+      "chapter:5",
+      "topic:history-growth-factors",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + Doolittle Science 1983"
+  },
+  {
+    "id": "ch5-009",
+    "type": "cloze",
+    "front": "The discovery that v-sis (the simian sarcoma virus oncogene) is nearly identical to the cellular gene encoding ____ established that growth factors themselves can be ____ when aberrantly expressed.",
+    "options": [
+      "PDGF B chain; oncogenes",
+      "EGF; tumor suppressors",
+      "VEGF; cytokines",
+      "TGF-β; receptors"
+    ],
+    "correct": 0,
+    "back": "PDGF B chain; oncogenes",
+    "explanation": "Reinforces ch5-008 — keep this connection sharp. PDGF/v-sis taught the field that all four 'positions' in growth-factor signaling can be oncogenic when activated: ligand (v-sis/PDGF), receptor (v-erbB/EGFR), downstream signaling proteins (v-ras), and transcription factors (v-myc).",
+    "tags": [
+      "chapter:5",
+      "topic:history-growth-factors",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 5 + Doolittle Science 1983"
+  },
+  {
+    "id": "ch5-010",
+    "type": "mcq",
+    "front": "How do receptor internalization and downregulation normally limit RTK signaling?",
+    "options": [
+      "Activated RTKs are quickly degraded by the proteasome on the cell surface",
+      "Activated RTKs are ubiquitinated (Cbl-mediated), endocytosed, and either recycled or degraded in lysosomes — limiting signaling duration",
+      "Activated RTKs spontaneously self-cleave their kinase domains",
+      "Activated RTKs immediately translocate to the nucleus"
+    ],
+    "correct": 1,
+    "back": "Ubiquitination (Cbl) → endocytosis → recycling or lysosomal degradation.",
+    "explanation": "Cbl is an E3 ubiquitin ligase that recognizes phosphorylated RTKs and targets them for clathrin-mediated endocytosis. Cancer relevance: Cbl loss-of-function mutations (in some leukemias) prevent RTK downregulation → sustained signaling. Many oncogenic RTK mutations also impair this downregulation pathway (EGFRvIII in glioblastoma — deletion of exons 2-7 — escapes Cbl recognition). Signal duration matters as much as signal initiation.",
+    "tags": [
+      "chapter:5",
+      "topic:RTK-downregulation",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5, p. 165-170"
+  },
+  {
+    "id": "ch5-011",
+    "type": "flashcard",
+    "front": "What is EGFRvIII, and what cancer is it associated with?",
+    "back": "EGFRvIII = an EGFR variant with deletion of exons 2-7 (encoding part of the extracellular domain), producing a truncated, ligand-independent, constitutively active receptor. Strongly associated with glioblastoma (~25–30% of cases) and rarely seen in other tumors.",
+    "explanation": "Tumor-specific neoantigen — the novel junction created by the deletion is unique to tumor cells. This makes EGFRvIII a target for both tumor vaccines (rindopepimut, mixed clinical results) and CAR-T cells. EGFRvIII also escapes normal downregulation pathways (no Cbl binding) — sustained signaling. Despite its promise, EGFRvIII-targeted therapies have shown only modest clinical success — glioblastoma's intratumoral heterogeneity (only a subset of cells carry the variant) complicates targeting.",
+    "tags": [
+      "chapter:5",
+      "topic:EGFRvIII",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + glioblastoma literature"
+  },
+  {
+    "id": "ch5-012",
+    "type": "mcq",
+    "front": "What is the difference between an EGFR-targeting antibody (cetuximab) and an EGFR-targeting small-molecule TKI (erlotinib)?",
+    "options": [
+      "Cetuximab is given orally; erlotinib is IV",
+      "Cetuximab binds the extracellular domain (blocks ligand binding and dimerization, also engages immune effectors); erlotinib competes with ATP at the intracellular kinase domain — they hit different sites of the same target",
+      "They are biochemically identical",
+      "Cetuximab inhibits the kinase activity directly"
+    ],
+    "correct": 1,
+    "back": "Antibody = extracellular blockade + immune engagement. TKI = intracellular kinase inhibition.",
+    "explanation": "Clinical implications: antibodies are effective regardless of kinase mutation status (work in colorectal cancer where EGFR is overexpressed but unmutated). TKIs work best in tumors with kinase-domain activating mutations (EGFR-mutant lung cancer). KRAS mutation downstream renders both classes ineffective — that's why cetuximab is used only in RAS-wildtype colorectal. Each modality has distinct resistance profiles, ADCC engagement, blood-brain barrier penetration, and toxicity profile.",
+    "tags": [
+      "chapter:5",
+      "topic:EGFR-drugs",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + clinical EGFR literature"
+  },
+  {
+    "id": "ch5-013",
+    "type": "mcq",
+    "front": "Why is anti-EGFR therapy (cetuximab, panitumumab) ineffective in KRAS-mutant colorectal cancer?",
+    "options": [
+      "KRAS-mutant tumors don't express EGFR",
+      "KRAS mutations activate the downstream pathway (RAS-RAF-MEK-ERK) constitutively — blocking the upstream receptor has no effect",
+      "KRAS mutations cause antibody degradation",
+      "KRAS-mutant tumors have higher immunity"
+    ],
+    "correct": 1,
+    "back": "Downstream constitutive activation bypasses upstream EGFR blockade.",
+    "explanation": "Classic 'pathway bypass' logic. KRAS mutation means the signal is on regardless of EGFR status. Established by extended RAS testing (KRAS exons 2/3/4 and NRAS) as mandatory before cetuximab/panitumumab in colorectal cancer — saved many patients from useless toxic therapy. Same logic applies to BRAF V600E mutant colorectal (also resistant to EGFR mAb monotherapy). Modern strategy: BRAF + EGFR + sometimes MEK combinations.",
+    "tags": [
+      "chapter:5",
+      "topic:resistance",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + colorectal cancer literature"
+  },
+  {
+    "id": "ch5-014",
+    "type": "mcq",
+    "front": "MET amplification is a common resistance mechanism to which targeted therapy?",
+    "options": [
+      "Trastuzumab in HER2+ breast",
+      "EGFR TKIs (erlotinib, gefitinib, osimertinib) in EGFR-mutant lung cancer",
+      "Imatinib in BCR-ABL+ CML",
+      "Vemurafenib in BRAF V600E melanoma"
+    ],
+    "correct": 1,
+    "back": "EGFR TKI resistance in EGFR-mutant lung cancer.",
+    "explanation": "MET amplification can drive PI3K-AKT and RAS-MAPK signaling independently of EGFR — providing a 'parallel road' around the blocked receptor. ~5–20% of EGFR TKI-resistant cases show MET amplification. Therapeutic strategy: combine EGFR TKI + MET inhibitor (capmatinib, tepotinib). Demonstrates the broader concept: resistance mechanisms often involve activating *other* RTKs that converge on the same downstream pathways — the network is robust.",
+    "tags": [
+      "chapter:5",
+      "topic:bypass-resistance",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + EGFR resistance literature"
+  },
+  {
+    "id": "ch5-015",
+    "type": "flashcard",
+    "front": "What are antibody-drug conjugates (ADCs), and give a HER2-targeted example.",
+    "back": "ADCs = monoclonal antibodies covalently linked to a cytotoxic payload via a chemical linker. The antibody delivers the toxin specifically to receptor-expressing cells; internalization releases the cytotoxin intracellularly. HER2-targeted example: trastuzumab deruxtecan (T-DXd, Enhertu) — trastuzumab linked to a topoisomerase I inhibitor.",
+    "explanation": "ADC concept: 'magic bullet' precision delivery of a chemotherapy payload. T-DXd has been transformative — effective even in HER2-low breast cancer (previously HER2-negative) because of the bystander effect (the cleaved payload diffuses to neighboring cells). Other ADCs: T-DM1 (older HER2 ADC), sacituzumab govitecan (TROP2-targeted, triple-negative breast), enfortumab vedotin (Nectin-4, urothelial). One of the fastest-growing classes in oncology.",
+    "tags": [
+      "chapter:5",
+      "topic:ADCs",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + ADC literature"
+  },
+  {
+    "id": "ch5-016",
+    "type": "mcq",
+    "front": "Which RTK family is most associated with angiogenesis, and what drugs target it?",
+    "options": [
+      "EGFR family — targeted by cetuximab, erlotinib",
+      "VEGFR family (VEGFR1-3) — targeted by bevacizumab (anti-VEGF mAb) and sunitinib/sorafenib/lenvatinib/etc. (multi-kinase TKIs)",
+      "ALK family — targeted by crizotinib",
+      "MET — targeted by capmatinib"
+    ],
+    "correct": 1,
+    "back": "VEGFR family — antibodies (bevacizumab, ramucirumab) + multi-kinase TKIs (sunitinib, sorafenib).",
+    "explanation": "Tumor angiogenesis (Hallmark of Cancer #5) was Judah Folkman's life work — established that tumors >1-2 mm need new blood vessels. VEGF-A (the master angiogenic factor) binds VEGFR2 primarily. Bevacizumab binds VEGF (ligand sequestration); sunitinib/sorafenib/lenvatinib inhibit VEGFR kinase + other RTKs. Limitation: anti-angiogenic monotherapy is rarely curative — tumors adapt via alternative angiogenic factors (FGF, PlGF, angiopoietins).",
+    "tags": [
+      "chapter:5",
+      "topic:angiogenesis-VEGF",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 5 + angiogenesis literature; full discussion Ch 13"
+  },
+  {
+    "id": "ch5-017",
+    "type": "mcq",
+    "front": "Which is the typical cellular consequence of activating an RTK pathway downstream effector PI3K?",
+    "options": [
+      "Cell cycle arrest at G2/M",
+      "Activation of AKT → mTORC1 → protein synthesis, anabolic metabolism, anti-apoptotic signaling, growth (cell size)",
+      "Apoptosis via cytochrome c release",
+      "Senescence via p16 induction"
+    ],
+    "correct": 1,
+    "back": "AKT → mTORC1 → anabolic metabolism, growth, survival.",
+    "explanation": "PI3K phosphorylates PIP2 to PIP3 at the membrane → AKT recruited and activated. AKT phosphorylates ~50 substrates including TSC2 (releasing inhibition of mTORC1), FOXO factors (anti-apoptotic), BAD (anti-apoptotic), GSK3β (metabolic). mTORC1 then drives protein synthesis (via 4EBP1, S6K) and lipid biosynthesis. The PI3K-AKT-mTOR axis is the dominant 'growth and survival' arm downstream of RTKs.",
+    "tags": [
+      "chapter:5",
+      "topic:PI3K-AKT",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + signaling reviews"
+  },
+  {
+    "id": "ch5-018",
+    "type": "flashcard",
+    "front": "What is PTEN, and how does it function as a tumor suppressor opposing PI3K?",
+    "back": "PTEN = Phosphatase and TENsin homolog. Lipid phosphatase that dephosphorylates PIP3 back to PIP2 — directly opposing PI3K. Loss of PTEN (deletion, mutation, or epigenetic silencing) is common across cancers (~20–30% of glioblastomas, endometrial, prostate, breast) → constitutive PI3K-AKT signaling.",
+    "explanation": "Classical tumor suppressor — Knudson-style biallelic inactivation. Germline PTEN mutations cause Cowden syndrome (multiple hamartomas + breast, thyroid, endometrial cancer risk). PTEN-deficient tumors are 'addicted' to PI3K-AKT-mTOR and potentially sensitive to AKT or PI3K inhibitors — though clinical results have been mixed. PTEN illustrates how tumor suppressor loss can phenocopy oncogene activation: same pathway turned on, different mechanism.",
+    "tags": [
+      "chapter:5",
+      "topic:PTEN",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + PTEN literature"
+  },
+  {
+    "id": "ch5-019",
+    "type": "mcq",
+    "front": "Why is FGFR (Fibroblast Growth Factor Receptor) signaling particularly relevant in urothelial (bladder) cancer?",
+    "options": [
+      "FGFR is the only RTK expressed in bladder tissue",
+      "FGFR3 mutations and FGFR2/3 fusions are common in urothelial cancer — addressable with erdafitinib (selective FGFR inhibitor)",
+      "FGFR ligands are produced specifically in urine",
+      "FGFR-mutant tumors arise only after BCG immunotherapy"
+    ],
+    "correct": 1,
+    "back": "FGFR3 mutations + FGFR2/3 fusions common in urothelial; erdafitinib targets them.",
+    "explanation": "~10-20% of urothelial cancers harbor activating FGFR alterations. Erdafitinib (FDA 2019) targets FGFR1-4 — first FGFR-specific approval in oncology. Important toxicity: hyperphosphatemia (FGFR23 regulates phosphate via FGF23-FGFR pathway). Other FGFR-relevant cancers: cholangiocarcinoma (FGFR2 fusions, pemigatinib/futibatinib approved), breast (FGFR amplification subset), endometrial. Active drug development space.",
+    "tags": [
+      "chapter:5",
+      "topic:FGFR",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + FGFR-targeted therapy literature"
+  },
+  {
+    "id": "ch5-020",
+    "type": "mcq",
+    "front": "Which RTK is the target of crizotinib's primary indication in cancer therapy?",
+    "options": [
+      "EGFR",
+      "HER2",
+      "ALK (and to a lesser extent ROS1, MET)",
+      "VEGFR2"
+    ],
+    "correct": 2,
+    "back": "ALK (primary) — also ROS1 and MET.",
+    "explanation": "Crizotinib was the first ALK inhibitor approved for EML4-ALK fusion lung adenocarcinoma (2011). It also inhibits ROS1 (~1-2% of lung adenocarcinomas have ROS1 fusions, distinct subset) and MET — sometimes used off-label in MET-driven cancers. Newer ALK inhibitors (alectinib, lorlatinib) are more potent, better CNS penetration, and overcome many crizotinib-resistance mutations.",
+    "tags": [
+      "chapter:5",
+      "topic:ALK-drugs",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 5 + ALK literature"
+  },
+  {
+    "id": "ch5-021",
+    "type": "flashcard",
+    "front": "What are the main classes of growth factor / receptor families relevant to cancer?",
+    "back": "(1) ERBB / HER family RTKs — EGF, TGF-α, neuregulins as ligands. (2) FGF family — 22 FGFs and 4 FGFRs. (3) PDGF / VEGF families — pericyte/vasculature signaling. (4) IGF — IGF1, IGF2, IGF1R. (5) HGF / MET. (6) Neurotrophins / TRK family (NTRK1-3). (7) Hematopoietic cytokines via JAK-STAT (not RTKs but functionally similar — receptors recruit JAK kinases). (8) TGF-β superfamily — distinct serine/threonine kinase receptors.",
+    "explanation": "All converge on a small number of downstream pathways: RAS-RAF-MEK-ERK, PI3K-AKT-mTOR, PLC-γ-PKC, JAK-STAT. The diversity is at the receptor level; the wiring downstream is conserved. This explains why cancers can switch between RTK addictions (e.g., MET amplification as EGFR-TKI resistance) — they all feed the same downstream nodes.",
+    "tags": [
+      "chapter:5",
+      "topic:RTK-families",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 5, p. 151-156"
+  },
+  {
+    "id": "ch5-022",
+    "type": "mcq",
+    "front": "NTRK gene fusions (TRK fusions) are unusual oncogenic drivers because they:",
+    "options": [
+      "Are common in many specific cancer types like breast and colorectal",
+      "Are rare overall but found across many different tumor types, leading to 'tumor-agnostic' FDA approval of larotrectinib and entrectinib",
+      "Only occur in pediatric tumors",
+      "Are not actionable with targeted therapy"
+    ],
+    "correct": 1,
+    "back": "Rare but tumor-agnostic — basis for histology-independent FDA approval.",
+    "explanation": "NTRK1/2/3 fusions: ~0.3% across all cancers, but >75% in certain rare tumors (infantile fibrosarcoma, secretory breast carcinoma, mammary analogue secretory carcinoma of salivary gland). Larotrectinib (2018) and entrectinib (2019) were the first 'tissue-agnostic' FDA approvals — approved for any solid tumor with NTRK fusion regardless of histology. Landmark for precision oncology: target the mutation, not the organ.",
+    "tags": [
+      "chapter:5",
+      "topic:NTRK-fusions",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + tumor-agnostic approval literature"
+  },
+  {
+    "id": "ch5-023",
+    "type": "mcq",
+    "front": "TGF-β signaling has a paradoxical role in cancer. What's the core paradox?",
+    "options": [
+      "TGF-β is purely tumor-suppressive",
+      "TGF-β is tumor-suppressive in early/normal cells (cytostatic via p15/p21 induction, apoptosis) but tumor-promoting in established cancers (EMT, immunosuppression, stromal remodeling)",
+      "TGF-β only acts on stromal cells, never tumor cells",
+      "TGF-β signals only through STAT pathways"
+    ],
+    "correct": 1,
+    "back": "Tumor suppressor early; tumor promoter late.",
+    "explanation": "Early in carcinogenesis: TGF-β signals via SMAD2/3-SMAD4 → induces p15/p21 → cell cycle arrest → cytostatic. Cancer cells frequently inactivate SMAD4 (~50% of pancreatic cancer) or TGFβ receptors to escape this. Late: surviving cancer cells exploit TGF-β to drive EMT, immune suppression (suppress T cell function), angiogenesis, and stromal remodeling. Therapeutic challenge: TGF-β inhibitors must distinguish stage of disease. Combo approaches with checkpoint inhibitors are in trials.",
+    "tags": [
+      "chapter:5",
+      "topic:TGFb-paradox",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + TGF-β cancer literature"
+  },
+  {
+    "id": "ch5-024",
+    "type": "flashcard",
+    "front": "What is the structural difference between the TGF-β receptor family and classical RTKs?",
+    "back": "TGF-β receptors are serine/threonine kinases (not tyrosine kinases). Type II receptor binds ligand → recruits Type I receptor → phosphorylates Type I on serines → Type I phosphorylates SMAD2/3 → complex with SMAD4 → translocates to nucleus → transcription.",
+    "explanation": "Distinct enzymatic chemistry (Ser/Thr phosphorylation) and distinct signaling: no RTK-style autophosphorylation/SH2-domain recruitment, no RAS-MAPK direct coupling. SMADs are the unique TGF-β-specific transcription factors. This separates TGF-β biology from classical growth factor signaling — and explains why TGF-β inhibitors (galunisertib, vactosertib) are a separate drug class.",
+    "tags": [
+      "chapter:5",
+      "topic:TGFb-mechanism",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + TGF-β literature"
+  },
+  {
+    "id": "ch5-025",
+    "type": "mcq",
+    "front": "Which receptor uses JAK-STAT signaling (rather than RTK-style autophosphorylation) and is mutated to drive myeloproliferative neoplasms?",
+    "options": [
+      "EGFR",
+      "JAK2 (the cytoplasmic kinase associated with cytokine receptors like EPOR, TPOR, G-CSFR) — V617F mutation drives polycythemia vera, essential thrombocythemia, primary myelofibrosis",
+      "ALK",
+      "MET"
+    ],
+    "correct": 1,
+    "back": "JAK2 V617F — drives MPNs (PV, ET, PMF).",
+    "explanation": "JAK2 is associated with cytokine receptors lacking intrinsic kinase activity (EPO-R, TPO-R). JAK2 V617F (in the JH2 pseudokinase domain) renders JAK2 constitutively active → STAT5 → erythropoiesis without erythropoietin (polycythemia vera) or platelets without thrombopoietin (essential thrombocythemia). Ruxolitinib (JAK1/2 inhibitor) approved for myelofibrosis. Connects to the broader concept: cytokine receptor signaling is functionally analogous to RTK signaling, mediated by associated kinases.",
+    "tags": [
+      "chapter:5",
+      "topic:JAK-STAT",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + MPN literature"
+  },
+  {
+    "id": "ch5-026",
+    "type": "mcq",
+    "front": "Which is true of FLT3 in acute myeloid leukemia (AML)?",
+    "options": [
+      "FLT3 is a tumor suppressor frequently lost in AML",
+      "FLT3 is an RTK; FLT3-ITD (internal tandem duplication in the juxtamembrane region) and TKD point mutations occur in ~25–30% of AML and predict poor prognosis — targeted by midostaurin, gilteritinib",
+      "FLT3 mutations are common only in pediatric leukemia",
+      "FLT3 has no role in leukemia biology"
+    ],
+    "correct": 1,
+    "back": "FLT3-ITD and TKD mutations drive ~25-30% of AML, targetable with FLT3 inhibitors.",
+    "explanation": "FLT3 is an RTK expressed on hematopoietic progenitors. ITD = duplication of 3-100+ amino acids in juxtamembrane region → constitutive dimerization-independent activation. TKD = point mutations in the kinase domain (often D835). Both drive AML. Midostaurin (broad-spectrum) added to induction chemo for newly diagnosed FLT3-mutant AML. Gilteritinib (selective) for relapsed/refractory. Resistance arises via gatekeeper F691L and other kinase domain mutations.",
+    "tags": [
+      "chapter:5",
+      "topic:FLT3-AML",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + AML literature"
+  },
+  {
+    "id": "ch5-027",
+    "type": "flashcard",
+    "front": "What is the concept of 'pathway addiction' vs 'oncogene addiction', and how does it differ?",
+    "back": "Oncogene addiction = dependence on a specific oncogene's activity (e.g., BCR-ABL in CML). Pathway addiction = broader dependence on a downstream pathway regardless of which upstream mutation drove it (e.g., MAPK pathway addiction in BRAF, NRAS, or NF1-mutant melanoma — all dependent on RAF-MEK-ERK).",
+    "explanation": "Pathway addiction has therapeutic implications: combination drugs targeting different nodes within one pathway (e.g., BRAF + MEK inhibitors) are more durable than single-node blockade. Conversely, parallel pathway activation (PI3K bypass) escapes single-pathway blockade. Modern targeted therapy increasingly considers pathway-level biology, not just single oncogenes.",
+    "tags": [
+      "chapter:5",
+      "topic:pathway-addiction",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + targeted-therapy literature"
+  },
+  {
+    "id": "ch5-028",
+    "type": "mcq",
+    "front": "How do bispecific antibodies (e.g., amivantamab in EGFR-mutant lung cancer) extend the concept of single-target antibody therapy?",
+    "options": [
+      "They bind two copies of the same epitope on one target",
+      "They simultaneously engage two different targets (e.g., EGFR and MET in amivantamab) — blocking the resistance mechanism alongside the primary target, OR recruiting T cells (anti-CD3 × tumor antigen, e.g., blinatumomab)",
+      "They are antibodies that bind only when activated by sunlight",
+      "They are smaller antibodies for better diffusion"
+    ],
+    "correct": 1,
+    "back": "Simultaneously engage two targets — either dual blockade or T-cell recruitment.",
+    "explanation": "Amivantamab: anti-EGFR × anti-MET — blocks EGFR primary driver AND prevents/treats MET-amplification resistance. Blinatumomab: anti-CD19 × anti-CD3 — physically tethers a T cell to a CD19+ B cell tumor, forcing immune attack. Tebentafusp: bispecific TCR-mimetic for gp100 melanoma. Bispecifics are exploding as a drug class — combine the precision of antibodies with mechanistic flexibility.",
+    "tags": [
+      "chapter:5",
+      "topic:bispecific-antibodies",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + modern biologics literature"
+  },
+  {
+    "id": "ch5-029",
+    "type": "mcq",
+    "front": "Why is the IGF-1 / IGF1R axis interesting in cancer but historically difficult to target therapeutically?",
+    "options": [
+      "IGF1R is never expressed in tumors",
+      "IGF1R signaling supports many cancer hallmarks (proliferation, survival, metabolism) but anti-IGF1R drugs have caused hyperglycemia (compensatory growth hormone excess) and disappointing efficacy due to crosstalk with insulin receptor",
+      "IGF1R is the same protein as insulin receptor",
+      "IGF-1 is not made by the body"
+    ],
+    "correct": 1,
+    "back": "Theoretically promising but clinical efficacy disappointing + insulin receptor crosstalk causes hyperglycemia.",
+    "explanation": "IGF1R activation in many cancers (childhood sarcomas, prostate, breast). But: IGF1R shares ~70% homology with insulin receptor; antibody therapies caused unwanted glucose metabolism effects. Multiple IGF1R antibody trials (figitumumab, ganitumab) failed in phase III. Lesson: high preclinical promise doesn't always translate — receptor families with metabolic functions are particularly hard.",
+    "tags": [
+      "chapter:5",
+      "topic:IGF1R",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + IGF1R clinical trials"
+  },
+  {
+    "id": "ch5-030",
+    "type": "mcq",
+    "front": "RET fusions and activating mutations are most associated with which cancers, and what's the targeted therapy?",
+    "options": [
+      "RET = lung adenocarcinoma (~1-2% with KIF5B-RET or CCDC6-RET fusions) and medullary thyroid carcinoma (germline MEN2 mutations); selpercatinib and pralsetinib are selective RET inhibitors",
+      "RET = breast cancer only",
+      "RET = blood cancers only",
+      "RET has no role in cancer"
+    ],
+    "correct": 0,
+    "back": "Lung adenocarcinoma (fusions) + medullary thyroid (germline/MEN2 mutations); selpercatinib + pralsetinib target.",
+    "explanation": "RET is an RTK. Germline RET mutations cause Multiple Endocrine Neoplasia type 2 (MEN2A/B) — medullary thyroid + pheochromocytoma + parathyroid. Somatic RET fusions in ~1-2% of lung adenocarcinoma. Selpercatinib (FDA 2020) and pralsetinib are selective RET inhibitors — high response rates, less toxicity than older multi-kinase inhibitors like cabozantinib. Another tissue-agnostic-leaning approval pattern.",
+    "tags": [
+      "chapter:5",
+      "topic:RET",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + RET-targeted therapy literature"
+  },
+  {
+    "id": "ch5-031",
+    "type": "cloze",
+    "front": "Activating EGFR mutations cluster in the kinase domain — most commonly ____ deletions (exon 19) and ____ point mutation (exon 21).",
+    "options": [
+      "in-frame; L858R",
+      "frameshift; T790M",
+      "missense; G719S",
+      "nonsense; C797S"
+    ],
+    "correct": 0,
+    "back": "in-frame exon 19 deletions; L858R in exon 21",
+    "explanation": "Together these two account for ~85% of EGFR activating mutations in lung adenocarcinoma. T790M (exon 20) is a resistance mutation that emerges under first-gen TKI pressure. C797S emerges under osimertinib. G719S is a less-common sensitizing mutation. Memorize this set — it's high-yield clinically.",
+    "tags": [
+      "chapter:5",
+      "topic:EGFR",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 5 + EGFR mutation literature"
+  },
+  {
+    "id": "ch5-032",
+    "type": "mcq",
+    "front": "EGFR T790M resistance mutation does what mechanistically?",
+    "options": [
+      "Degrades EGFR protein",
+      "Restores ATP affinity at the EGFR kinase pocket, outcompeting first-generation reversible TKIs (gefitinib, erlotinib) — overcome by third-gen covalent osimertinib",
+      "Activates KRAS downstream",
+      "Causes EGFR to leave the membrane"
+    ],
+    "correct": 1,
+    "back": "Restores ATP affinity → outcompetes first-gen TKIs. Osimertinib covers it.",
+    "explanation": "T790M = 'gatekeeper' residue at the kinase active site. Substituting threonine for the bulkier methionine reduces room for reversible drugs but doesn't block ATP. Osimertinib covalently binds C797 — distinct mechanism that overcomes T790M. Then C797S emerges as next-line resistance (loses the covalent binding cysteine). Endless game of mutation-and-drug — illustrates intratumoral genetic plasticity under selective pressure.",
+    "tags": [
+      "chapter:5",
+      "topic:EGFR-resistance",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + EGFR resistance literature"
+  },
+  {
+    "id": "ch5-033",
+    "type": "flashcard",
+    "front": "What's the difference between 'on-target' and 'off-target' resistance to a kinase inhibitor?",
+    "back": "On-target resistance: mutations in the drug's actual target that block drug binding (EGFR T790M, BCR-ABL T315I, ALK G1202R, BRAF V600 splice variants). Off-target / bypass resistance: activation of parallel signaling pathways that bypass the drug-blocked target (MET amplification, KRAS amplification, histological transformation, new fusion events).",
+    "explanation": "Clinically actionable distinction: on-target resistance often answers to next-generation inhibitors targeting the new mutation (osimertinib for EGFR T790M, ponatinib for BCR-ABL T315I, lorlatinib for ALK G1202R). Off-target resistance requires switching strategy entirely or adding a second drug for the bypass node. Liquid biopsy (ctDNA) helps identify which mechanism arose, guiding next-line choice.",
+    "tags": [
+      "chapter:5",
+      "topic:resistance-types",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + targeted therapy resistance literature"
+  },
+  {
+    "id": "ch5-034",
+    "type": "mcq",
+    "front": "Why are HER3 (ERBB3) mutations and overexpression important even though HER3 has very weak intrinsic kinase activity?",
+    "options": [
+      "HER3 has the strongest kinase activity of all ERBBs",
+      "HER3 is a 'pseudokinase' but is the preferred dimerization partner for HER2 — HER2-HER3 dimers are the most potent signaling complex in the ERBB family, driving PI3K-AKT signaling particularly strongly",
+      "HER3 is the only ERBB receptor with kinase activity",
+      "HER3 mutations cause it to gain new kinase activity unrelated to ERBB function"
+    ],
+    "correct": 1,
+    "back": "HER3 is kinase-dead but the preferred HER2 partner — HER2-HER3 dimers are the most oncogenic.",
+    "explanation": "HER3 is one of the few human RTKs without significant kinase activity — it relies on HER2 (or other ERBBs) phosphorylating it in trans. Crucially, HER3 has six PI3K-recruiting motifs, more than other ERBBs — so HER2-HER3 dimers couple potently to PI3K-AKT. This is why HER3 reactivation drives resistance to HER2-targeted therapy. Patritumab deruxtecan (HER3-ADC) and zenocutuzumab (HER2 × HER3 bispecific) target HER3.",
+    "tags": [
+      "chapter:5",
+      "topic:HER3",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + HER3 literature"
+  },
+  {
+    "id": "ch5-035",
+    "type": "mcq",
+    "front": "Which is true about NRG1 (Neuregulin-1) fusions in cancer?",
+    "options": [
+      "They're common in colorectal cancer and easily targeted",
+      "They're rare but oncogenic — found in some lung adenocarcinomas (especially invasive mucinous), pancreatic, and others — driving HER3 / HER2 activation via aberrant neuregulin-1 expression; zenocutuzumab (HER2 × HER3) shows activity",
+      "They're not associated with any cancer",
+      "They occur only in pediatric tumors"
+    ],
+    "correct": 1,
+    "back": "Rare, oncogenic via aberrant NRG1 driving HER3/HER2 — zenocutuzumab targets.",
+    "explanation": "NRG1 fusions are uncommon but enriched in invasive mucinous lung adenocarcinoma (~7%) and a few other tumors. The fusion places a transmembrane partner with NRG1's EGF-like domain on the cell surface — autocrine HER3 activation. Zenocutuzumab (HER2 × HER3 bispecific) showed response in NRG1-fusion tumors regardless of histology — another tissue-agnostic biomarker story. NRG1 fusions are a reminder that the 'long tail' of rare alterations is increasingly clinically important.",
+    "tags": [
+      "chapter:5",
+      "topic:NRG1-fusions",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + NRG1 fusion literature"
+  },
+  {
+    "id": "ch5-036",
+    "type": "flashcard",
+    "front": "Summarize the key concepts that unify Ch 5 — growth factors, receptors, and cancer.",
+    "back": "(1) RTKs and cytokine receptors transmit extracellular growth signals to internal proliferation/survival programs. (2) Cancer cells become independent of normal growth-factor regulation via four routes: receptor amplification, activating mutations, gene fusions, and autocrine ligand loops. (3) RTK signaling converges on ~3 dominant downstream pathways (RAS-MAPK, PI3K-AKT-mTOR, PLC-γ-PKC). (4) RTKs are highly druggable — antibodies, TKIs, ADCs, bispecifics. (5) Resistance is universal — on-target (gatekeeper mutations) or off-target (bypass via other RTKs). (6) Pathway redundancy is the central therapeutic challenge.",
+    "explanation": "This is the bridge from Ch 4 (oncogene activation principles) to Ch 6 (downstream cytoplasmic signaling in detail). The unifying narrative: cancer hijacks growth-factor signaling to achieve mitogenic self-sufficiency, but the network's redundancy means single-target therapies face limits.",
+    "tags": [
+      "chapter:5",
+      "topic:synthesis",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 5 synthesis"
+  },
+  {
+    "id": "ch5-037",
+    "type": "mcq",
+    "front": "What does 'ligand sequestration' mean as a therapeutic strategy, and what's a classical example?",
+    "options": [
+      "Removing all growth factors from blood",
+      "Using a soluble decoy receptor or antibody to bind and neutralize a growth factor before it reaches its receptor — e.g., bevacizumab binds VEGF-A in circulation, aflibercept binds VEGF-A/B/PlGF",
+      "Sequestering ligands inside cells",
+      "Genetic deletion of ligands"
+    ],
+    "correct": 1,
+    "back": "Soluble decoy / antibody captures ligand in circulation — bevacizumab is the classic.",
+    "explanation": "Distinct mechanism from receptor antagonism. Aflibercept ('VEGF-Trap') is engineered with binding domains from VEGFR1 and VEGFR2 — high-affinity multi-VEGF sequestration. Used in colorectal and ophthalmology (wet AMD). Other examples: ramucirumab (anti-VEGFR2 antibody — receptor-side blockade). Choice of ligand vs receptor side depends on biology and accessibility.",
+    "tags": [
+      "chapter:5",
+      "topic:therapeutic-strategies",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 5 + anti-angiogenic literature"
+  },
+  {
+    "id": "ch5-038",
+    "type": "mcq",
+    "front": "Which RTK and its ligand pair drive scattering, motility, and invasion — particularly relevant in gastric cancer and hepatocellular carcinoma?",
+    "options": [
+      "EGFR / EGF",
+      "MET / HGF (Hepatocyte Growth Factor, also called 'Scatter Factor')",
+      "FGFR2 / FGF2",
+      "ALK / FAM150A"
+    ],
+    "correct": 1,
+    "back": "MET / HGF — drives scattering, invasion, motility.",
+    "explanation": "HGF was originally characterized as 'scatter factor' before being shown to be the MET ligand — they were independently discovered, then unified. MET activation drives epithelial cells to dissociate, become motile, and invade — a key step in metastasis. MET amplification or HGF overexpression in gastric, HCC, lung adenocarcinoma. MET exon 14 skipping mutations in lung adenocarcinoma (~3-4%) — targetable with capmatinib, tepotinib. MET also a resistance mechanism for EGFR TKIs.",
+    "tags": [
+      "chapter:5",
+      "topic:MET-HGF",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + MET literature"
+  },
+  {
+    "id": "ch5-039",
+    "type": "mcq",
+    "front": "Which is true about cancer-associated growth factor signaling in the tumor microenvironment (TME)?",
+    "options": [
+      "Tumor cells are the only source of growth factors in the TME",
+      "Stromal cells (CAFs, immune cells, endothelium) actively produce growth factors (HGF, FGF, IL-6, VEGF, etc.) that support tumor growth — making the TME a paracrine signaling hub, not just a passive scaffold",
+      "Growth factors don't exist in the TME",
+      "Only blood-borne growth factors matter"
+    ],
+    "correct": 1,
+    "back": "Stromal cells actively produce growth factors → paracrine signaling supports tumor.",
+    "explanation": "Modern TME biology: cancer-associated fibroblasts (CAFs), tumor-associated macrophages (TAMs), and endothelium aren't passive — they're active partners. CAF-derived HGF supports tumor MET signaling. TAM-derived IL-6 drives STAT3 in tumor cells. Macrophage VEGF + tumor cell VEGF together drive angiogenesis. This paracrine network is why isolated tumor cell cultures behave differently from in vivo tumors — and why TME-targeted therapies (stromal inhibitors, CSF1R blockers) are emerging.",
+    "tags": [
+      "chapter:5",
+      "topic:TME-signaling",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + TME literature"
+  },
+  {
+    "id": "ch5-040",
+    "type": "flashcard",
+    "front": "What is the conceptual link between RTK signaling and virotherapy / your PhD area?",
+    "back": "Many oncolytic viruses depend on RTK-pathway-driven cellular states for replication: cancer cells with hyperactive RAS-MAPK (or RTK overexpression) often have impaired innate antiviral responses (interferon defects) AND high proliferation — both favor viral replication. Some oncolytic viruses (e.g., reovirus, certain VSV variants) preferentially infect RAS-mutant cells. Engineered adenoviruses can be retargeted via RTK-binding peptides to bind tumor-overexpressed RTKs (HER2, EGFR) instead of CAR receptor.",
+    "explanation": "This is a direct bridge to your work. Three angles: (1) tumor selectivity — RTK-hyperactive cells are vulnerable substrates. (2) Retargeting — engineering virus capsid to bind tumor-specific RTKs increases tropism. (3) Resistance/escape — RTK signaling in tumor cells can affect viral replication efficiency. The same RTK pathways targeted by trastuzumab can be exploited by HER2-retargeted oncolytic adenoviruses.",
+    "tags": [
+      "chapter:5",
+      "topic:virotherapy-link",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 5 + virotherapy literature synthesis"
+  },
+  {
+    "id": "ch6-001",
+    "type": "mcq",
+    "front": "What is the canonical order of kinases in the MAPK (RAS-MAPK) cascade?",
+    "options": [
+      "RAS → MEK → RAF → ERK",
+      "RAS → RAF → MEK → ERK",
+      "ERK → MEK → RAF → RAS",
+      "RAF → RAS → ERK → MEK"
+    ],
+    "correct": 1,
+    "back": "RAS → RAF → MEK → ERK.",
+    "explanation": "RAS-GTP recruits RAF (a Ser/Thr kinase) to the membrane → RAF phosphorylates MEK (a dual-specificity kinase) → MEK phosphorylates ERK (a Ser/Thr kinase) on both Thr and Tyr → ERK phosphorylates ~hundreds of substrates including transcription factors (ELK1, FOS, MYC) and other kinases. Three-tiered kinase cascade design: amplifies signal, integrates inputs, allows multi-step regulation. Most successful in vivo targeting: BRAF + MEK combination (dabrafenib + trametinib in BRAF-mutant melanoma).",
+    "tags": [
+      "chapter:6",
+      "topic:MAPK-cascade",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 6, p. 189-194"
+  },
+  {
+    "id": "ch6-002",
+    "type": "mcq",
+    "front": "Why is MAPK pathway monotherapy with a MEK inhibitor often insufficient in BRAF V600E melanoma?",
+    "options": [
+      "MEK inhibitors are too toxic to give as monotherapy",
+      "MEK inhibition releases negative feedback (ERK normally suppresses upstream RTK and RAF expression) — leading to rebound activation of the pathway upstream and parallel pathways",
+      "MEK is not actually in the MAPK pathway",
+      "BRAF V600E doesn't require MEK"
+    ],
+    "correct": 1,
+    "back": "Negative feedback collapse — relieves upstream brake → pathway rebound.",
+    "explanation": "ERK normally phosphorylates and inactivates upstream feedback regulators (SPRY proteins, DUSPs, CRAF dimerization controls). Blocking ERK output via MEK inhibition lifts these brakes — upstream RTKs and RAFs rebound. That's why BRAF + MEK combination outperforms either alone: hit two nodes simultaneously, prevent the rebound. Same logic explains adding EGFR inhibitor in BRAF V600E colorectal cancer (encorafenib + cetuximab) — the rebound there comes via EGFR.",
+    "tags": [
+      "chapter:6",
+      "topic:MAPK-feedback",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + targeted-therapy resistance literature"
+  },
+  {
+    "id": "ch6-003",
+    "type": "flashcard",
+    "front": "What does the 'paradoxical activation' of MAPK by BRAF inhibitors mean, and why does it matter?",
+    "back": "First-generation BRAF inhibitors (vemurafenib, dabrafenib) selectively inhibit BRAF V600E monomers. But in RAS-mutant or wild-type-BRAF cells with active RAS, these drugs paradoxically *activate* CRAF dimers — driving MAPK signaling upward. Clinical consequence: BRAF inhibitor monotherapy in BRAF-WT/RAS-mutant tumors is contraindicated (it can accelerate growth). It also causes the famous 'cutaneous squamous cell carcinoma' side effect of BRAFi (secondary tumors emerge in HRAS-active skin cells).",
+    "explanation": "Mechanism: drug binds one protomer of a RAF dimer, allosterically activating the other. Solved with newer 'paradox-breaker' BRAF inhibitors (PLX8394, exarafenib) that prevent dimerization. Classic example of how structural pharmacology can mislead — a 'specific' inhibitor turned out to have context-dependent paradoxical effects.",
+    "tags": [
+      "chapter:6",
+      "topic:RAF-paradox",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + Poulikakos Nature 2010"
+  },
+  {
+    "id": "ch6-004",
+    "type": "mcq",
+    "front": "Which describes the canonical PI3K-AKT-mTOR pathway flow?",
+    "options": [
+      "AKT → PI3K → mTORC1 → ribosome biogenesis",
+      "PI3K (phosphorylates PIP2 → PIP3) → AKT (recruited to PIP3 via PH domain, phosphorylated by PDK1 and mTORC2) → TSC inhibition → mTORC1 activation → protein synthesis, anabolic metabolism",
+      "mTOR → AKT → PI3K → glucose uptake",
+      "PI3K and AKT are unrelated to mTOR"
+    ],
+    "correct": 1,
+    "back": "PI3K (PIP2→PIP3) → AKT (membrane recruitment + activation) → TSC inhibition → mTORC1 → protein synthesis.",
+    "explanation": "Key checkpoints: PI3K generates PIP3 (the 'second messenger'). PTEN reverses this (tumor suppressor). AKT activation requires *two* phosphorylations: Thr308 (PDK1) + Ser473 (mTORC2). AKT then inhibits TSC1/2 (which normally suppresses Rheb-GTP). Rheb-GTP activates mTORC1 → phosphorylates 4EBP1 (releases eIF4E → cap-dependent translation) and S6K (ribosomal protein synthesis). One of the most-studied and most-mutated axes in cancer.",
+    "tags": [
+      "chapter:6",
+      "topic:PI3K-AKT-mTOR",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6, p. 198-204"
+  },
+  {
+    "id": "ch6-005",
+    "type": "mcq",
+    "front": "Why have mTOR inhibitors (sirolimus, everolimus) shown limited single-agent efficacy in most cancers despite mTOR being a central oncogenic node?",
+    "options": [
+      "mTOR is not active in cancer",
+      "Rapalogs only fully inhibit mTORC1 (not mTORC2) AND blocking mTORC1 relieves S6K-mediated negative feedback on IRS1 → reactivates PI3K-AKT signaling upstream — net result is incomplete pathway shutdown",
+      "Everolimus is too toxic for solid tumors",
+      "All cancers are resistant to mTOR inhibition"
+    ],
+    "correct": 1,
+    "back": "Incomplete (mTORC1 only) + feedback reactivation of PI3K-AKT.",
+    "explanation": "S6K1 normally phosphorylates IRS1, marking it for degradation — a negative feedback brake on insulin/IGF-receptor signaling. Block S6K1 (via mTORC1i) → IRS1 stabilized → more PI3K-AKT activation. Combined with rapalog-resistant mTORC2 still operating, the pathway isn't really off. Newer 'mTOR kinase inhibitors' (TORC1/2 dual) avoid this. Conceptual lesson: kinase cascades are full of feedback loops; selective blockade often produces unexpected reactivation.",
+    "tags": [
+      "chapter:6",
+      "topic:mTOR-feedback",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + mTOR clinical literature"
+  },
+  {
+    "id": "ch6-006",
+    "type": "flashcard",
+    "front": "What is the Wnt/β-catenin canonical pathway in 4 steps, and how do colorectal cancers commonly hijack it?",
+    "back": "(1) No Wnt: β-catenin is constantly phosphorylated by GSK3β / CK1 within a destruction complex (APC, AXIN, GSK3β) → ubiquitinated → degraded. (2) Wnt binds Frizzled + LRP5/6 → recruits the destruction complex to the membrane → β-catenin escapes degradation. (3) β-catenin accumulates, enters nucleus, binds TCF/LEF transcription factors. (4) Target gene expression (MYC, Cyclin D1, AXIN2). Colorectal hijack: APC loss-of-function mutations (~80%) disable the destruction complex → constitutive β-catenin signaling without Wnt.",
+    "explanation": "APC = tumor suppressor; gatekeeper of colorectal cancer. Knudson two-hit — germline APC loss causes FAP (Familial Adenomatous Polyposis, ~100% lifetime colorectal cancer risk). Somatic biallelic APC loss is the early/initiating event in ~80% of sporadic colorectal cancers. Direct β-catenin (CTNNB1) activating mutations (S33/S37/S45) substitute when APC is intact (some hepatocellular carcinomas, endometrioid tumors).",
+    "tags": [
+      "chapter:6",
+      "topic:Wnt-pathway",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + Wnt/colorectal cancer literature"
+  },
+  {
+    "id": "ch6-007",
+    "type": "mcq",
+    "front": "Which is the typical 'first hit' in the adenoma-to-carcinoma sequence of colorectal cancer (Vogelstein/Fearon model)?",
+    "options": [
+      "TP53 loss",
+      "APC inactivation",
+      "KRAS mutation",
+      "SMAD4 deletion"
+    ],
+    "correct": 1,
+    "back": "APC inactivation — the initiating event in colorectal carcinogenesis.",
+    "explanation": "Classical Fearon-Vogelstein 1990 model: normal epithelium → small adenoma (APC loss) → large adenoma (KRAS mutation) → carcinoma (TP53 loss) → metastatic (SMAD4, additional events). APC loss → constitutive Wnt/β-catenin → crypt expansion → adenoma. Subsequent hits add proliferation (KRAS), genomic instability (TP53), invasion (SMAD4, NOTCH). This sequence underpins colorectal cancer screening rationale — interrupt at the adenoma stage.",
+    "tags": [
+      "chapter:6",
+      "topic:Wnt-pathway",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 6 + Fearon-Vogelstein model"
+  },
+  {
+    "id": "ch6-008",
+    "type": "cloze",
+    "front": "In the canonical Wnt pathway, the tumor suppressor ____ is part of the cytoplasmic destruction complex that normally targets ____ for degradation; in colorectal cancer this complex is disabled and ____ accumulates to drive transcription.",
+    "options": [
+      "APC; β-catenin; β-catenin",
+      "TP53; MDM2; p53",
+      "RB; E2F; E2F",
+      "PTEN; PIP3; PIP3"
+    ],
+    "correct": 0,
+    "back": "APC; β-catenin; β-catenin",
+    "explanation": "Reinforces ch6-006. Sketch this pathway repeatedly until it's automatic — it's high-yield clinically and conceptually. Together with TP53 and RB, the APC-β-catenin axis is one of the three foundational tumor-suppressor stories in Weinberg.",
+    "tags": [
+      "chapter:6",
+      "topic:Wnt-pathway",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 6"
+  },
+  {
+    "id": "ch6-009",
+    "type": "mcq",
+    "front": "Hedgehog (Hh) pathway hyperactivation drives which cancers, and how is it targeted?",
+    "options": [
+      "Acute myeloid leukemia — targeted by venetoclax",
+      "Basal cell carcinoma (PTCH1 mutations) and a subset of medulloblastomas — targeted by SMO inhibitors vismodegib and sonidegib",
+      "Multiple myeloma — targeted by lenalidomide",
+      "Hodgkin lymphoma — targeted by brentuximab"
+    ],
+    "correct": 1,
+    "back": "Basal cell carcinoma + Hh-subgroup medulloblastoma — SMO inhibitors (vismodegib, sonidegib).",
+    "explanation": "PTCH1 (tumor suppressor) normally inhibits SMO (smoothened, a GPCR-like signal transducer). PTCH1 loss → SMO unleashed → GLI transcription factors → proliferation. Basal cell carcinoma (skin's most common cancer) is driven by PTCH1 loss in ~90% of cases. SMO inhibitors (vismodegib, sonidegib) are first-in-class GPCR-pathway cancer drugs. Resistance arises via SMO mutations or downstream GLI activation — newer drugs (glasdegib) approved for AML.",
+    "tags": [
+      "chapter:6",
+      "topic:Hedgehog",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + Hedgehog pathway literature"
+  },
+  {
+    "id": "ch6-010",
+    "type": "mcq",
+    "front": "Notch signaling is unusual among major pathways because:",
+    "options": [
+      "It uses a soluble messenger like cAMP",
+      "Ligand binding triggers proteolytic cleavage of the Notch receptor, releasing the intracellular domain (NICD) which directly translocates to the nucleus and acts as a transcription cofactor — no kinase cascade involved",
+      "It signals only through PI3K",
+      "It is identical to Wnt signaling"
+    ],
+    "correct": 1,
+    "back": "Receptor proteolysis → NICD direct nuclear translocation → transcription factor.",
+    "explanation": "Notch ligands (Delta, Jagged) on adjacent cells bind Notch receptor → conformational change exposes cleavage sites → ADAM10 + γ-secretase cleave Notch → NICD (Notch Intracellular Domain) released → enters nucleus → binds CSL transcription factor → activates targets (HES1, HEY1). Cancer relevance: NOTCH1 activating mutations in ~60% of T-ALL (acute T-cell leukemia) — paradoxically NOTCH1 acts as tumor suppressor in some squamous cancers (head/neck SCC inactivating mutations). Context-dependent. γ-secretase inhibitors are in trials.",
+    "tags": [
+      "chapter:6",
+      "topic:Notch",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + Notch literature"
+  },
+  {
+    "id": "ch6-011",
+    "type": "flashcard",
+    "front": "What is the dual nature of NOTCH1 in cancer?",
+    "back": "Oncogene in T-ALL (~60% have activating NOTCH1 mutations — usually heterodimerization domain mutations causing ligand-independent activation, or PEST domain truncations preventing degradation). Tumor suppressor in squamous cancers (head/neck SCC, esophageal, skin SCC have loss-of-function NOTCH1 mutations).",
+    "explanation": "The same pathway, opposite directions of cancer-relevant dysregulation depending on tissue. Mechanism: in lymphoid lineages, Notch promotes proliferation; in stratifying epithelia, Notch drives differentiation (which is anti-cancer). Lesson: 'oncogene' vs 'tumor suppressor' is sometimes tissue-context-specific. Important when interpreting genomic data — same gene, opposite meaning in different tumors.",
+    "tags": [
+      "chapter:6",
+      "topic:Notch",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + Notch literature"
+  },
+  {
+    "id": "ch6-012",
+    "type": "mcq",
+    "front": "What is the canonical NF-κB pathway, and why is it relevant to cancer?",
+    "options": [
+      "NF-κB pathway is purely metabolic and unrelated to cancer",
+      "Inflammatory stimuli or oncogenic signals → IKK kinase complex → phosphorylates IκB → IκB degraded → NF-κB transcription factor released → enters nucleus → drives inflammation, survival, and proliferation genes; constitutively active in many cancers (multiple myeloma via TRAF3/CYLD/BIRC2 loss, ABC-DLBCL via CARD11 mutations)",
+      "NF-κB inhibits cancer always",
+      "NF-κB is the same as STAT3"
+    ],
+    "correct": 1,
+    "back": "Inflammation → IKK → IκB degraded → NF-κB nuclear → survival/proliferation genes.",
+    "explanation": "Two arms: canonical (RelA/p65 + p50, fast response) and non-canonical (RelB + p52, B-cell/lymphoid biology). NF-κB drives survival genes (BCL2, BCL-xL, cIAP), proliferation (Cyclin D1, MYC), and inflammation (TNFα, IL-6). Chronic inflammation → NF-κB activation → cancer is a major mechanism (Helicobacter + gastric, hepatitis + HCC, IBD + colorectal). Targetable indirectly via proteasome inhibitors (bortezomib stabilizes IκB → blocks NF-κB), bruton's tyrosine kinase inhibitors (ibrutinib for chronic active BCR signaling).",
+    "tags": [
+      "chapter:6",
+      "topic:NF-kB",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + NF-κB cancer literature"
+  },
+  {
+    "id": "ch6-013",
+    "type": "mcq",
+    "front": "JAK-STAT signaling is downstream of cytokine receptors (IL-6, IFN-γ, EPO, etc.). What's the canonical sequence?",
+    "options": [
+      "Cytokine → STAT → JAK → cytokine receptor → nucleus",
+      "Cytokine → cytokine receptor → receptor-associated JAKs activate (trans-phosphorylate) → JAKs phosphorylate receptor tyrosines → STATs recruited via SH2 → STATs phosphorylated by JAKs → STATs dimerize → translocate to nucleus → transcription",
+      "STAT → JAK → cytokine receptor → cytokine",
+      "JAK directly modifies DNA without involving STAT"
+    ],
+    "correct": 1,
+    "back": "Cytokine → receptor → JAK activation → STAT phosphorylation → STAT dimerization → nuclear translocation.",
+    "explanation": "JAK = Janus Kinase. STAT = Signal Transducer and Activator of Transcription. JAK2 V617F in MPNs (covered in Ch 5) is the prototype constitutive activation. STAT3 is constitutively active in many solid tumors — drives proliferation, survival, immune suppression. Ruxolitinib (JAK1/2i) approved for MPNs and steroid-refractory GVHD. STAT3 direct inhibitors elusive (it's a TF — same druggability problems as MYC).",
+    "tags": [
+      "chapter:6",
+      "topic:JAK-STAT",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + JAK-STAT literature"
+  },
+  {
+    "id": "ch6-014",
+    "type": "mcq",
+    "front": "What is the YAP/TAZ - Hippo pathway, and why has it become an active oncology research area?",
+    "options": [
+      "YAP/TAZ are kinases that phosphorylate Hippo",
+      "Hippo pathway (LATS1/2 kinases) normally phosphorylates YAP/TAZ → cytoplasmic retention + degradation. When Hippo is off (loss of cell-cell contact, NF2/Merlin loss, mechanical signals), YAP/TAZ enter nucleus → bind TEAD transcription factors → drive proliferation, stemness, organ size. Mutations in Hippo components (NF2 in mesothelioma/schwannoma) or YAP/TAZ amplification → cancer",
+      "Hippo is a viral signaling pathway",
+      "Hippo and Wnt are the same pathway"
+    ],
+    "correct": 1,
+    "back": "LATS kinases retain YAP/TAZ in cytoplasm; loss of Hippo → YAP/TAZ nuclear → TEAD-driven proliferation.",
+    "explanation": "Originally discovered in Drosophila as 'Hippo' for the giant-tissue phenotype of mutants. NF2 (Merlin) is upstream — its biallelic loss in mesothelioma, schwannomas drives YAP/TAZ activation. Emerging drug class: TEAD inhibitors (e.g., IK-930, VT3989) in early trials. YAP-TAZ also drives drug resistance — emerging as a major escape mechanism for many targeted therapies. Mechanotransduction (cells sensing stiffness/density) inputs through this pathway — biophysics meets oncology.",
+    "tags": [
+      "chapter:6",
+      "topic:Hippo-YAP",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + Hippo/YAP literature"
+  },
+  {
+    "id": "ch6-015",
+    "type": "flashcard",
+    "front": "How does the PI3K pathway connect to cellular metabolism?",
+    "back": "AKT phosphorylates: (1) GLUT4 trafficking machinery → increased glucose uptake. (2) Hexokinase 2 → glycolysis. (3) TSC1/2 → mTORC1 → protein synthesis (4EBP1, S6K), lipid synthesis (SREBP), nucleotide synthesis. (4) FOXO transcription factors (inactivates them, blocking expression of autophagy/atrophy genes). Result: cells switch to anabolic metabolism — Warburg effect, fatty acid synthesis, biomass accumulation.",
+    "explanation": "This metabolic rewiring is one of the Hallmarks of Cancer (deregulated cellular energetics). PI3K-AKT is the master 'grow + survive' signal. Inhibitors of glutaminase (CB-839/telaglenastat), FASN (fatty acid synthase), and other metabolic targets exploit cancers' anabolic addiction. Combination with PI3K inhibitors is a strategic theme — but metabolic compensation is robust.",
+    "tags": [
+      "chapter:6",
+      "topic:PI3K-metabolism",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + cancer metabolism literature"
+  },
+  {
+    "id": "ch6-016",
+    "type": "mcq",
+    "front": "Why is the Wnt pathway considered difficult to target therapeutically despite its frequent dysregulation in colorectal cancer?",
+    "options": [
+      "Wnt mutations are rare in cancer",
+      "The downstream signal is mediated by β-catenin/TCF — a protein-protein interaction lacking obvious druggable pockets; AND systemic Wnt inhibition is toxic to normal stem cell compartments (intestinal crypts, hair follicles, hematopoietic)",
+      "Wnt is not actually a signaling pathway",
+      "Patients prefer other treatments"
+    ],
+    "correct": 1,
+    "back": "β-catenin/TCF is a flat PPI (hard to drug); systemic Wnt inhibition damages normal stem cell niches.",
+    "explanation": "The same Wnt signaling that maintains colorectal cancer also maintains normal intestinal stem cells and hair follicle stem cells — therapeutic window is narrow. Drug strategies: porcupine inhibitors (block Wnt ligand secretion — wnt974/LGK974), tankyrase inhibitors (stabilize AXIN), direct β-catenin inhibitors. None FDA-approved yet for cancer; most have shown narrow therapeutic indices in clinical trials. Active research target but unsolved.",
+    "tags": [
+      "chapter:6",
+      "topic:Wnt-drug-targeting",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + Wnt drug discovery literature"
+  },
+  {
+    "id": "ch6-017",
+    "type": "mcq",
+    "front": "STAT3 activation drives cancer through which combination of effects?",
+    "options": [
+      "Only proliferation",
+      "Proliferation (CyclinD1, MYC induction) + survival (BCL2, BCL-xL, Survivin) + immunosuppression (IL-10, VEGF) + angiogenesis — a 'master regulator' of multiple oncogenic programs simultaneously",
+      "Only immune suppression",
+      "Only metabolic effects"
+    ],
+    "correct": 1,
+    "back": "Proliferation + survival + immunosuppression + angiogenesis — multi-program oncogenic driver.",
+    "explanation": "STAT3 sits at the intersection of cytokine signaling (IL-6 → JAK2 → STAT3 is the major axis), inflammation, and oncogenesis. Constitutively active in many epithelial cancers (HCC, head/neck SCC, breast, ovarian). Drives both tumor-intrinsic survival and tumor-extrinsic immune suppression. Direct inhibitors elusive; indirect approaches via IL-6 (siltuximab) or JAK (ruxolitinib). A major candidate target in 'inflammation-driven cancer' biology.",
+    "tags": [
+      "chapter:6",
+      "topic:STAT3",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + STAT3 cancer literature"
+  },
+  {
+    "id": "ch6-018",
+    "type": "mcq",
+    "front": "Which best describes how oncogenic RAS-MAPK signaling drives cell cycle progression at the molecular level?",
+    "options": [
+      "RAS-MAPK directly phosphorylates DNA",
+      "ERK induces Cyclin D1 transcription + phosphorylates and stabilizes MYC → MYC drives Cyclin E2 + CDK2 → Rb phosphorylation → E2F release → S-phase entry. ERK also inactivates anti-proliferative cell cycle inhibitors",
+      "RAS-MAPK only affects translation",
+      "RAS-MAPK is not connected to cell cycle"
+    ],
+    "correct": 1,
+    "back": "ERK → Cyclin D1 transcription + MYC stabilization → CDK4/6 → Rb phosphorylation → S-phase.",
+    "explanation": "Direct mechanistic chain from oncogene to proliferation. CDK4/6 inhibitors (palbociclib, ribociclib, abemaciclib) block exactly this step — phosphorylation of Rb by Cyclin D1-CDK4/6 complex. Approved in ER+/HER2- breast cancer combined with endocrine therapy. Concept: instead of targeting upstream RTK/RAS (often impossible/already mutated), you can target the downstream effector that the pathway converges on — Rb phosphorylation is the proximate driver of S-phase entry.",
+    "tags": [
+      "chapter:6",
+      "topic:MAPK-cell-cycle",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + CDK4/6 inhibitor literature"
+  },
+  {
+    "id": "ch6-019",
+    "type": "flashcard",
+    "front": "What is the difference between mTORC1 and mTORC2 in terms of substrates and inhibitor sensitivity?",
+    "back": "mTORC1 (mTOR + Raptor): phosphorylates S6K1 + 4EBP1 → protein synthesis + cap-dependent translation. Sensitive to rapamycin (sirolimus, everolimus). Major sensor of nutrients (amino acids via Rags), energy (AMPK), growth signals (AKT). mTORC2 (mTOR + Rictor): phosphorylates AKT (Ser473), SGK1, PKC. Critical for AKT activation, cytoskeleton. Insensitive to acute rapamycin (only chronic exposure inhibits it). Substrate flow: mTORC2 → AKT → mTORC1 (with parallel inputs to mTORC1 from PI3K/AKT).",
+    "explanation": "Rapalogs only block mTORC1 — leaving mTORC2 (and the rapamycin-resistant mTORC1 functions) intact. Newer 'mTOR kinase inhibitors' (sapanisertib, vistusertib) target both. The dual-pathway architecture explains why rapalog effects in cancer have been modest. Knowing the distinction is essential for interpreting trial data.",
+    "tags": [
+      "chapter:6",
+      "topic:mTOR-complexes",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + mTOR literature"
+  },
+  {
+    "id": "ch6-020",
+    "type": "mcq",
+    "front": "Why is signaling pathway redundancy / crosstalk such a major theme of Chapter 6?",
+    "options": [
+      "Pathways are wired in isolation in cancer cells",
+      "Most major pathways share inputs, outputs, and downstream nodes — RTKs feed both MAPK and PI3K; MAPK and PI3K cross-talk at multiple levels (RAS activates both; PI3K can activate RAS via crosstalk); STAT, NF-κB and Notch share survival/proliferation targets. The redundancy means: (a) cancers have many ways to maintain signaling, (b) single-target therapies have many escape routes, (c) combination strategies are conceptually well-founded",
+      "Pathways never overlap",
+      "Pathway redundancy is irrelevant clinically"
+    ],
+    "correct": 1,
+    "back": "Pathways share inputs/outputs/nodes → resistance is built into the network architecture.",
+    "explanation": "Central concept. The signaling network is robust by design (necessary for normal cells responding to many signals). When cancer activates one node, the network's connectivity provides escape routes when that node is blocked. Modern targeted therapy increasingly thinks in network terms — combination drugs targeting parallel paths (BRAF + MEK), or vertical paths (BRAF + EGFR), or feedback loops (MEK + RTK).",
+    "tags": [
+      "chapter:6",
+      "topic:network-thinking",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 synthesis"
+  },
+  {
+    "id": "ch6-021",
+    "type": "flashcard",
+    "front": "What are 'adapter proteins' in signaling, and give three classic examples in RTK pathways.",
+    "back": "Adapter proteins have no enzymatic activity; they're modular scaffolds that link signaling components via interaction domains (SH2, SH3, PTB, PH). Examples: (1) GRB2 — SH2 binds phospho-Tyr on activated RTKs, SH3 binds SOS (RAS-GEF) → links RTKs to RAS. (2) SHC — PTB binds phospho-Tyr, then recruits GRB2-SOS. (3) IRS1/IRS2 — major adapters for insulin/IGF receptors, recruit PI3K-p85.",
+    "explanation": "Adapter proteins explain how pathway specificity is achieved with shared kinases. Same RTK can recruit different adapters → different downstream pathways. Mutations or loss of adapters can drive cancer or resistance: IRS1 hyperactivation in some cancers; SHC isoforms differentially affect lifespan and aging. Modular signaling — the basic engineering principle behind eukaryotic biology.",
+    "tags": [
+      "chapter:6",
+      "topic:adapter-proteins",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6, p. 194-198"
+  },
+  {
+    "id": "ch6-022",
+    "type": "mcq",
+    "front": "What is a GEF, and why is SOS important in cancer signaling?",
+    "options": [
+      "GEF = Guanine Exchange Factor; SOS exchanges GTP for GDP on RAS, activating it. SOS is recruited to membrane by GRB2 binding activated RTKs",
+      "GEF degrades GTP",
+      "SOS is a tumor suppressor that inactivates RAS",
+      "GEF = Guanine Endonuclease Factor"
+    ],
+    "correct": 0,
+    "back": "GEF = Guanine Nucleotide Exchange Factor. SOS replaces GDP with GTP on RAS → activates RAS.",
+    "explanation": "RAS-GDP (inactive) ↔ RAS-GTP (active). GEFs (like SOS) promote GTP loading; GAPs (GTPase Activating Proteins, like NF1, RASA1) promote GTP hydrolysis. NF1 loss = RAS hyperactivation (in neurofibromatosis type 1 and many cancers). RAS hotspot mutations (G12, G13, Q61) impair GAP-stimulated hydrolysis — locking RAS-GTP. Pharmacology angle: SOS1 inhibitors (BI 1701963) are emerging as upstream blockade alternatives to direct RAS inhibition.",
+    "tags": [
+      "chapter:6",
+      "topic:GEFs-GAPs",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6, p. 198-202"
+  },
+  {
+    "id": "ch6-023",
+    "type": "mcq",
+    "front": "NF1 (Neurofibromin 1) is what type of regulator, and what cancer syndrome arises from its loss?",
+    "options": [
+      "NF1 is a RAS-GEF; its loss decreases RAS signaling",
+      "NF1 is a RAS-GAP (GTPase Activating Protein) — promotes GTP hydrolysis on RAS. Germline LOF → Neurofibromatosis Type 1 (neurofibromas, optic gliomas, MPNST risk, café-au-lait spots). Somatic NF1 loss is common in glioblastoma, melanoma (~13%)",
+      "NF1 is a kinase",
+      "NF1 has no role in cancer"
+    ],
+    "correct": 1,
+    "back": "NF1 is a RAS-GAP. Loss → RAS hyperactivation. Germline = Neurofibromatosis Type 1.",
+    "explanation": "Classic tumor suppressor following Knudson — biallelic loss drives tumor formation. NF1-mutant melanomas are functionally similar to BRAF/NRAS-mutant melanomas — MAPK pathway-activated, MEK inhibitor-sensitive (selumetinib approved for NF1-related plexiform neurofibromas). Pediatric low-grade gliomas in NF1 also driven by MAPK activation — selumetinib FDA-approved (2020). Lesson: same pathway, different upstream lesion, similar therapeutic vulnerability.",
+    "tags": [
+      "chapter:6",
+      "topic:NF1",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + NF1 cancer literature"
+  },
+  {
+    "id": "ch6-024",
+    "type": "mcq",
+    "front": "Why is CDK4/6 inhibitor therapy (palbociclib, ribociclib, abemaciclib) such an important development in breast cancer?",
+    "options": [
+      "CDK4/6 inhibitors cure all breast cancers",
+      "They directly target the proximate cell-cycle driver (Cyclin D-CDK4/6 → Rb phosphorylation) that's frequently dysregulated in ER+ breast cancer; combined with endocrine therapy they roughly double progression-free survival in metastatic ER+/HER2- disease",
+      "They replace surgery in breast cancer",
+      "They have no specific mechanism"
+    ],
+    "correct": 1,
+    "back": "Block Rb phosphorylation → S-phase entry — major PFS improvement in ER+/HER2- metastatic breast.",
+    "explanation": "ER signaling drives Cyclin D1 expression in luminal breast cancer. Endocrine therapy alone reduces this; adding CDK4/6 inhibitor compounds the cell cycle block. Now first-line standard. Concept: instead of fighting upstream mutations, target the convergence point. Limitation: resistance via Rb loss, Cyclin E1 amplification, AKT activation. Active investigation of CDK2 inhibitors as next-gen approach. Also being tested in many other indications.",
+    "tags": [
+      "chapter:6",
+      "topic:CDK4-6",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + CDK4/6 clinical literature"
+  },
+  {
+    "id": "ch6-025",
+    "type": "flashcard",
+    "front": "What is the rationale for combining PI3K/AKT inhibitors with endocrine therapy in ER+ breast cancer?",
+    "back": "ER signaling and PI3K-AKT pathway have extensive cross-talk: ER activates PI3K-AKT (non-genomic membrane signaling); PI3K-AKT phosphorylates ER (ligand-independent activation). Both drive proliferation. Resistance to endocrine therapy frequently involves PIK3CA mutations (~30-40% of ER+ breast cancer). Combining: alpelisib (PIK3CA H1047R/E545K selective) + fulvestrant approved for PIK3CA-mutant ER+/HER2- breast cancer (2019). Capivasertib (AKT inhibitor) approved 2023 similarly.",
+    "explanation": "Concept: targeting two pathways that mutually reinforce each other in a specific molecular subtype. Toxicity is the challenge — hyperglycemia from PI3K inhibitors is significant (mirrors PI3K's role in insulin signaling). Patient selection by mutation (PIK3CA testing) is essential.",
+    "tags": [
+      "chapter:6",
+      "topic:PI3K-ER-combo",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + breast cancer combination literature"
+  },
+  {
+    "id": "ch6-026",
+    "type": "mcq",
+    "front": "Which is the typical mechanism of action of bortezomib in multiple myeloma?",
+    "options": [
+      "Bortezomib activates apoptosis directly",
+      "Bortezomib inhibits the 26S proteasome → IκB stabilized → NF-κB activation blocked → reduced survival signaling; also accumulation of misfolded proteins triggers ER stress / unfolded protein response → apoptosis (especially in plasma cells with high antibody-secretion load)",
+      "Bortezomib is a kinase inhibitor",
+      "Bortezomib targets BCL2"
+    ],
+    "correct": 1,
+    "back": "Proteasome inhibition → NF-κB block + UPR → plasma cell apoptosis.",
+    "explanation": "Multiple myeloma cells are plasma cells secreting massive antibody loads — heavily dependent on proteasome function for protein quality control. Bortezomib (first proteasome inhibitor, FDA 2003) exploits this addiction. Carfilzomib (irreversible) and ixazomib (oral) followed. The mechanism also explains the broader cellular effect: NF-κB-driven survival signaling collapses without proteasomal IκB degradation. One of the most successful 'cancer-specific dependency' drug designs.",
+    "tags": [
+      "chapter:6",
+      "topic:proteasome",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + multiple myeloma literature"
+  },
+  {
+    "id": "ch6-027",
+    "type": "mcq",
+    "front": "AKT has three main isoforms (AKT1, AKT2, AKT3). Which is most associated with metabolic regulation?",
+    "options": [
+      "AKT1 — universally expressed, drives general proliferation and survival",
+      "AKT2 — especially important in insulin-responsive tissues (muscle, fat, liver); mediates GLUT4 trafficking; LOF causes severe diabetes",
+      "AKT3 — primarily brain-expressed",
+      "All three are functionally identical"
+    ],
+    "correct": 1,
+    "back": "AKT2 — insulin signaling + metabolism.",
+    "explanation": "Isoform-specific functions explain some PI3K/AKT inhibitor toxicities and resistance patterns. AKT1 dominant in proliferation/survival in many tumors. AKT2 metabolic. AKT3 expressed in brain (some glioblastomas show AKT3 amplification). Capivasertib (AKT inhibitor, FDA 2023) hits all three — the hyperglycemia toxicity reflects AKT2 inhibition. Future: isoform-selective inhibitors could improve therapeutic windows.",
+    "tags": [
+      "chapter:6",
+      "topic:AKT-isoforms",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + AKT isoform literature"
+  },
+  {
+    "id": "ch6-028",
+    "type": "cloze",
+    "front": "In Wnt-driven colorectal cancer, the destruction complex containing ____, AXIN, and GSK3β fails to degrade ____, which accumulates in the nucleus and partners with ____ transcription factors to drive proliferation.",
+    "options": [
+      "APC; β-catenin; TCF/LEF",
+      "RB; E2F; p53",
+      "TSC; mTOR; FOXO",
+      "PTEN; PI3K; AKT"
+    ],
+    "correct": 0,
+    "back": "APC; β-catenin; TCF/LEF",
+    "explanation": "Memorize this triad. The Wnt-APC-β-catenin-TCF axis is one of the cleanest oncogenic stories in cancer biology and appears constantly in clinical and basic literature. The next concept-layer to learn: target genes (MYC, CyclinD1, AXIN2, LGR5 — the latter is a stem cell marker, illustrating Wnt's role in maintaining 'stemness').",
+    "tags": [
+      "chapter:6",
+      "topic:Wnt-pathway",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 6"
+  },
+  {
+    "id": "ch6-029",
+    "type": "mcq",
+    "front": "Which is the role of GSK3β in the Wnt pathway?",
+    "options": [
+      "GSK3β activates β-catenin",
+      "GSK3β phosphorylates β-catenin in the destruction complex (at Ser33/37/Thr41), marking β-catenin for ubiquitination and proteasomal degradation; without GSK3β phosphorylation, β-catenin is stable",
+      "GSK3β is an inhibitor of GSK1α",
+      "GSK3β is not part of Wnt signaling"
+    ],
+    "correct": 1,
+    "back": "Phosphorylates β-catenin → degradation. The brake on β-catenin accumulation.",
+    "explanation": "GSK3β is a constitutively active kinase — meaning its 'default' job is to phosphorylate β-catenin and keep levels low. Wnt signaling indirectly inactivates GSK3β by recruiting the destruction complex to membrane (Dishevelled mediates). β-catenin mutations in cancer often hit the GSK3β phosphorylation sites (S33, S37, T41, S45) — preventing degradation even with intact APC. Important: GSK3β is also involved in metabolism, neurological signaling — lithium inhibits it, which is why bipolar treatment can affect Wnt-dependent biology.",
+    "tags": [
+      "chapter:6",
+      "topic:GSK3",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + Wnt literature"
+  },
+  {
+    "id": "ch6-030",
+    "type": "mcq",
+    "front": "Why have direct STAT3 inhibitors been hard to develop, similar to MYC inhibitors?",
+    "options": [
+      "STAT3 has no role in cancer",
+      "STAT3 is a transcription factor with disordered regions and protein-protein interfaces (SH2-domain mediated dimerization) — lacking deep druggable pockets; indirect inhibition via JAK kinases or upstream cytokine receptors has dominated clinical development",
+      "STAT3 is too rare to target",
+      "Patients refuse STAT3 inhibitors"
+    ],
+    "correct": 1,
+    "back": "Transcription factor + protein-protein interactions = poor druggability; indirect targeting (JAK, IL-6) dominates.",
+    "explanation": "Same pattern as MYC, β-catenin, and other 'undruggable' transcription factors. Direct STAT3 inhibitors (TTI-101, OPB-31121) in trials but progress slow. Indirect routes: ruxolitinib (JAK1/2) blocks STAT3 phosphorylation; siltuximab (anti-IL-6) cuts the dominant cytokine input. Concept: when you can't drug the protein, drug what controls or activates it.",
+    "tags": [
+      "chapter:6",
+      "topic:STAT3-drug",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + STAT3 drug discovery"
+  },
+  {
+    "id": "ch6-031",
+    "type": "mcq",
+    "front": "Which scenario best illustrates the principle of 'vertical pathway inhibition' as a strategy against resistance?",
+    "options": [
+      "Using one drug at a high dose",
+      "Combining BRAF inhibitor + MEK inhibitor in BRAF V600E melanoma — hitting two consecutive nodes in the same MAPK cascade — improves response depth and durability vs BRAFi alone by preventing feedback reactivation",
+      "Using sequential single agents",
+      "Replacing one targeted therapy with another"
+    ],
+    "correct": 1,
+    "back": "BRAF + MEK inhibitor combo in BRAF V600E melanoma — vertical (same pathway, two nodes).",
+    "explanation": "Vertical = same pathway, multiple nodes. Horizontal = parallel pathways. BRAF + MEK addresses the feedback rebound from MEK monotherapy AND the paradoxical CRAF activation from BRAFi monotherapy. Dabrafenib + trametinib became standard. Adding EGFR inhibitor (encorafenib + cetuximab) in BRAF V600E colorectal blocks the tissue-specific rebound. Modern targeted therapy design: rarely a single drug.",
+    "tags": [
+      "chapter:6",
+      "topic:vertical-inhibition",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + melanoma/colorectal literature"
+  },
+  {
+    "id": "ch6-032",
+    "type": "flashcard",
+    "front": "Briefly explain why RAS, MYC, and β-catenin have historically been 'undruggable' despite their central oncogenic roles.",
+    "back": "(1) RAS: small protein, smooth surface, no enzymatic pocket beyond GTP-binding site (which has picomolar affinity, impossible to displace). Recent breakthrough: KRAS G12C creates a covalent-reactive cysteine in a previously hidden pocket (sotorasib, 2021). (2) MYC: transcription factor, intrinsically disordered N-terminus, dimerizes via flat coiled-coil with MAX, no enzymatic site. Indirect approaches: BET inhibitors (block transcription), OMOMYC peptide. (3) β-catenin: transcription cofactor with flat protein-protein interfaces (with TCF/LEF, APC); no enzymatic activity; systemic Wnt blockade damages normal stem cells.",
+    "explanation": "Three of the most common cancer drivers, all share the 'flat surface, no enzymatic pocket' problem. The success of KRAS G12C drugging (2021) showed that with enough creativity (covalent inhibitors, allosteric pockets revealed by mutations, structure-based PROTACs), even 'undruggable' targets can fall. MYC and β-catenin are still active frontiers.",
+    "tags": [
+      "chapter:6",
+      "topic:undruggable-targets",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 synthesis + drug discovery literature"
+  },
+  {
+    "id": "ch6-033",
+    "type": "mcq",
+    "front": "Which pathway is most commonly mutated in melanoma overall (combining BRAF, NRAS, NF1)?",
+    "options": [
+      "PI3K-AKT pathway",
+      "MAPK pathway (RAS-RAF-MEK-ERK) — >85% of melanomas have a MAPK-activating mutation (BRAF ~50%, NRAS ~25%, NF1 ~14%)",
+      "Wnt pathway",
+      "Notch pathway"
+    ],
+    "correct": 1,
+    "back": "MAPK pathway — >85% of melanomas via BRAF, NRAS, or NF1.",
+    "explanation": "Melanoma is essentially a 'MAPK-addicted' disease. The three drivers converge on the same pathway, so MEK inhibitors are partially active across all three subtypes. BRAF-mutant: BRAFi + MEKi standard. NRAS/NF1-mutant: MEK inhibition tried but suboptimal. Immunotherapy (checkpoint blockade) revolutionized first-line treatment regardless of mutation status. Combined strategies: triple therapy (BRAFi + MEKi + checkpoint blockade) in trials. Melanoma is the prototype 'targeted therapy meets immunotherapy' story.",
+    "tags": [
+      "chapter:6",
+      "topic:melanoma-MAPK",
+      "difficulty:2"
+    ],
+    "source": "Weinberg Ch 6 + melanoma genomics"
+  },
+  {
+    "id": "ch6-034",
+    "type": "mcq",
+    "front": "MEK inhibitor (trametinib, cobimetinib) monotherapy is approved for which specific pediatric / NF1-related indication?",
+    "options": [
+      "Adult breast cancer",
+      "Selumetinib for plexiform neurofibromas in NF1; also pediatric low-grade gliomas with NF1 or BRAF fusions",
+      "Multiple myeloma",
+      "B-cell lymphomas"
+    ],
+    "correct": 1,
+    "back": "Selumetinib for NF1-related plexiform neurofibromas and pediatric low-grade gliomas.",
+    "explanation": "NF1-driven tumors are exquisitely MAPK-pathway-dependent (NF1 loss → RAS hyperactivation → MAPK overactive). Selumetinib (FDA 2020) was a landmark approval — the first targeted therapy for inoperable plexiform neurofibromas in children with NF1. Also active in pediatric BRAF-fusion low-grade gliomas. Concept: rare pediatric tumors with well-defined molecular drivers can have dramatic responses to targeted therapy.",
+    "tags": [
+      "chapter:6",
+      "topic:MEK-pediatric",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + selumetinib clinical literature"
+  },
+  {
+    "id": "ch6-035",
+    "type": "flashcard",
+    "front": "What's the relationship between Wnt signaling and intestinal stem cell biology, and why does it matter for colorectal cancer?",
+    "back": "Wnt signaling maintains intestinal stem cells at the bottom of crypts (LGR5+ cells). The Wnt gradient declines toward the villus tip, allowing differentiation. APC normally limits Wnt by destroying β-catenin in cells leaving the stem cell zone. APC loss in colorectal cancer collapses this gradient — cells throughout the crypt-villus axis maintain stem-cell-like properties, fail to differentiate, and accumulate.",
+    "explanation": "Wnt-driven stemness explains key colorectal cancer biology: tumors arise from crypt stem cells; tumor cells maintain stem-like plasticity (cancer stem cell concept); differentiation therapies (forcing tumor cells to differentiate) are theoretically attractive but hard. Targeted disruption of Wnt is hard precisely because the pathway is essential for normal stem cell maintenance — therapeutic window is narrow.",
+    "tags": [
+      "chapter:6",
+      "topic:Wnt-stem-cells",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + intestinal stem cell literature"
+  },
+  {
+    "id": "ch6-036",
+    "type": "mcq",
+    "front": "Which is true about second messengers (cAMP, Ca2+, DAG, IP3) in cancer signaling?",
+    "options": [
+      "They have no role in cancer",
+      "They are intermediate diffusible signals that amplify and propagate receptor activation; some cancers (e.g., PRKACA fusions in fibrolamellar hepatocellular carcinoma → constitutive PKA activation via cAMP) hijack them, but they're less commonly mutated drivers compared to RTKs and downstream kinases",
+      "They are the primary cause of all cancers",
+      "Second messengers exist only in normal cells"
+    ],
+    "correct": 1,
+    "back": "Amplify receptor signals; less common as direct cancer drivers but exceptions exist (PRKACA fusion in fibrolamellar HCC).",
+    "explanation": "GPCRs use cAMP (via Gαs/adenylyl cyclase), Ca2+/DAG/IP3 (via Gαq/PLCβ) more than RTKs do. PRKACA-DNAJB1 fusion in fibrolamellar HCC creates constitutively active PKA — discovered in 2014. Other cancers with GPCR/cAMP relevance: melanoma (GNAQ/GNA11 in uveal melanoma — activate Gαq → PLCβ → PKC/YAP), some thyroid cancers (TSH receptor mutations). Less common, less druggable, but real.",
+    "tags": [
+      "chapter:6",
+      "topic:second-messengers",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + GPCR cancer literature"
+  },
+  {
+    "id": "ch6-037",
+    "type": "mcq",
+    "front": "GNAQ and GNA11 mutations are characteristic of which cancer?",
+    "options": [
+      "Cutaneous melanoma",
+      "Uveal melanoma (the eye melanoma) — ~85% have GNAQ or GNA11 activating mutations driving PLCβ → DAG/PKC → YAP/TAZ → proliferation",
+      "Pancreatic adenocarcinoma",
+      "Breast cancer"
+    ],
+    "correct": 1,
+    "back": "Uveal melanoma — distinct from cutaneous melanoma molecularly.",
+    "explanation": "Uveal melanoma is a different disease from cutaneous melanoma despite the shared name — different cell of origin (uveal melanocytes), different mutation spectrum, different metastasis pattern (liver-tropic), and historically different therapeutic response (checkpoint blockade much less effective). GNAQ/GNA11 activating mutations drive YAP/TAZ via PKC pathway — TEAD inhibitors and tebentafusp (bispecific gp100 × CD3 TCR, FDA 2022) are emerging treatments. The first molecularly-targeted breakthrough in uveal melanoma in decades.",
+    "tags": [
+      "chapter:6",
+      "topic:uveal-melanoma",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + uveal melanoma literature"
+  },
+  {
+    "id": "ch6-038",
+    "type": "mcq",
+    "front": "Which is most relevant to your virotherapy / immuno-oncology interest from Ch 6?",
+    "options": [
+      "Cancer cells with hyperactive MAPK or PI3K-AKT pathways often have defective innate antiviral responses (impaired interferon signaling, defective MAVS/STING) — making them more permissive to oncolytic virus replication. Simultaneously, RAS and PI3K-AKT activation suppress class I MHC and immune detection — both an immune-evasion mechanism AND a virotherapy opportunity",
+      "MAPK and PI3K have nothing to do with virotherapy",
+      "Wnt is the primary virotherapy pathway",
+      "Only Notch matters for immune oncology"
+    ],
+    "correct": 0,
+    "back": "Hyperactive RAS/PI3K → defective innate antiviral + suppressed MHC → permissive to oncolytic virus AND immune evasion.",
+    "explanation": "Direct bridge to your PhD. Cancer-cell-intrinsic signaling state determines virotherapy susceptibility: RAS-active cells are more vulnerable to reovirus, VSV, certain engineered adenoviruses. PI3K-AKT inhibition can paradoxically enhance virotherapy by restoring innate sensing in some contexts, or impair it in others — research is active. The signaling pathways you're learning here directly shape the biology you'll be working on.",
+    "tags": [
+      "chapter:6",
+      "topic:virotherapy-link",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 + virotherapy literature synthesis"
+  },
+  {
+    "id": "ch6-039",
+    "type": "flashcard",
+    "front": "Summarize Ch 6's master narrative in one paragraph.",
+    "back": "Cancer hijacks a small number of conserved signaling pathways — predominantly RAS-MAPK, PI3K-AKT-mTOR, Wnt/β-catenin, JAK-STAT, NF-κB, Notch, Hippo-YAP, Hedgehog — to drive proliferation, survival, anabolic metabolism, and immune evasion. These pathways interconnect extensively, providing robustness for normal cells but also redundant escape routes for cancer. Targeted therapy has matured into 'network thinking' — combinations targeting multiple nodes within or across pathways to prevent resistance. Yet many pathway hubs (RAS, MYC, β-catenin, STAT3) remain partially or fully undruggable, driving ongoing innovation in covalent inhibitors, PROTACs, RNA therapeutics, and indirect blockade strategies.",
+    "explanation": "This is your master frame for understanding signaling-driven cancer biology and modern targeted therapy. Together with Ch 4-5, it completes the 'pro-growth' half of the cancer story. The chapters that follow build the 'lost brakes' half: tumor suppressors (Ch 7), p53 (Ch 9), cell death (Ch 9), genome instability (Ch 12), immunology (Ch 15). Each tumor type can now be parsed through this lens: which pathways activated, which suppressors lost, and what's the therapeutic vulnerability.",
+    "tags": [
+      "chapter:6",
+      "topic:synthesis",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 6 synthesis"
+  },
+  {
+    "id": "ch6-040",
+    "type": "mcq",
+    "front": "Looking across Chapters 1–6: which is the most accurate big-picture statement about how cancer hijacks signaling?",
+    "options": [
+      "Cancer is caused by viruses, period",
+      "Cancer arises from progressive Darwinian accumulation of mutations that activate growth-driving oncogenes and inactivate tumor-suppressive brakes — converging on a small number of conserved signaling pathways (MAPK, PI3K-AKT-mTOR, Wnt, etc.) that confer proliferation, survival, and metabolic reprogramming. The same network architecture that makes normal cells responsive makes cancer cells resilient — therapeutic strategies increasingly rely on combination drugging, exploiting cancer-specific dependencies (oncogene addiction, synthetic lethality)",
+      "Cancer is purely a metabolic disease unrelated to genetics",
+      "Cancer always starts in stem cells via a single mutation"
+    ],
+    "correct": 1,
+    "back": "Cancer = accumulated mutations → oncogene activation + tumor suppressor loss → convergent pathway hijack → resilient network → combination targeted therapy.",
+    "explanation": "The master synthesis. Worth memorizing as a framing tool. When you read a new cancer paper or hear a clinical case discussed, this is the lens to apply: which oncogenes activated, which suppressors lost, what pathways converged, what therapeutic vulnerabilities created. This carries you through the rest of Weinberg and into the research literature.",
+    "tags": [
+      "chapter:6",
+      "topic:master-synthesis",
+      "difficulty:3"
+    ],
+    "source": "Weinberg Ch 1-6 synthesis"
   }
 ]
