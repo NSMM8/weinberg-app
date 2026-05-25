@@ -1,0 +1,19 @@
+{
+  "name": "Weinberg.app",
+  "short_name": "Weinberg",
+  "description": "Personal cancer biology study app — spaced repetition for Weinberg's textbook.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a1d24",
+  "theme_color": "#1a1d24",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

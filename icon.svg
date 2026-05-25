@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Weinberg.app icon">
+  <!-- Rounded dark background tile -->
+  <rect width="512" height="512" rx="96" fill="#1a1d24"/>
+
+  <!-- DNA helix: two sine-ish strands crossing, with rungs -->
+  <!-- Strand colors echo the app accent (teal) and a complementary tone. -->
+  <g fill="none" stroke-width="14" stroke-linecap="round">
+    <!-- Left strand -->
+    <path d="M150 96 C 360 170, 150 270, 360 340 C 150 410, 360 480, 150 480"
+          stroke="#4db6ac"/>
+    <!-- Right strand -->
+    <path d="M362 96 C 152 170, 362 270, 152 340 C 362 410, 152 480, 362 480"
+          stroke="#80cbc4"/>
+  </g>
+
+  <!-- Rungs (base pairs) — short connectors between the two strands -->
+  <g stroke="#8a8f99" stroke-width="6" stroke-linecap="round">
+    <line x1="190" y1="140" x2="322" y2="140"/>
+    <line x1="220" y1="200" x2="292" y2="200"/>
+    <line x1="220" y1="240" x2="292" y2="240"/>
+    <line x1="190" y1="300" x2="322" y2="300"/>
+    <line x1="220" y1="360" x2="292" y2="360"/>
+    <line x1="220" y1="400" x2="292" y2="400"/>
+    <line x1="190" y1="460" x2="322" y2="460"/>
+  </g>
+
+  <!-- Small "W" monogram bottom-right so the icon reads at tiny sizes -->
+  <text x="408" y="470"
+        font-family="-apple-system, Segoe UI, Roboto, sans-serif"
+        font-size="72"
+        font-weight="700"
+        fill="#4db6ac"
+        text-anchor="middle">W</text>
+</svg>

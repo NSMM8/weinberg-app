@@ -1,0 +1,573 @@
+[
+  {
+    "id": "ch1-001",
+    "type": "mcq",
+    "front": "Why are ~80–90% of human cancers carcinomas (epithelial origin)?",
+    "options": [
+      "Epithelial cells have unstable genomes by default",
+      "Epithelia have high cell turnover plus direct environmental exposure to carcinogens",
+      "Only epithelial cells can lose tumor suppressors",
+      "Epithelial tissues lack immune surveillance"
+    ],
+    "correct": 1,
+    "back": "High turnover + environmental exposure.",
+    "explanation": "Skin, gut, lung, breast ducts, prostate — all epithelial, all common cancer sites. Tissues with low turnover (heart muscle, neurons) rarely produce carcinomas. The 'mutation budget per division' framing is central to understanding cancer incidence patterns.",
+    "tags": ["chapter:1", "topic:tissue-origin", "difficulty:2"],
+    "source": "Weinberg Ch 1, p. 25-27"
+  },
+  {
+    "id": "ch1-002",
+    "type": "mcq",
+    "front": "Which best describes a 'pseudostratified' epithelium?",
+    "options": [
+      "Multiple cell layers stacked on top of each other",
+      "A single cell layer where all cells touch the basement membrane but nuclei sit at varying heights",
+      "Two layers of cells with a gap between them",
+      "A layer of squamous cells over cuboidal cells"
+    ],
+    "correct": 1,
+    "back": "One cell layer, varied nuclear heights.",
+    "explanation": "Found in respiratory tract. Looks multilayered but isn't. Matters for cancer: stratified epithelia produce squamous cell carcinomas; simple glandular epithelia produce adenocarcinomas. Tumor histology often retraces tissue architecture.",
+    "tags": ["chapter:1", "topic:tissue-origin", "difficulty:2"],
+    "source": "Weinberg Ch 1, p. 26-28"
+  },
+  {
+    "id": "ch1-003",
+    "type": "mcq",
+    "front": "A mutation that changes one amino acid to another is called:",
+    "options": ["Silent", "Missense", "Nonsense", "Frameshift"],
+    "correct": 1,
+    "back": "Missense mutation.",
+    "explanation": "Missense changes one amino acid (e.g., the famous KRAS G12D = glycine→aspartate at position 12). Nonsense = premature stop codon (truncated protein). Frameshift = insertion/deletion that shifts reading frame. Driver mutations in oncogenes are usually missense (gain-of-function); in tumor suppressors usually nonsense or frameshift (loss-of-function).",
+    "tags": ["chapter:1", "topic:mutation", "difficulty:2"],
+    "source": "Weinberg Ch 1, p. 21-23"
+  },
+  {
+    "id": "ch1-004",
+    "type": "mcq",
+    "front": "The Philadelphia chromosome found in CML is the result of which type of chromosomal abnormality?",
+    "options": [
+      "Aneuploidy (gain of a whole chromosome)",
+      "Reciprocal translocation between chromosomes 9 and 22",
+      "Deletion within chromosome 13",
+      "Amplification of the HER2 locus"
+    ],
+    "correct": 1,
+    "back": "t(9;22) reciprocal translocation.",
+    "explanation": "Creates the BCR-ABL fusion gene → constitutively active tyrosine kinase → driver of CML. Karyotyping made this visible long before sequencing — first window into cancer's genomic chaos. Therapeutic target of imatinib (Gleevec), the prototype targeted therapy.",
+    "tags": ["chapter:1", "topic:genome-instability", "difficulty:2"],
+    "source": "Weinberg Ch 1, p. 12-14"
+  },
+  {
+    "id": "ch1-005",
+    "type": "mcq",
+    "front": "Which cell cycle checkpoint primarily monitors DNA damage before replication?",
+    "options": ["G1/S checkpoint", "Intra-S checkpoint", "G2/M checkpoint", "Spindle assembly checkpoint"],
+    "correct": 0,
+    "back": "G1/S checkpoint.",
+    "explanation": "G1/S = the 'restriction point' — last chance to halt before committing to S phase. p53 is the master regulator here: damage detected → p53 stabilized → p21 induced → CDK inhibition → arrest. Loss of p53 (>50% of cancers) cripples this checkpoint, letting damaged cells replicate.",
+    "tags": ["chapter:1", "topic:cell-cycle", "difficulty:2"],
+    "source": "Weinberg Ch 1, p. 18-19"
+  },
+  {
+    "id": "ch1-006",
+    "type": "mcq",
+    "front": "In a typical solid tumor, the ratio of 'driver' to 'passenger' mutations is approximately:",
+    "options": [
+      "1:1 — roughly half of mutations are drivers",
+      "10:1 — most mutations are drivers",
+      "1:1000 — drivers are a tiny minority (~2-8 drivers per tumor)",
+      "All mutations in a tumor are drivers by definition"
+    ],
+    "correct": 2,
+    "back": "~2-8 drivers per tumor; thousands of passengers.",
+    "explanation": "Driver = confers selective growth/survival advantage, causally contributing to cancer. Passenger = neutral hitchhiker. Distinguishing them is the central problem of cancer genomics — and the rationale behind targeted therapy (hit the driver, not the passengers).",
+    "tags": ["chapter:1", "topic:mutation", "difficulty:2"],
+    "source": "Weinberg Ch 1 intro; expanded in later chapters"
+  },
+  {
+    "id": "ch1-007",
+    "type": "cloze",
+    "front": "Cancer is fundamentally a disease of clonal evolution: a single cell acquires mutations, its progeny outcompete neighbors, and selection favors variants with greater ____ and ____.",
+    "options": ["proliferative advantage; survival advantage", "metabolic rate; size", "migration speed; adhesion", "DNA repair; chromatin density"],
+    "correct": 0,
+    "back": "proliferative advantage; survival advantage",
+    "explanation": "Tumors are Darwinian systems. Each driver mutation = a fitness gain in the tumor's microenvironment. This framing underlies resistance to therapy: kill the dominant clone, a resistant subclone expands. Virotherapy faces this too — viral escape variants.",
+    "tags": ["chapter:1", "topic:clonal-evolution", "difficulty:3"],
+    "source": "Weinberg Ch 1 intro"
+  },
+  {
+    "id": "ch1-008",
+    "type": "mcq",
+    "front": "Which observation best supports the 'stem cell division rate' hypothesis of cancer risk (Tomasetti & Vogelstein, 2015)?",
+    "options": [
+      "Lifetime cancer risk in a tissue correlates with the total number of stem cell divisions over a lifetime",
+      "Tissues with more immune surveillance have lower cancer risk",
+      "Larger animals get more cancer than smaller ones",
+      "Cancer rates are identical across all tissues"
+    ],
+    "correct": 0,
+    "back": "Cancer risk tracks stem cell division count.",
+    "explanation": "Each division carries a small replication error risk. Tissues with high stem cell turnover (gut crypts, bone marrow, skin basal layer) accumulate more mutations. Tomasetti & Vogelstein controversially argued ~2/3 of cancer-risk variation is explained by division rates alone ('bad luck' hypothesis). Relevant for virotherapy: actively dividing tumor cells are preferred replication substrates for many oncolytic viruses.",
+    "tags": ["chapter:1", "topic:tissue-origin", "difficulty:3"],
+    "source": "Weinberg Ch 1; Tomasetti & Vogelstein, Science 2015"
+  },
+  {
+    "id": "ch3-001",
+    "type": "mcq",
+    "front": "Approximately what fraction of human cancers worldwide are attributable to infectious agents?",
+    "options": [
+      "<1%",
+      "5%",
+      "15–20%",
+      "50–60%"
+    ],
+    "correct": 2,
+    "back": "~15–20% globally.",
+    "explanation": "Higher in low-income regions (up to ~25%) due to HBV, HPV, and H. pylori prevalence. Major contributors: HPV (cervical, head & neck, anal), HBV/HCV (liver), EBV (Burkitt, nasopharyngeal, gastric), H. pylori (gastric), HHV-8 (Kaposi sarcoma), HTLV-1 (adult T-cell leukemia), MCV (Merkel cell carcinoma).",
+    "tags": ["chapter:3", "topic:viral-epidemiology", "difficulty:2"],
+    "source": "Weinberg Ch 3, opening; IARC data"
+  },
+  {
+    "id": "ch3-002",
+    "type": "mcq",
+    "front": "Who discovered the first tumor virus and in what system?",
+    "options": [
+      "Bishop & Varmus — c-src in mammalian cells (1976)",
+      "Peyton Rous — sarcoma virus in chickens (1911)",
+      "Howard Temin — reverse transcriptase in HIV (1970)",
+      "Robert Gallo — HTLV-1 in human T cells (1980)"
+    ],
+    "correct": 1,
+    "back": "Peyton Rous, 1911, chicken sarcoma.",
+    "explanation": "Rous showed cell-free filtrates from chicken sarcomas could induce tumors in healthy birds. Largely ignored for decades — Nobel Prize came in 1966, 55 years later. Rous sarcoma virus later became the workhorse that revealed the first oncogene (src). Origin story of cancer genetics.",
+    "tags": ["chapter:3", "topic:history", "difficulty:2"],
+    "source": "Weinberg Ch 3, p. 57-60"
+  },
+  {
+    "id": "ch3-003",
+    "type": "mcq",
+    "front": "Rous sarcoma virus belongs to which viral family?",
+    "options": ["Adenoviridae", "Retroviridae", "Polyomaviridae", "Herpesviridae"],
+    "correct": 1,
+    "back": "Retroviridae.",
+    "explanation": "RSV is a retrovirus — RNA genome reverse-transcribed into DNA and integrated into the host genome. This integration is what allowed it to carry and propagate the v-src oncogene. Retroviral integration is also why HIV is a lifelong infection and why retroviral vectors are used (and worried about) in gene therapy.",
+    "tags": ["chapter:3", "topic:retrovirus", "difficulty:2"],
+    "source": "Weinberg Ch 3, p. 60-62"
+  },
+  {
+    "id": "ch3-004",
+    "type": "mcq",
+    "front": "Acutely transforming retroviruses differ from slow-transforming retroviruses primarily because:",
+    "options": [
+      "Acutely transforming viruses replicate faster in cells",
+      "Acutely transforming viruses carry a viral oncogene; slow-transforming viruses cause cancer via insertional activation of host genes",
+      "Slow-transforming viruses are RNA viruses; acutely transforming ones are DNA viruses",
+      "Acutely transforming viruses only infect non-dividing cells"
+    ],
+    "correct": 1,
+    "back": "Carry-an-oncogene vs activate-host-oncogene.",
+    "explanation": "Acutely transforming = bring their own bomb (e.g., v-src). Slow = use the host's bombs via LTR-driven activation of nearby proto-oncogenes. The slow mechanism is why retroviral gene therapy vectors carry insertional mutagenesis risk — famously, several X-SCID gene therapy patients developed leukemia from LMO2 activation.",
+    "tags": ["chapter:3", "topic:retrovirus", "difficulty:3"],
+    "source": "Weinberg Ch 3, p. 65-70"
+  },
+  {
+    "id": "ch3-005",
+    "type": "mcq",
+    "front": "What is the key difference between v-src and c-src?",
+    "options": [
+      "v-src is the cellular gene; c-src is the viral oncogene",
+      "v-src is a constitutively active, transforming version captured and mutated from c-src (the normal cellular proto-oncogene)",
+      "They are entirely unrelated genes that happen to share a name",
+      "v-src encodes RNA; c-src encodes protein"
+    ],
+    "correct": 1,
+    "back": "v-src = hijacked, mutated, constitutively active version of cellular c-src.",
+    "explanation": "Bishop and Varmus (Nobel 1989) showed this. The foundational discovery: cancer genes don't come from viruses — viruses 'kidnapped' them from us. Every named oncogene since (ras, myc, erbB) has a 'v-' viral form and a 'c-' cellular form, telling the same story.",
+    "tags": ["chapter:3", "topic:oncogene-discovery", "difficulty:2"],
+    "source": "Weinberg Ch 3, p. 70-75"
+  },
+  {
+    "id": "ch3-006",
+    "type": "mcq",
+    "front": "Which is the principal oncogenic HPV type associated with cervical cancer?",
+    "options": ["HPV-6", "HPV-11", "HPV-16", "HPV-1"],
+    "correct": 2,
+    "back": "HPV-16.",
+    "explanation": "HPV-16 and HPV-18 together cause ~70% of cervical cancers. HPV-6 and -11 are 'low-risk' types causing genital warts but rarely cancer. The HPV vaccines (Gardasil 9) cover HPV-16, -18, and seven other high-risk types — one of the most effective cancer-prevention interventions ever deployed.",
+    "tags": ["chapter:3", "topic:HPV", "difficulty:1"],
+    "source": "Weinberg Ch 3, p. 80-85"
+  },
+  {
+    "id": "ch3-007",
+    "type": "mcq",
+    "front": "How do HPV E6 and E7 cooperate to drive cancer?",
+    "options": [
+      "E6 and E7 both inactivate p53 via parallel mechanisms",
+      "E6 triggers p53 degradation; E7 inactivates Rb — together they cripple both major tumor suppressor pathways",
+      "E6 and E7 mutate host DNA directly",
+      "E6 activates oncogenes; E7 prevents DNA repair"
+    ],
+    "correct": 1,
+    "back": "E6 degrades p53; E7 inactivates Rb.",
+    "explanation": "Textbook example of DNA virus oncogenesis: don't carry an oncogene, just disable the host's tumor suppressors. E6 → no p53 → no apoptosis response to damage. E7 → inactive Rb → E2F freed → continuous S-phase entry. Together = forced proliferation + zero damage response. Pure cancer logic.",
+    "tags": ["chapter:3", "topic:HPV", "difficulty:2"],
+    "source": "Weinberg Ch 3, p. 85-90"
+  },
+  {
+    "id": "ch3-008",
+    "type": "cloze",
+    "front": "HPV E6 targets ____ for degradation, while HPV E7 inactivates ____.",
+    "options": ["p53; Rb", "Rb; p53", "MYC; RAS", "BCL2; BAX"],
+    "correct": 0,
+    "back": "p53; Rb (retinoblastoma protein)",
+    "explanation": "Memorize this pair — it appears in every cancer course and many exam questions. The mechanism is the prototype for DNA tumor virus oncogenesis. SV40 large T antigen and adenovirus E1A/E1B do the same thing through different proteins.",
+    "tags": ["chapter:3", "topic:HPV", "difficulty:2"],
+    "source": "Weinberg Ch 3, p. 85-90"
+  },
+  {
+    "id": "ch3-009",
+    "type": "flashcard",
+    "front": "What is the 'hit-and-run' mechanism in viral carcinogenesis, and why is it controversial?",
+    "back": "The idea that a virus initiates transformation (e.g., causing mutations or epigenetic changes) and is then lost from the tumor cell, leaving no viral trace. Controversial because absence of virus is hard to prove and harder to attribute causation.",
+    "explanation": "Suspected for some HHV-6 and HCMV associations, possibly some EBV-negative gastric cancers. Practically: makes establishing viral causation very hard. Koch's postulates fail when the agent has left the scene.",
+    "tags": ["chapter:3", "topic:carcinogenesis-mechanism", "difficulty:3"],
+    "source": "Weinberg Ch 3, p. 95-97"
+  },
+  {
+    "id": "ch3-010",
+    "type": "mcq",
+    "front": "Hepatitis B virus (HBV) belongs to which family?",
+    "options": ["Retroviridae", "Hepadnaviridae", "Flaviviridae", "Picornaviridae"],
+    "correct": 1,
+    "back": "Hepadnaviridae.",
+    "explanation": "HBV is a partially double-stranded DNA virus that replicates via an RNA intermediate using reverse transcriptase — making it a 'pararetrovirus.' HCV (a major liver cancer cause) is Flaviviridae, a totally different RNA virus. Both cause hepatocellular carcinoma but via different mechanisms: HBV via integration + chronic inflammation, HCV mostly via chronic inflammation/cirrhosis.",
+    "tags": ["chapter:3", "topic:HBV", "difficulty:2"],
+    "source": "Weinberg Ch 3, p. 90-94"
+  },
+  {
+    "id": "ch3-011",
+    "type": "mcq",
+    "front": "Which best describes HBx's contribution to HBV-driven hepatocellular carcinoma?",
+    "options": [
+      "HBx directly degrades p53 the same way HPV E6 does",
+      "HBx is a regulatory protein that modulates host transcription, impairs DNA repair, and disrupts p53 signaling — but is not a single 'master' oncoprotein like E6/E7",
+      "HBx is the reverse transcriptase that causes mutations",
+      "HBx is a structural protein with no role in oncogenesis"
+    ],
+    "correct": 1,
+    "back": "HBx = multi-functional regulator; contributes to HCC but is not a clean E6-style oncoprotein.",
+    "explanation": "HBV-driven HCC also requires chronic inflammation, regeneration cycles, and integration events — the story is more nuanced than HPV. HBV vaccination has measurably reduced pediatric HCC in Taiwan, the first proven 'cancer vaccine' effect.",
+    "tags": ["chapter:3", "topic:HBV", "difficulty:3"],
+    "source": "Weinberg Ch 3, p. 92-94"
+  },
+  {
+    "id": "ch3-012",
+    "type": "mcq",
+    "front": "Which of the following is NOT classically associated with EBV?",
+    "options": [
+      "Burkitt lymphoma",
+      "Nasopharyngeal carcinoma",
+      "Cervical carcinoma",
+      "Post-transplant lymphoproliferative disorder (PTLD)"
+    ],
+    "correct": 2,
+    "back": "Cervical carcinoma (that's HPV).",
+    "explanation": "EBV is associated with Burkitt lymphoma (especially endemic/African form), nasopharyngeal carcinoma, EBV-positive Hodgkin lymphoma, PTLD, and ~10% of gastric carcinomas. EBV infects >90% of adults but cancer arises only in specific contexts (cofactors, immunosuppression, genetic susceptibility).",
+    "tags": ["chapter:3", "topic:EBV", "difficulty:2"],
+    "source": "Weinberg Ch 3, p. 98-103"
+  },
+  {
+    "id": "ch3-013",
+    "type": "mcq",
+    "front": "The hallmark translocation of Burkitt lymphoma juxtaposes MYC with:",
+    "options": ["BCR", "BCL2", "Immunoglobulin (Ig) loci", "TCR loci"],
+    "correct": 2,
+    "back": "Immunoglobulin loci (most often IgH on chr 14 → t(8;14)).",
+    "explanation": "MYC on chromosome 8 gets placed under the constitutively active Ig enhancer → permanent MYC overexpression → uncontrolled B-cell proliferation. EBV is thought to expand the pool of proliferating B cells in which this translocation can occur (especially in malaria co-infection, which also drives B-cell expansion). Classic example of viral cofactor + chromosomal accident.",
+    "tags": ["chapter:3", "topic:EBV", "difficulty:3"],
+    "source": "Weinberg Ch 3, p. 98-101"
+  },
+  {
+    "id": "ch3-014",
+    "type": "mcq",
+    "front": "HHV-8 (KSHV) encodes several viral mimics of host proteins. Which of these is NOT one of them?",
+    "options": [
+      "vIL-6 (viral interleukin-6)",
+      "vBcl-2 (viral anti-apoptotic protein)",
+      "vCyclin (viral cyclin)",
+      "vRb (viral retinoblastoma protein)"
+    ],
+    "correct": 3,
+    "back": "vRb is not a real HHV-8 protein.",
+    "explanation": "HHV-8 (Kaposi's sarcoma-associated herpesvirus) encodes vIL-6, vBcl-2, vCyclin, and vGPCR — a literal toolkit of oncogenic mimics that drive proliferation and survival. Discovered in 1994 by Chang & Moore. KS rose dramatically with the AIDS epidemic — immune suppression unmasks latent HHV-8.",
+    "tags": ["chapter:3", "topic:HHV-8", "difficulty:3"],
+    "source": "Weinberg Ch 3, p. 103-105"
+  },
+  {
+    "id": "ch3-015",
+    "type": "mcq",
+    "front": "What fraction of HTLV-1 carriers eventually develop adult T-cell leukemia/lymphoma (ATLL)?",
+    "options": [
+      "Almost all (>80%)",
+      "About half",
+      "Only ~2–5%",
+      "Less than 0.01%"
+    ],
+    "correct": 2,
+    "back": "Only ~2–5%, but typically after 30–50 years latency.",
+    "explanation": "HTLV-1 is a deltaretrovirus, first human retrovirus identified (Gallo, 1980, pre-HIV). Endemic in southwestern Japan, the Caribbean, parts of sub-Saharan Africa, South America. The viral Tax and HBZ proteins drive transformation. Long latency + aggressive when it strikes = important despite low penetrance.",
+    "tags": ["chapter:3", "topic:HTLV-1", "difficulty:2"],
+    "source": "Weinberg Ch 3, p. 106-108"
+  },
+  {
+    "id": "ch3-016",
+    "type": "mcq",
+    "front": "Which virus causes Merkel cell carcinoma?",
+    "options": ["HPV-16", "HHV-8", "Merkel cell polyomavirus (MCPyV)", "EBV"],
+    "correct": 2,
+    "back": "Merkel cell polyomavirus (MCPyV).",
+    "explanation": "Discovered in 2008 by Chang & Moore (again — same duo as HHV-8). ~80% of Merkel cell carcinomas harbor clonally integrated MCPyV with truncating mutations in the large T antigen — the truncation is required (preserves Rb binding, removes replication function so it can't kill the cell). Merkel cell carcinoma is also notably responsive to checkpoint inhibitors — relevant for your immuno-onc interest.",
+    "tags": ["chapter:3", "topic:MCPyV", "difficulty:3"],
+    "source": "Weinberg Ch 3, p. 109-110"
+  },
+  {
+    "id": "ch3-017",
+    "type": "flashcard",
+    "front": "What is the general logic of how DNA tumor viruses drive cancer, vs RNA tumor viruses?",
+    "back": "DNA tumor viruses (HPV, EBV, HBV, HHV-8, polyomaviruses, adenoviruses) typically encode proteins that inactivate host tumor suppressors (p53, Rb) — forcing the cell into S phase so the virus can replicate its DNA. RNA tumor viruses (retroviruses) typically either carry a captured oncogene or activate host proto-oncogenes via integration.",
+    "explanation": "DNA viruses *need* a replicating cell → evolved to push cells into proliferation → side effect is cancer. RNA retroviruses don't need this (they have RT) — their oncogenicity is more 'accidental kidnapping' of host genes. This dichotomy is foundational and worth memorizing.",
+    "tags": ["chapter:3", "topic:viral-mechanism", "difficulty:3"],
+    "source": "Weinberg Ch 3 synthesis"
+  },
+  {
+    "id": "ch3-018",
+    "type": "mcq",
+    "front": "Why is SV40 historically important in cancer biology?",
+    "options": [
+      "It causes most cases of human mesothelioma",
+      "Its large T antigen binds and inactivates both p53 and Rb — making it the foundational tool for studying DNA tumor virus mechanisms",
+      "It was the first human-only oncogenic virus discovered",
+      "It encodes the first known reverse transcriptase"
+    ],
+    "correct": 1,
+    "back": "Large T binds and inactivates p53 + Rb — foundational lab tool.",
+    "explanation": "SV40 (Simian Virus 40) contaminated some early polio vaccines (1955–1963). Decades of debate about whether contamination caused human cancers (mesothelioma suspected); current consensus = it didn't. Scientifically, SV40 large T is *the* textbook tool that revealed how viruses target p53/Rb — used in countless transformation experiments.",
+    "tags": ["chapter:3", "topic:SV40", "difficulty:2"],
+    "source": "Weinberg Ch 3, p. 76-79"
+  },
+  {
+    "id": "ch3-019",
+    "type": "mcq",
+    "front": "Which DNA repair pathway is most directly disabled when p53 function is lost?",
+    "options": ["Mismatch repair", "Nucleotide excision repair", "Damage-induced cell cycle arrest and apoptosis (not a repair pathway per se)", "Homologous recombination"],
+    "correct": 2,
+    "back": "p53 doesn't 'repair' DNA — it coordinates the response: arrest the cycle (via p21) to allow repair, or trigger apoptosis if damage is too severe.",
+    "explanation": "Common misconception worth burning into memory: p53 is the 'guardian of the genome' but not a repair enzyme. It's the decision-maker. Lose p53 → damaged cells proliferate instead of arresting/dying → mutations accumulate → cancer accelerates. This is why p53 loss is so devastating across cancer types.",
+    "tags": ["chapter:3", "topic:p53-Rb", "difficulty:3"],
+    "source": "Weinberg Ch 3, cross-ref Ch 9"
+  },
+  {
+    "id": "ch3-020",
+    "type": "flashcard",
+    "front": "Why does latent EBV infection rarely cause cancer despite infecting nearly all adults?",
+    "back": "Healthy T cell immunity (especially CD8+ T cells) continuously surveils and eliminates EBV-infected B cells expressing viral antigens. EBV-driven cancers arise when this surveillance fails (immunosuppression, HIV, transplant) or when a B cell acquires additional hits (e.g., MYC translocation in Burkitt) that allow it to evade.",
+    "explanation": "This is the conceptual bridge to immuno-oncology: viral cancers are partly a story of failed immune surveillance. PTLD post-transplant is reversed simply by reducing immunosuppression. EBV-specific T cell therapies are an active clinical area. Your future PhD is full of this logic.",
+    "tags": ["chapter:3", "topic:EBV", "difficulty:3"],
+    "source": "Weinberg Ch 3, p. 100-103; cross-ref Ch 15"
+  },
+  {
+    "id": "ch3-021",
+    "type": "flashcard",
+    "front": "What is HCV's mechanism of hepatocellular carcinoma — and how does it differ from HBV's?",
+    "back": "HCV (Hepatitis C Virus) is a cytoplasmic RNA virus that doesn't integrate into the host genome. It causes HCC primarily through chronic inflammation, fibrosis, and cirrhosis-driven regeneration cycles. HBV adds direct mechanisms: viral DNA integration disrupting host genes and HBx-driven dysregulation.",
+    "explanation": "Clinical implication: HCV-induced HCC almost always arises in a cirrhotic liver. HBV can cause HCC even without cirrhosis (especially in Asia and sub-Saharan Africa). With DAA (direct-acting antiviral) cures of HCV since ~2014, the long-term HCC burden is changing fast — residual risk persists in patients with established fibrosis.",
+    "tags": ["chapter:3", "topic:HCV", "difficulty:3"],
+    "source": "Weinberg Ch 3, p. 94-96"
+  },
+  {
+    "id": "ch3-022",
+    "type": "mcq",
+    "front": "Which best describes 'insertional mutagenesis' as a cancer-causing mechanism?",
+    "options": ["A virus inserts a mutated oncogene into the cell", "A virus's integration site within the host genome activates or disrupts a host gene", "A virus inserts into mitochondrial DNA, disrupting metabolism", "A virus inserts a chemical mutagen into the cell"],
+    "correct": 1,
+    "back": "A virus's integration site within the host genome activates or disrupts a host gene.",
+    "explanation": "Retroviruses (and HBV) integrate semi-randomly. If integration lands near a proto-oncogene, the strong viral LTR enhancer/promoter drives its overexpression. If it lands within a tumor suppressor, it disrupts function. This is the central concern in retroviral gene therapy — and why lentiviral vectors with safer integration profiles, or non-integrating vectors (AAV, adenovirus), are often preferred.",
+    "tags": ["chapter:3", "topic:retrovirus", "difficulty:3"],
+    "source": "Weinberg Ch 3, p. 65-70"
+  },
+  {
+    "id": "ch3-023",
+    "type": "flashcard",
+    "front": "What is a 'provirus'?",
+    "back": "The DNA form of a retroviral genome integrated into the host cell's chromosomes. Once integrated, the provirus is replicated along with host DNA at every cell division.",
+    "explanation": "Provirus = stable, heritable, essentially permanent. This is why retroviral infections (HIV, HTLV-1) are lifelong and why retroviral gene therapy vectors transmit their cargo to all daughter cells. The flip side: provirus location can mutagenize the host (see card ch3-022).",
+    "tags": ["chapter:3", "topic:retrovirus", "difficulty:2"],
+    "source": "Weinberg Ch 3, p. 62-65"
+  },
+  {
+    "id": "ch3-024",
+    "type": "cloze",
+    "front": "A retrovirus uses the enzyme ____ to convert its RNA genome into DNA, which is then integrated into the host chromosome by the enzyme ____.",
+    "options": ["reverse transcriptase; integrase", "DNA polymerase; ligase", "helicase; topoisomerase", "RNA polymerase; protease"],
+    "correct": 0,
+    "back": "reverse transcriptase; integrase",
+    "explanation": "These two viral enzymes are the targets of major HIV drug classes (NRTIs, NNRTIs target RT; INSTIs target integrase). Conceptually relevant for gene therapy vectors derived from retroviruses/lentiviruses.",
+    "tags": ["chapter:3", "topic:retrovirus", "difficulty:2"],
+    "source": "Weinberg Ch 3, p. 62-65"
+  },
+  {
+    "id": "ch3-025",
+    "type": "flashcard",
+    "front": "Why are E6 and E7 expressed at especially high levels when HPV integrates into the host genome?",
+    "back": "HPV integration typically disrupts the viral E2 gene, whose product normally represses E6 and E7 transcription. Loss of E2 control → unleashed E6/E7 expression → severe p53 and Rb inactivation → progression from infection to cancer.",
+    "explanation": "Most HPV infections are productive (episomal) and clear. The dangerous step is integration, which disables E2 and locks the cell into high-E6/E7 mode. Detecting integrated HPV (vs episomal) is a marker of higher-risk progression in cervical screening research.",
+    "tags": ["chapter:3", "topic:HPV", "difficulty:3"],
+    "source": "Weinberg Ch 3, p. 87-90"
+  },
+  {
+    "id": "ch3-026",
+    "type": "flashcard",
+    "front": "What is EBV latency, and why are there multiple latency programs?",
+    "back": "EBV doesn't constantly produce virions; it persists in resting memory B cells expressing few viral genes (latency). Different latency programs (Latency 0, I, II, III) express different subsets of viral genes (EBNAs, LMPs) — corresponding to different infected cell states and different cancer types.",
+    "explanation": "Latency III (full program, ~9 viral proteins) is seen in PTLD and immunoblastic lymphomas in immunosuppressed hosts. Latency II in Hodgkin and nasopharyngeal carcinoma. Latency I in Burkitt lymphoma. Latency 0 in healthy memory B cells. The cancer arises depending on which program is locked in — and which proteins are visible to T cell surveillance.",
+    "tags": ["chapter:3", "topic:EBV", "difficulty:3"],
+    "source": "Weinberg Ch 3, p. 98-103"
+  },
+  {
+    "id": "ch3-027",
+    "type": "mcq",
+    "front": "Which of the following is NOT a strategy used by DNA tumor viruses to maintain a replicating cell environment?",
+    "options": ["Inactivating Rb to release E2F", "Inactivating p53 to prevent apoptosis", "Activating cellular telomerase", "Producing reverse transcriptase to integrate genomes"],
+    "correct": 3,
+    "back": "Producing reverse transcriptase to integrate genomes.",
+    "explanation": "Reverse transcriptase is a *retrovirus* trick (RNA tumor viruses). DNA tumor viruses have DNA genomes already — no need. Their strategy is to push the cell into S phase (Rb inactivation), block death responses (p53 inactivation), and sometimes upregulate telomerase to keep the cell dividing.",
+    "tags": ["chapter:3", "topic:viral-mechanism", "difficulty:3"],
+    "source": "Weinberg Ch 3 synthesis"
+  },
+  {
+    "id": "ch3-028",
+    "type": "flashcard",
+    "front": "What is the difference between transformation and tumorigenesis in viral cancer biology?",
+    "back": "Transformation = a cell acquires altered growth properties in vitro (loss of contact inhibition, anchorage independence, immortalization). Tumorigenesis = formation of a tumor in vivo. Transformation is a necessary but not sufficient step toward tumorigenesis; the latter requires additional traits like angiogenesis, invasion, and immune evasion.",
+    "explanation": "Classic experiment: SV40 transforms rodent cells in a dish, but those transformed cells don't always form tumors when injected into immunocompetent mice. The gap between transformation in vitro and cancer in vivo is what the rest of Weinberg (Ch 4 onward, the hallmarks) is about.",
+    "tags": ["chapter:3", "topic:carcinogenesis-mechanism", "difficulty:3"],
+    "source": "Weinberg Ch 3, p. 78-82"
+  },
+  {
+    "id": "ch3-029",
+    "type": "flashcard",
+    "front": "What does it mean that 'most virally infected cells do NOT become cancer'?",
+    "back": "Even oncogenic viruses produce cancer only rarely. HPV: most clear within 2 years; only persistent high-risk infections progress, and only a fraction of those become cancer. EBV: >90% of adults are infected, almost none develop EBV-driven cancer. Cancer requires additional events (host mutations, immune failure, cofactors) on top of infection.",
+    "explanation": "Implication: viral infection is a necessary cause but rarely a sufficient one. Cancer = virus + time + cofactors + host susceptibility + immune failure. This multi-hit logic is foundational and directly informs why universal HPV vaccination dramatically reduces cervical cancer but doesn't eliminate it overnight.",
+    "tags": ["chapter:3", "topic:carcinogenesis-mechanism", "difficulty:2"],
+    "source": "Weinberg Ch 3 synthesis"
+  },
+  {
+    "id": "ch3-030",
+    "type": "mcq",
+    "front": "Which virus is associated with adult T-cell leukemia/lymphoma (ATLL)?",
+    "options": ["EBV", "HTLV-1", "HIV-1", "HHV-8"],
+    "correct": 1,
+    "back": "HTLV-1.",
+    "explanation": "Don't confuse with HIV — both are retroviruses, both target T cells, but HTLV-1 transforms CD4 T cells into ATLL; HIV kills them, causing immunodeficiency. HIV is not directly oncogenic but enables many opportunistic cancers via immunosuppression (KS, lymphomas, HPV-associated).",
+    "tags": ["chapter:3", "topic:HTLV-1", "difficulty:2"],
+    "source": "Weinberg Ch 3, p. 106-108"
+  },
+  {
+    "id": "ch3-031",
+    "type": "flashcard",
+    "front": "What is the 'one-hit' vs 'multi-hit' model of carcinogenesis, and where do viruses fit?",
+    "back": "Cancer requires multiple independent events ('hits') — typically mutations in oncogenes and tumor suppressors. A single mutation is rarely enough. Viruses can supply multiple hits in one package (e.g., HPV E6 + E7 = two hits) but additional cellular mutations or cofactors are still needed for full malignancy.",
+    "explanation": "Knudson's two-hit hypothesis (1971) for retinoblastoma was the foundational version. Modern view: most cancers need 5–10 driver events. Viral oncoproteins are 'efficient' — they can deliver several functional hits without requiring mutations — but the cell still needs to evolve further to become a tumor.",
+    "tags": ["chapter:3", "topic:carcinogenesis-mechanism", "difficulty:3"],
+    "source": "Weinberg Ch 3, cross-ref Ch 7-9"
+  },
+  {
+    "id": "ch3-032",
+    "type": "flashcard",
+    "front": "Why is the HPV vaccine considered a 'cancer vaccine' — and what cancers does it prevent?",
+    "back": "It prevents the infection that causes the cancer. Gardasil 9 covers 9 HPV types (16, 18, 31, 33, 45, 52, 58 high-risk + 6, 11 low-risk). Prevents cervical, vulvar, vaginal, anal, penile, and oropharyngeal cancers, plus genital warts.",
+    "explanation": "Vaccine efficacy against persistent infection by covered types is ~95%+ in clinical trials. In countries with high uptake (Australia, UK), cervical pre-cancer rates have dropped dramatically and elimination of cervical cancer is now a realistic public health goal. Most successful 'cancer prevention' intervention ever deployed.",
+    "tags": ["chapter:3", "topic:HPV", "difficulty:2"],
+    "source": "Weinberg Ch 3, p. 88-90"
+  },
+  {
+    "id": "ch3-033",
+    "type": "cloze",
+    "front": "The discovery that v-src was a captured cellular gene (c-src) established that cancer genes originate from ____ rather than from ____.",
+    "options": ["the host genome (proto-oncogenes); the virus itself", "the virus; the host genome", "mitochondria; the nucleus", "germline DNA; somatic mutations"],
+    "correct": 0,
+    "back": "the host genome (proto-oncogenes); the virus itself",
+    "explanation": "This was the conceptual revolution of the late 1970s. Before Bishop & Varmus: cancer-causing genes were thought to be alien viral things. After: cancer is fundamentally a disease of our own genes going wrong. This reframed the entire field and opened the era of oncogene/tumor-suppressor research.",
+    "tags": ["chapter:3", "topic:oncogene-discovery", "difficulty:2"],
+    "source": "Weinberg Ch 3, p. 70-75"
+  },
+  {
+    "id": "ch3-034",
+    "type": "flashcard",
+    "front": "What are tumor antigens, and how do viral cancers differ from non-viral cancers in this respect?",
+    "back": "Tumor antigens are protein fragments presented on tumor cell surfaces (via MHC) that the immune system can recognize. Viral cancers express *viral* proteins (foreign antigens) — making them theoretically more immunogenic. Non-viral cancers rely on *neoantigens* from somatic mutations.",
+    "explanation": "Critical implication for immunotherapy: HPV+ head & neck cancers, Merkel cell carcinoma (MCPyV), and EBV+ lymphomas all respond especially well to checkpoint blockade because the immune system has a clear viral target. This is one of the cleanest bridges from your virotherapy interest to immuno-oncology.",
+    "tags": ["chapter:3", "topic:tumor-antigens", "difficulty:3"],
+    "source": "Weinberg Ch 3 cross-ref Ch 15"
+  },
+  {
+    "id": "ch3-035",
+    "type": "mcq",
+    "front": "Which mechanism best explains how HBV integration contributes to HCC?",
+    "options": ["HBV encodes an oncoprotein analogous to HPV E6 that directly degrades p53", "HBV integration disrupts host genes and produces truncated HBx/preS proteins with altered activity", "HBV integrates specifically into the MYC locus", "HBV provirus expresses reverse transcriptase that mutagenizes the host genome"],
+    "correct": 1,
+    "back": "HBV integration disrupts host genes and produces truncated HBx/preS proteins with altered activity.",
+    "explanation": "HBV integration is semi-random, not site-specific. The dangerous consequences are: (1) disruption of host genes (cancer-related or chromosomal stability genes), (2) production of altered viral proteins (truncated HBx, preS) with neomorphic effects. Combined with the chronic inflammation backdrop, this drives HCC over decades.",
+    "tags": ["chapter:3", "topic:HBV", "difficulty:3"],
+    "source": "Weinberg Ch 3, p. 92-94"
+  },
+  {
+    "id": "ch3-036",
+    "type": "flashcard",
+    "front": "What is the conceptual link between oncolytic virotherapy and the natural oncogenicity of tumor viruses?",
+    "back": "Both fields exploit the fact that cancer cells differ from normal cells in ways viruses can sense: defective antiviral signaling (impaired interferon response), constitutive proliferation, altered surface markers. Oncolytic viruses are engineered (or naturally tropic) to selectively replicate in these vulnerable cancer cells. The same defects that make cancers vulnerable to oncolytic viruses sometimes arose *because* oncogenic viruses helped create them.",
+    "explanation": "Direct relevance to your PhD. Cancer cells often have crippled interferon responses (because intact IFN signaling would induce apoptosis/senescence — incompatible with proliferation). Oncolytic viruses (e.g., VSV, reovirus, engineered adenoviruses, T-VEC) exploit this. This is the conceptual bridge you'll be living in.",
+    "tags": ["chapter:3", "topic:virotherapy", "difficulty:3"],
+    "source": "Weinberg Ch 3 + virotherapy literature"
+  },
+  {
+    "id": "ch3-037",
+    "type": "flashcard",
+    "front": "What is T-VEC (talimogene laherparepvec), and what makes it notable?",
+    "back": "An oncolytic herpes simplex virus type 1 (HSV-1), modified by deleting ICP34.5 and ICP47 and inserting human GM-CSF. Approved by FDA in 2015 for advanced melanoma — the first FDA-approved oncolytic virotherapy in the West.",
+    "explanation": "Why the modifications: ICP34.5 deletion = restricts replication to cancer cells with defective antiviral responses. ICP47 deletion = restores MHC class I presentation (more immunogenic). GM-CSF expression = recruits dendritic cells. The design philosophy is: kill some tumor cells directly + provoke an immune response = combined effect. Adenovirus-based competitors (e.g., DNX-2401, ONCOS-102) follow similar logic.",
+    "tags": ["chapter:3", "topic:virotherapy", "difficulty:3"],
+    "source": "Weinberg Ch 3 + clinical literature"
+  },
+  {
+    "id": "ch3-038",
+    "type": "mcq",
+    "front": "Which of these viruses does NOT have an oncogenic role in humans?",
+    "options": ["EBV", "HPV-16", "Polio virus", "MCPyV"],
+    "correct": 2,
+    "back": "Polio virus.",
+    "explanation": "Polio is not oncogenic — but interestingly, engineered polio (PVSRIPO) is being tested as an oncolytic virotherapy for glioblastoma. Worth noting: non-oncogenic viruses are often the safest oncolytic candidates because they don't carry inherent transformation risk. Adenoviruses are similarly non-oncogenic in humans (despite SV40-like proteins in vitro) and widely used in virotherapy.",
+    "tags": ["chapter:3", "topic:virotherapy", "difficulty:3"],
+    "source": "Weinberg Ch 3 + virotherapy literature"
+  },
+  {
+    "id": "ch3-039",
+    "type": "flashcard",
+    "front": "Why is the interferon response a key determinant of oncolytic virus selectivity?",
+    "back": "Normal cells respond to viral infection by activating type I interferons (IFN-α/β), which trigger antiviral defenses and apoptosis. Many cancer cells have *defective* IFN signaling (this defect can be a step in their malignant evolution). Oncolytic viruses engineered to be sensitive to IFN replicate poorly in normal cells (IFN stops them) but thrive in IFN-defective cancer cells.",
+    "explanation": "This is the foundational selectivity principle for many oncolytic viruses (VSV-Δ51, reovirus, attenuated adenoviruses). It's the inverse of viral oncogenesis logic: oncogenic viruses *create* IFN-defective cells; oncolytic viruses *exploit* IFN-defective cells. Same biology, opposite direction of causation. Memorize this — it'll come up constantly in your field.",
+    "tags": ["chapter:3", "topic:virotherapy", "difficulty:3"],
+    "source": "Weinberg Ch 3 cross-ref + virotherapy reviews"
+  },
+  {
+    "id": "ch3-040",
+    "type": "flashcard",
+    "front": "Summarize: what are the four major mechanisms by which viruses cause cancer in humans?",
+    "back": "(1) Expression of viral oncoproteins that directly disrupt host tumor suppressors and signaling (HPV E6/E7, EBV LMPs, HHV-8 vGPCR). (2) Insertional mutagenesis activating proto-oncogenes (HBV, retroviral vectors). (3) Chronic inflammation and regeneration cycles driving accumulated mutations (HBV, HCV, H. pylori). (4) Immune suppression unmasking latent oncogenic infections (HIV → KS/HHV-8, transplant → PTLD/EBV).",
+    "explanation": "This is your master framework for Ch 3. Most real-world cases combine multiple mechanisms (e.g., HBV uses 1, 2, and 3). When you encounter a new tumor-virus association in the literature, ask: which of these four mechanisms? You'll find this lens carries you through most of viral oncology.",
+    "tags": ["chapter:3", "topic:viral-mechanism", "difficulty:3"],
+    "source": "Weinberg Ch 3 synthesis"
+  }
+]

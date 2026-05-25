@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1a1d24" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Weinberg" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="description" content="Personal cancer biology study app — spaced repetition for Weinberg's textbook." />
+
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <link rel="stylesheet" href="style.css" />
+
+  <title>Weinberg.app</title>
+</head>
+<body>
+
+  <!-- Top bar: title, streak, session progress -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <h1 class="app-title">Weinberg.app</h1>
+    </div>
+    <div class="topbar-center">
+      <span class="streak" id="streak" title="Day streak (5+ cards/day)">🔥 <span id="streak-count">0</span></span>
+    </div>
+    <div class="topbar-right">
+      <span class="progress" id="progress">0/0</span>
+      <button class="icon-btn" id="settings-btn" aria-label="Settings">⚙️</button>
+    </div>
+  </header>
+
+  <!-- Main card area -->
+  <main class="main">
+    <!-- Loading state -->
+    <section class="screen" id="loading-screen">
+      <p class="muted">Loading cards…</p>
+    </section>
+
+    <!-- Card screen -->
+    <section class="screen hidden" id="card-screen">
+      <div class="card" id="card">
+
+        <!-- Tags (chapter / topic pills) -->
+        <div class="tags" id="card-tags"></div>
+
+        <!-- Question -->
+        <div class="card-front" id="card-front"></div>
+
+        <!-- Answer area: changes per card type -->
+        <div class="card-answer" id="card-answer"></div>
+
+        <!-- Feedback after answering (correct / incorrect + explanation) -->
+        <div class="feedback hidden" id="feedback">
+          <div class="feedback-result" id="feedback-result"></div>
+          <div class="feedback-back" id="feedback-back"></div>
+          <div class="feedback-explanation" id="feedback-explanation"></div>
+        </div>
+
+        <!-- Action buttons (Show answer / Continue / Grade buttons) -->
+        <div class="actions" id="actions"></div>
+
+      </div>
+    </section>
+
+    <!-- Session complete screen -->
+    <section class="screen hidden" id="done-screen">
+      <div class="card done-card">
+        <h2>Session complete 🎉</h2>
+        <div class="done-stats">
+          <div class="stat"><span class="stat-num" id="done-reviewed">0</span><span class="stat-label">cards reviewed</span></div>
+          <div class="stat"><span class="stat-num" id="done-accuracy">0%</span><span class="stat-label">accuracy</span></div>
+          <div class="stat"><span class="stat-num" id="done-points">0</span><span class="stat-label">points today</span></div>
+          <div class="stat"><span class="stat-num" id="done-streak">0🔥</span><span class="stat-label">day streak</span></div>
+        </div>
+        <p class="muted" id="done-streak-msg"></p>
+        <button class="btn primary" id="done-restart">Start another session</button>
+      </div>
+    </section>
+
+    <!-- Empty / nothing-due screen -->
+    <section class="screen hidden" id="empty-screen">
+      <div class="card done-card">
+        <h2>Nothing due 🌱</h2>
+        <p class="muted">You're all caught up — come back tomorrow, or open Settings to peek at the deck.</p>
+        <button class="btn" id="empty-settings">Settings</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Settings modal -->
+  <div class="modal hidden" id="settings-modal" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+    <div class="modal-content">
+      <header class="modal-header">
+        <h2 id="settings-title">Settings</h2>
+        <button class="icon-btn" id="settings-close" aria-label="Close">✕</button>
+      </header>
+
+      <div class="setting-row">
+        <label for="daily-limit">Daily card limit</label>
+        <input type="number" id="daily-limit" min="5" max="200" step="5" />
+      </div>
+
+      <div class="setting-row">
+        <label for="theme-toggle">Theme</label>
+        <select id="theme-toggle">
+          <option value="dark">Dark</option>
+          <option value="light">Light</option>
+        </select>
+      </div>
+
+      <div class="setting-row stacked">
+        <span class="muted">Deck size</span>
+        <span id="deck-size">0 cards</span>
+      </div>
+
+      <div class="setting-row stacked">
+        <span class="muted">Lifetime points</span>
+        <span id="lifetime-points">0</span>
+      </div>
+
+      <div class="setting-row stacked">
+        <span class="muted">Sessions completed</span>
+        <span id="sessions-completed">0</span>
+      </div>
+
+      <button class="btn danger" id="reset-btn">Reset all progress</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
